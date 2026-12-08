@@ -1,0 +1,104 @@
+# Unit 1: Companies
+
+1. company   
+2. business   
+3. headquarters   
+4. branch   
+5. department   
+6. employee   
+7. employer   
+8. staff   
+9. colleague   
+10. manager
+11. director   
+12. owner   
+13. founder   
+14. partner   
+15. client   
+16. customer   
+17. supplier   
+18. competitor   
+19. industry   
+20. sector
+21. market   
+22. profit   
+23. revenue   
+24. cost   
+25. budget   
+26. investment   
+27. shareholder   
+28. subsidiary   
+29. multinational   
+30. enterprise
+31. organization   
+32. structure   
+33. team   
+34. workforce   
+35. role   
+36. responsibility   
+37. policy   
+38. strategy   
+39. objective   
+40. target
+41. growth   
+42. expansion   
+43. merger   
+44. acquisition   
+45. brand   
+46. productivity   
+47. turnover   
+48. annual report   
+49. company
+50. specialize
+ 
+# Unit 2: Companies
+1. contact   
+2. network   
+3. colleague   
+4. client   
+5. customer  
+6. supplier   
+7. business  
+8. contact   
+9. email    
+10. mobile 
+11. extension   
+12. switchboard   
+13. receptionist   
+14. operator   
+15. voicemail   
+16. message   
+17. appointment   
+18. meeting   
+19. schedule   
+20. calendar
+21. availability   
+22. introduce   
+23. introduction   
+24. greet   
+25. greeting   
+26. handshake   
+27. formal   
+28. informal   
+29. first name   
+30. surname
+31. title   
+32. position   
+33. job title   
+34. department   
+35. office   
+36. head office   
+37. branch office   
+38. relationship   
+39. professional   
+40. networking
+41. follow up   
+42. touch   
+43. call    
+44. through   
+45. hold   
+46. spell   
+47. pronounce   
+48. confirm   
+49. cancel   
+50. reschedule

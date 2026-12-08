@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071b20">
+
+    <title>Word Ladder | WORD LADDER</title>
+
+    <link rel="stylesheet" href="css/word-ladder.css">
+</head>
+
+<body>
+
+    <main class="app-shell">
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <div class="brand">
+
+                <span class="brand-mark">P</span>
+
+                <span>WORD <b>LADDER</b></span>
+
+            </div>
+
+            <div class="unit-pill" id="unit-pill">
+                LOADING UNIT...
+            </div>
+
+        </header>
+
+
+        <!-- SETUP SCREEN -->
+
+        <section id="setup-screen" class="screen setup-screen">
+
+            <div class="eyebrow">
+                ACADEMIA POLIGLOTA · CLASSROOM GAME
+            </div>
+
+            <h1>Ready to <span>play?</span></h1>
+
+            <p class="intro">
+                Guess the words, climb the ladder and compete
+                against your classmates.
+            </p>
+
+
+            <div class="setup-card">
+
+                <div class="setup-grid">
+
+                    <label class="field">
+
+                        <span>NUMBER OF PLAYERS</span>
+
+                        <select id="player-count">
+
+                            <option value="1">1 player</option>
+                            <option value="2" selected>2 players</option>
+                            <option value="3">3 players</option>
+                            <option value="4">4 players</option>
+
+                        </select>
+
+                    </label>
+
+
+                    <label class="field">
+
+                        <span>NUMBER OF ROUNDS</span>
+
+                        <select id="round-count">
+
+                            <option value="3" selected>3 rounds</option>
+                            <option value="5">5 rounds</option>
+                            <option value="8">8 rounds</option>
+
+                        </select>
+
+                    </label>
+
+                </div>
+
+
+                <div id="player-fields" class="player-fields"></div>
+
+
+                <div id="vocab-status" class="vocab-status">
+                    Loading unit vocabulary...
+                </div>
+
+
+                <button id="start-btn" class="primary-btn" disabled>
+                    START GAME <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAME SCREEN -->
+
+        <section id="game-screen" class="screen game-screen" hidden>
+
+
+            <div class="game-heading">
+
+                <div>
+
+                    <div class="eyebrow">WORD LADDER</div>
+
+                    <h1 id="round-title">ROUND 1 / 3</h1>
+
+                    <p id="current-player">
+                        PLAYER 1'S TURN
+                    </p>
+
+                </div>
+
+
+                <button class="quiet-btn" id="end-game-btn">
+                    Finish game
+                </button>
+
+            </div>
+
+
+
+            <div class="game-layout">
+
+
+                <!-- WORD LADDER GAME -->
+
+                <section class="ladder-panel">
+
+
+                    <div class="game-info">
+
+                        <span id="word-progress">ROUND 1</span>
+
+                        <span id="score">0 PTS</span>
+
+                    </div>
+
+
+                    <div class="ladder" id="ladder"></div>
+
+
+                    <div class="attempts">
+
+                        <span>ATTEMPTS</span>
+
+                        <div id="lives"></div>
+
+                    </div>
+
+
+                    <div id="word-tiles" class="word-tiles"></div>
+
+
+                    <div class="hint-box">
+
+                        <b>HINT</b>
+
+                        <p id="hint"></p>
+
+                    </div>
+
+
+                    <div id="keyboard" class="keyboard"></div>
+
+
+                    <div id="feedback"></div>
+
+
+                    <button id="next-btn" class="primary-btn" hidden>
+                        NEXT PLAYER →
+                    </button>
+
+
+                </section>
+
+
+
+                <!-- SCOREBOARD -->
+
+                <aside class="score-panel">
+
+                    <div class="score-head">
+
+                        <div>
+
+                            <div class="eyebrow">LIVE SCORE</div>
+
+                            <h2>Scoreboard</h2>
+
+                        </div>
+
+                        <span class="score-unit">
+                            WORD LADDER
+                        </span>
+
+                    </div>
+
+
+                    <div id="score-list" class="score-list"></div>
+
+
+                    <div class="score-note">
+
+                        Players take turns guessing one word
+                        per round.
+
+                        <br><br>
+
+                        Correct answers earn points according
+                        to the number of attempts remaining.
+
+                    </div>
+
+                </aside>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- RESULTS SCREEN -->
+
+        <section id="result-screen" class="screen result-screen" hidden>
+
+            <div class="eyebrow">GAME COMPLETE</div>
+
+            <h1>That's a <span>wrap!</span></h1>
+
+            <p class="intro">
+                Final scores for this Word Ladder game.
+            </p>
+
+
+            <div id="final-scores" class="final-scores"></div>
+
+
+            <button id="play-again-btn" class="primary-btn">
+                PLAY AGAIN ↻
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- SHARED VOCABULARY SYSTEM -->
+
+    <script src="js/vocabulary.js"></script>
+
+    <!-- WORD LADDER -->
+
+    <script src="js/word-ladder.js"></script>
+
+</body>
+</html>

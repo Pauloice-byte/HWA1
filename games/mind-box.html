@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071b20">
+
+    <title>Mind Box | Academia Poliglota</title>
+
+    <link rel="stylesheet" href="css/mind-box.css">
+</head>
+
+<body>
+
+    <main class="app-shell">
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <div class="brand">
+                <span class="brand-mark">P</span>
+                <span>MIND <b>BOX</b></span>
+            </div>
+
+            <div class="header-actions">
+
+                <a href="../index.html" class="back-link">
+                    ← GAMES
+                </a>
+
+                <span id="unit-pill" class="unit-pill">
+                    LOADING UNIT…
+                </span>
+
+            </div>
+
+        </header>
+
+
+        <!-- SETUP SCREEN -->
+
+        <section id="setup-screen" class="screen setup-screen">
+
+            <div class="eyebrow">
+                ACADEMIA POLIGLOTA · CLASSROOM GAME
+            </div>
+
+            <h1>Challenge your <span>mind.</span></h1>
+
+            <p class="intro">
+                Think carefully, choose your answers and collect points.
+                Test your knowledge in this Mind Box challenge.
+            </p>
+
+
+            <div class="setup-card">
+
+                <div class="setup-grid">
+
+                    <label class="field">
+
+                        <span>NUMBER OF PLAYERS</span>
+
+                        <select id="player-count">
+
+                            <option value="1">1 Player</option>
+                            <option value="2">2 Players</option>
+                            <option value="3">3 Players</option>
+                            <option value="4">4 Players</option>
+
+                        </select>
+
+                    </label>
+
+
+                    <label class="field">
+
+                        <span>NUMBER OF ROUNDS</span>
+
+                        <select id="round-count">
+
+                            <option value="3">3 Rounds</option>
+                            <option value="5" selected>5 Rounds</option>
+                            <option value="8">8 Rounds</option>
+
+                        </select>
+
+                    </label>
+
+                </div>
+
+
+                <div class="players-section">
+
+                    <div class="section-label">
+                        PLAYER INFORMATION
+                    </div>
+
+                    <div id="player-fields" class="player-fields"></div>
+
+                </div>
+
+
+                <p id="vocab-status" class="status-message"></p>
+
+
+                <button id="start-btn" class="primary-btn">
+                    START CHALLENGE <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAME SCREEN -->
+
+        <section id="game-screen" class="screen game-screen" hidden>
+
+            <div class="game-heading">
+
+                <div>
+                    <div class="eyebrow">MIND BOX CHALLENGE</div>
+                    <h1>Think. Choose. <span>Win.</span></h1>
+                </div>
+
+                <button id="end-game-btn" class="secondary-btn">
+                    END GAME
+                </button>
+
+            </div>
+
+
+            <div class="game-layout">
+
+
+                <!-- MAIN QUESTION PANEL -->
+
+                <section class="question-panel">
+
+
+                    <!-- ROUND AND PROGRESS -->
+
+                    <div class="question-top">
+
+                        <div class="round-information">
+
+                            <div class="eyebrow">CURRENT ROUND</div>
+
+                            <h2 id="round-title">ROUND 1</h2>
+
+                        </div>
+
+
+                        <div class="brain">
+
+                            <svg viewBox="0 0 100 100">
+
+                                <path
+                                    d="M50 12
+                                       C25 2 15 25 22 40
+                                       C5 55 22 80 40 78
+                                       C45 92 55 92 60 78
+                                       C80 82 95 58 78 40
+                                       C85 20 68 2 50 12Z"
+                                    fill="#20b4ad"
+                                />
+
+                                <path
+                                    d="M50 12 V82"
+                                    stroke="white"
+                                    stroke-width="3"
+                                />
+
+                            </svg>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-info">
+
+                        <div class="progress-labels">
+
+                            <span id="question-number">
+                                QUESTION 1
+                            </span>
+
+                            <strong id="score">
+                                0 POINTS
+                            </strong>
+
+                        </div>
+
+                        <div class="progress-bar">
+                            <div id="progress"></div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CURRENT PLAYER -->
+
+                    <div id="current-player" class="current-player">
+                        PLAYER'S TURN
+                    </div>
+
+
+                    <!-- QUESTION -->
+
+                    <div class="question-area">
+
+                        <div class="eyebrow">
+                            YOUR QUESTION
+                        </div>
+
+                        <div id="question">
+                        </div>
+
+                    </div>
+
+
+                    <!-- ANSWER OPTIONS -->
+
+                    <div id="options" class="options"></div>
+
+
+                    <!-- FEEDBACK -->
+
+                    <div id="feedback" class="feedback"></div>
+
+
+                    <!-- NEXT TURN -->
+
+                    <button id="next-btn" class="primary-btn next-btn" hidden>
+                        NEXT TURN <span>→</span>
+                    </button>
+
+                </section>
+
+
+                <!-- SCOREBOARD PANEL -->
+
+                <aside class="score-panel">
+
+                    <div class="score-head">
+
+                        <div>
+                            <div class="eyebrow">LIVE GAME</div>
+                            <h2>Scoreboard</h2>
+                        </div>
+
+                        <span class="score-badge">MIND BOX</span>
+
+                    </div>
+
+
+                    <div id="score-list" class="score-list"></div>
+
+
+                    <div class="score-divider"></div>
+
+
+                    <div class="game-guide">
+
+                        <div class="eyebrow">HOW TO PLAY</div>
+
+                        <p>
+                            Read the question carefully and select
+                            the correct answer.
+                        </p>
+
+                        <p>
+                            Every correct answer earns
+                            <strong>100 points.</strong>
+                        </p>
+
+                    </div>
+
+
+                    <div class="score-note">
+                        Take your time, think carefully and keep
+                        challenging yourself.
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULT SCREEN -->
+
+        <section id="result-screen" class="screen result-screen" hidden>
+
+            <div class="eyebrow">CHALLENGE COMPLETED</div>
+
+            <h1>Brilliant <span>effort!</span></h1>
+
+            <p class="intro">
+                Here are the final results of your Mind Box challenge.
+            </p>
+
+
+            <div id="final-scores" class="final-scores"></div>
+
+
+            <button id="play-again-btn" class="primary-btn">
+                PLAY AGAIN <span>↻</span>
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/mind-box.js"></script>
+
+</body>
+</html>
