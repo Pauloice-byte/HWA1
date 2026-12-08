@@ -37,27 +37,173 @@ function saveCurrentState(bookType, unit, pageNum) {
     localStorage.setItem("pptkb1State", JSON.stringify({ bookType, unit, pageNum }));
 }
 // ==========================
-// DROPDOWN TOGGLE
+// SAVE ACTIVE ENVIRONMENT
 // ==========================
+
+function saveEnvironmentState(environment, iframeSrc = "") {
+
+    localStorage.setItem("pptkb1Environment", JSON.stringify({
+        environment,
+        iframeSrc
+    }));
+
+}
+
+function clearEnvironmentState() {
+
+    localStorage.removeItem("pptkb1Environment");
+
+}
+// ==========================
+// DROPDOWN TOGGLE — FIXED
+// ==========================
+
+const controlBar = document.querySelector(".control-bar");
+
+const dropdownMap = new Map();
+
+let activeDropdownButton = null;
+
+
+// Move dropdown panels outside sidebar
 dropdownBtns.forEach(btn => {
-    btn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        const parentDropdown = btn.parentElement;
-        document.querySelectorAll('.dropdown').forEach(d => {
-            if(d !== parentDropdown) d.classList.remove('show');
-        });
-        parentDropdown.classList.toggle('show');
+
+    const panel = btn.parentElement.querySelector(".dropdown-content");
+
+    if (!panel) return;
+
+    dropdownMap.set(btn, panel);
+
+    document.body.appendChild(panel);
+
+});
+
+
+// Position dropdown beside its corresponding icon
+function positionDropdown(btn, panel) {
+
+    const sidebarRect = controlBar.getBoundingClientRect();
+    const buttonRect = btn.getBoundingClientRect();
+
+    const panelHeight = panel.offsetHeight;
+
+    const maxTop = Math.max(
+        10,
+        window.innerHeight - panelHeight - 10
+    );
+
+    const top = Math.min(
+        Math.max(10, buttonRect.top),
+        maxTop
+    );
+
+    panel.style.left = `${sidebarRect.right + 8}px`;
+    panel.style.top = `${top}px`;
+}
+function closeDropdowns() {
+
+    dropdownMap.forEach((panel, btn) => {
+
+        panel.classList.remove("dropdown-open");
+
+        btn.parentElement.classList.remove("show");
+
     });
+
+    activeDropdownButton = null;
+
+}
+
+// Open and close dropdowns — ICON AND LABEL
+
+dropdownMap.forEach((panel, btn) => {
+
+    const dropdown = btn.parentElement;
+
+    dropdown.addEventListener("click", function(e) {
+
+        e.preventDefault();
+        e.stopPropagation();
+
+        const alreadyOpen =
+            panel.classList.contains("dropdown-open");
+
+        closeDropdowns();
+
+        if (!alreadyOpen) {
+
+            dropdown.classList.add("show");
+
+            panel.classList.add("dropdown-open");
+
+            activeDropdownButton = btn;
+
+            positionDropdown(btn, panel);
+
+        }
+
+    });
+
 });
 
-window.addEventListener("click", () => {
-    document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('show'));
+
+// Prevent clicks inside dropdown from closing it
+dropdownMap.forEach(panel => {
+
+    panel.addEventListener("click", function(e) {
+
+        e.stopPropagation();
+
+    });
+
 });
 
+
+// Close when clicking outside
+window.addEventListener("click", function() {
+
+    closeDropdowns();
+
+});
+
+
+// Reposition while scrolling
+controlBar.addEventListener("scroll", function() {
+
+    if (!activeDropdownButton) return;
+
+    const panel = dropdownMap.get(activeDropdownButton);
+
+    if (panel) {
+
+        positionDropdown(activeDropdownButton, panel);
+
+    }
+
+});
+
+
+// Reposition when resizing
+window.addEventListener("resize", function() {
+
+    if (!activeDropdownButton) return;
+
+    const panel = dropdownMap.get(activeDropdownButton);
+
+    if (panel) {
+
+        positionDropdown(activeDropdownButton, panel);
+
+    }
+
+});
 // ==========================
 // LOAD IMAGE FUNCTION
 // ==========================
 function autoFitImage() {
+        slideContainer.classList.remove("is-zoomed");
+    slideContainer.scrollLeft = 0;
+    slideContainer.scrollTop = 0;
     const containerWidth = slideContainer.clientWidth;
     const containerHeight = slideContainer.clientHeight;
     const imgWidth = slideImage.naturalWidth;
@@ -73,23 +219,45 @@ function autoFitImage() {
 }
 
 function loadImage(src) {
+
+    slideImage.style.display = "block";
+
     slideImage.onload = function() {
         autoFitImage();
     };
+
     slideImage.src = src;
 }
+// ==========================
+// PREVENT IMAGE SAVING
+// ==========================
 
+// Disable right-click on the presentation image
+slideImage.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+});
+
+// Prevent dragging the presentation image
+slideImage.addEventListener("dragstart", function(e) {
+    e.preventDefault();
+});
 // ==========================
 // HOME PAGE
 // ==========================
 function loadHome() {
+
     currentImages = [];
     currentIndex = 0;
-    loadImage("images/homepage.jpg");
+
+    slideImage.onload = null;
+    slideImage.removeAttribute("src");
+
+    // Hide the image completely
+    slideImage.style.display = "none";
+
     prevBtn.style.display = "none";
     nextBtn.style.display = "none";
 }
-
 // ==========================
 // STUDENT BOOK
 // ==========================
@@ -115,6 +283,8 @@ function loadStudentUnit(unitNumber) {
         case "11": pageNumbers = [101,102,103,104,105,106,107,108,109,110]; break;
         case "12": pageNumbers = [111,112,113,114,115,116,117,118,119,120]; break;
         default: pageNumbers = []; break;
+
+
     }
 
     pageNumbers.forEach(num => {
@@ -138,7 +308,7 @@ function loadActivityUnit(unitNumber) {
 
     let pageNumbers = [];
     switch(unitNumber) {
-        case "1": pageNumbers = [7,8,9,10,11,12]; break;
+             case "1": pageNumbers = [7,8,9,10,11,12]; break;
         case "2": pageNumbers = [13,14,15,16,17,18]; break;
         case "3": pageNumbers = [19,20,21,22,23,24]; break;
         case "4": pageNumbers = [25,26,27,28,29,30]; break;
@@ -150,6 +320,7 @@ function loadActivityUnit(unitNumber) {
         case "10": pageNumbers = [63,64,65,66,67,68]; break;
         case "11": pageNumbers = [71,72,73,74,75,76]; break;
         case "12": pageNumbers = [77,78,79,80,81,82]; break;
+
         default: pageNumbers = []; break;
     }
 
@@ -167,6 +338,10 @@ function loadActivityUnit(unitNumber) {
 
     loadImage(currentImages[currentIndex]);
 }
+
+
+
+
 
 
 // ==========================
@@ -249,6 +424,23 @@ function applyZoom() {
 
     slideImage.style.height =
         (slideImage.naturalHeight * currentScale) + "px";
+
+    const isOverflowing =
+        slideImage.offsetWidth > slideContainer.clientWidth ||
+        slideImage.offsetHeight > slideContainer.clientHeight;
+
+    slideContainer.classList.toggle("is-zoomed", isOverflowing);
+
+    // Keep the enlarged page centred in the visible area
+    slideContainer.scrollLeft = Math.max(
+        0,
+        (slideImage.offsetWidth - slideContainer.clientWidth) / 2
+    );
+
+    slideContainer.scrollTop = Math.max(
+        0,
+        (slideImage.offsetHeight - slideContainer.clientHeight) / 2
+    );
 
     resizeEditCanvas();
 }
@@ -374,7 +566,6 @@ slideContainer.addEventListener("touchcancel", function() {
     pinchStartDistance = null;
 
 }, { passive: false });
-
 // ==========================
 // HOME BUTTON
 // ==========================
@@ -383,31 +574,155 @@ homeBtn.addEventListener("click", function(e) {
     loadHome();
 });
 
-window.addEventListener("load", () => {
-    const navigationEntries = performance.getEntriesByType("navigation");
-    const isReload = navigationEntries.length > 0 && navigationEntries[0].type === "reload";
+// ==========================
+// RESTORE PREVIOUS SESSION
+// ==========================
 
-    if (isReload) {
-        // Page was refreshed → restore previous state if exists
-        const savedState = localStorage.getItem("pptkb1State");
-        if (savedState) {
-            const { bookType, unit, pageNum } = JSON.parse(savedState);
-            if (bookType === "student") {
-                loadStudentUnit(unit);
-                currentIndex = currentImages.findIndex(src => src.includes(`page${pageNum}.JPG`));
-                if (currentIndex >= 0) loadImage(currentImages[currentIndex]);
-            } else if (bookType === "activity") {
-                loadActivityUnit(unit);
-                currentIndex = currentImages.findIndex(src => src.includes(`page${pageNum}.JPG`));
-                if (currentIndex >= 0) loadImage(currentImages[currentIndex]);
-            }
-        } else {
-            loadHome(); // fallback if nothing saved
-        }
-    } else {
-        // First time opening → always Home
+window.addEventListener("load", () => {
+
+    const navigationEntries = performance.getEntriesByType("navigation");
+
+    const isReload =
+        navigationEntries.length > 0 &&
+        navigationEntries[0].type === "reload";
+
+    if (!isReload) {
+
         loadHome();
+        return;
+
     }
+
+    // RESTORE PRESENTATION PAGE
+
+    const savedState = localStorage.getItem("pptkb1State");
+
+    if (savedState) {
+
+        const { bookType, unit, pageNum } = JSON.parse(savedState);
+
+        if (bookType === "student") {
+
+            loadStudentUnit(unit);
+
+        } else if (bookType === "activity") {
+
+            loadActivityUnit(unit);
+
+        }
+
+        const savedIndex = currentImages.findIndex(src =>
+            src.includes(`page${pageNum}.jpg`)
+        );
+
+        if (savedIndex >= 0) {
+
+            currentIndex = savedIndex;
+            loadImage(currentImages[currentIndex]);
+
+        }
+
+    } else {
+
+        loadHome();
+
+    }
+
+
+    // RESTORE ACTIVE ENVIRONMENT
+
+    const savedEnvironment = localStorage.getItem("pptkb1Environment");
+
+    if (!savedEnvironment) return;
+
+    let environmentState;
+
+    try {
+
+        environmentState = JSON.parse(savedEnvironment);
+
+    } catch (error) {
+
+        clearEnvironmentState();
+        return;
+
+    }
+
+
+    // RESTORE PRACTICE
+
+    if (environmentState.environment === "practice") {
+
+        practiceFrame.src = environmentState.iframeSrc;
+
+        practiceEnvironment.classList.add("active");
+
+        const page = getCurrentPracticePage();
+
+        if (page) {
+
+            practicePageLabel.textContent =
+                `${page.book.toUpperCase()} BOOK | ` +
+                `UNIT ${String(page.unit).padStart(2, "0")} | ` +
+                `PAGE ${page.page}`;
+
+        }
+
+    }
+
+
+    // RESTORE GAMES
+
+    if (environmentState.environment === "games") {
+
+        gamesEnvironment.classList.add("active");
+
+        const savedGameState = environmentState.iframeSrc;
+
+        const savedUnit = sessionStorage.getItem(
+            "poliglotaSelectedGameUnit"
+        );
+
+        if (savedUnit) {
+
+            selectedGameUnit = Number(savedUnit);
+
+            selectedGameUnitLabel.textContent =
+                `Unit ${String(selectedGameUnit).padStart(2, "0")}`;
+
+            gameViewerUnitLabel.textContent =
+                `UNIT ${String(selectedGameUnit).padStart(2, "0")}`;
+
+        }
+
+        if (savedGameState === "unit-screen") {
+
+            gamesUnitScreen.classList.add("active");
+            gamesHub.classList.remove("active");
+            gameViewer.classList.remove("active");
+
+        }
+
+        else if (savedGameState === "hub") {
+
+            gamesUnitScreen.classList.remove("active");
+            gamesHub.classList.add("active");
+            gameViewer.classList.remove("active");
+
+        }
+
+        else {
+
+            gamesUnitScreen.classList.remove("active");
+            gamesHub.classList.remove("active");
+            gameViewer.classList.add("active");
+
+            gameFrame.src = savedGameState;
+
+        }
+
+    }
+
 });
 
 // ==========================
@@ -484,6 +799,7 @@ else {
         
     };
 
+
     // Define audio tracks for all units (Activity Book)
     const activityBookAudioTracks = {
         1: {4:["page4_Track_02"],6:["page6_Track_03"],7:["page7_Track_04"]},
@@ -499,6 +815,7 @@ else {
         11: {78:["page78_Track_40"],80:["page80_Track_41"]},
         12: {84:["page84_Track_42"],86:["page86_Track_43"],87:["page87_Track_44"] }
     };
+
 
     // Pick the correct track list
     let tracks;
@@ -516,18 +833,14 @@ else {
         const trackNumber = track.split("_")[2]; // get number
         btn.textContent = `Audio ${trackNumber}`;
 
-      btn.addEventListener("click", () => {
-    const folder = bookType === "student" ? "student-book-audios" : "activity_book_audios";
-
-    audioSource.src = `audios/${folder}/unit_${unit}/${track}.mp3`;
-
-    audioPlayer.load();
-
-    showAudioPlayer();
-
-    audioPlayer.controls = true;
-    audioPlayer.setAttribute("controlsList", "nodownload");
-});
+        btn.addEventListener("click", () => {
+            const folder = bookType === "student" ? "student-book-audios" : "activity_book_audios";
+            audioSource.src = `audios/${folder}/unit_${unit}/${track}.mp3`;
+            audioPlayer.load();
+            showAudioPlayer(); // <-- use the new function
+            audioPlayer.controls = true;
+            audioPlayer.setAttribute("controlsList", "nodownload");
+        });
 
         audioListContainer.appendChild(btn);
     });
@@ -574,7 +887,7 @@ videoPlayer.addEventListener("dblclick", () => {
 
 // Define videos for Unit 1
 const unitVideos = {
-    1: {
+     1: {
         7: ["Headway-Openers---Beginner---Unit-1"],
         10: ["Hw5e-Beginner-U01---Hello!"],
         },
@@ -598,6 +911,7 @@ const unitVideos = {
         85: ["br2_004_v4_2","br2_004_v4_3","br2_004_v4_4"]
     }
 };
+
 // Click event for video icon (Student Book only)
 videoBtn.addEventListener("click", function(e) {
     e.preventDefault();
@@ -652,26 +966,175 @@ videoBtn.addEventListener("click", function(e) {
 window.addEventListener("click", () => {
     videoListContainer.style.display = "none";
 });
-const gamesBtn =
-    document.getElementById("games-btn");
+/* =========================================================
+   GAMES ENVIRONMENT
+========================================================= */
 
-const gamesHub =
-    document.getElementById("games-hub");
+const gamesBtn = document.getElementById("games-btn");
 
-const gameCards =
-    document.querySelectorAll(".game-card");
-  // ==========================
-// GAMES BUTTON
-// ==========================
+const gamesEnvironment = document.getElementById("games-environment");
+
+const gamesUnitScreen = document.getElementById("games-unit-screen");
+const gamesHub = document.getElementById("games-hub");
+const gameViewer = document.getElementById("game-viewer");
+
+const gameFrame = document.getElementById("game-frame");
+
+const gameCards = document.querySelectorAll(".game-card");
+const gameUnitCards = document.querySelectorAll(".games-unit-card");
+
+const selectedGameUnitLabel = document.getElementById("selected-game-unit-label");
+const gameViewerUnitLabel = document.getElementById("game-viewer-unit-label");
+
+const changeGameUnitBtn = document.getElementById("change-game-unit-btn");
+const gamesExitBtn = document.getElementById("games-exit-btn");
+const gamesHubExitBtn = document.getElementById("games-hub-exit-btn");
+const hideGameBtn = document.getElementById("hide-game-btn");
+
+let selectedGameUnit = null;
+
+
+// AVAILABLE GAME FILES
+
+const availableGames = {
+    poliglotaaround: "poliglotaaround.html",
+    hangman: "word-ladder.html",
+    scattergories: "categories.html",
+    trivia: "mind-box.html"
+};
+
+
+// OPEN GAMES ENVIRONMENT
 
 gamesBtn.addEventListener("click", function(e) {
 
     e.preventDefault();
     e.stopPropagation();
 
-    window.location.href = "https://play.poliglotaangola.com/";
+    saveEnvironmentState("games", "unit-screen");
+
+    gamesEnvironment.classList.add("active");
+
+    gamesUnitScreen.classList.add("active");
+    gamesHub.classList.remove("active");
+    gameViewer.classList.remove("active");
 
 });
+
+
+// SELECT UNIT
+
+gameUnitCards.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        selectedGameUnit = Number(this.dataset.unit);
+        saveEnvironmentState("games", "hub");
+
+        sessionStorage.setItem(
+            "poliglotaSelectedGameUnit",
+            selectedGameUnit
+        );
+
+        selectedGameUnitLabel.textContent =
+            `Unit ${String(selectedGameUnit).padStart(2, "0")}`;
+
+        gamesUnitScreen.classList.remove("active");
+        gamesHub.classList.add("active");
+
+    });
+
+});
+
+
+// CHANGE UNIT
+
+changeGameUnitBtn.addEventListener("click", function() {
+        saveEnvironmentState("games", "unit-screen");
+
+    gameViewer.classList.remove("active");
+    gamesHub.classList.remove("active");
+    gamesUnitScreen.classList.add("active");
+
+});
+
+
+// OPEN GAME
+
+gameCards.forEach(card => {
+
+    card.addEventListener("click", function() {
+
+        const gameName = this.dataset.game;
+
+        const gameFile = availableGames[gameName];
+
+        if (!gameFile) {
+            return;
+        }
+
+        if (!selectedGameUnit) {
+            gamesHub.classList.remove("active");
+            gamesUnitScreen.classList.add("active");
+            return;
+        }
+
+        const gameUrl =
+    `games/${gameFile}?unit=${selectedGameUnit}`;
+
+gameViewer.classList.add("active");
+gamesHub.classList.remove("active");
+
+gameViewerUnitLabel.textContent =
+    `UNIT ${String(selectedGameUnit).padStart(2, "0")}`;
+
+gameFrame.src = gameUrl;
+
+saveEnvironmentState("games", gameUrl);
+
+        gameViewerUnitLabel.textContent =
+            `UNIT ${String(selectedGameUnit).padStart(2, "0")}`;
+
+        gamesHub.classList.remove("active");
+        gameViewer.classList.add("active");
+
+    });
+
+});
+
+
+// CLOSE GAME AND RETURN TO HUB
+
+hideGameBtn.addEventListener("click", function() {
+
+    gameFrame.src = "about:blank";
+        saveEnvironmentState("games", "hub");
+
+    gameViewer.classList.remove("active");
+    gamesHub.classList.add("active");
+
+});
+
+
+// RETURN TO PRESENTATION
+
+function closeGamesEnvironment() {
+        clearEnvironmentState();
+
+    gameFrame.src = "about:blank";
+
+    gamesEnvironment.classList.remove("active");
+
+    gamesUnitScreen.classList.remove("active");
+    gamesHub.classList.remove("active");
+    gameViewer.classList.remove("active");
+
+}
+
+gamesExitBtn.addEventListener("click", closeGamesEnvironment);
+
+gamesHubExitBtn.addEventListener("click", closeGamesEnvironment);
+
 // ==========================
 // DRAWING TARGET SYSTEM (NEW CORE FIX)
 // ==========================
@@ -779,7 +1242,7 @@ activityDropdownLinks.forEach(link => {
 let currentTool = null;
 function setTool(tool) {
 
-    // toggle OFF
+    // Toggle selected tool OFF
     if (currentTool === tool) {
 
         currentTool = null;
@@ -787,10 +1250,20 @@ function setTool(tool) {
     } else {
 
         currentTool = tool;
+
     }
+
+    // Enable touch drawing only when a tool is selected
+    [editCanvas, whiteboardCanvas].forEach(canvas => {
+
+        canvas.style.touchAction =
+            currentTool ? "none" : "pan-x pan-y";
+
+    });
 
     updateToolUI();
     updateCursor();
+
 }
 const penTool = document.getElementById("pen-tool");
 const eraserTool = document.getElementById("eraser-tool");
@@ -1024,21 +1497,63 @@ function stopDrawing() {
 }
 
 // ==========================
-// EDIT CANVAS EVENTS
+// POINTER EVENTS — PC AND ANDROID
 // ==========================
 
-editCanvas.addEventListener("mousedown", (e) => {
-    startDrawing(e, editCanvas);
-});
+function attachDrawingEvents(canvas) {
 
-editCanvas.addEventListener("mousemove", (e) => {
-    moveDrawing(e, editCanvas);
-});
+    // Start drawing
+    canvas.addEventListener("pointerdown", (e) => {
 
-editCanvas.addEventListener("mouseup", stopDrawing);
+        if (!currentTool) return;
 
-editCanvas.addEventListener("mouseleave", stopDrawing);
+        e.preventDefault();
 
+        canvas.setPointerCapture(e.pointerId);
+
+        startDrawing(e, canvas);
+
+    });
+
+    // Continue drawing
+    canvas.addEventListener("pointermove", (e) => {
+
+        if (!drawing) return;
+
+        e.preventDefault();
+
+        moveDrawing(e, canvas);
+
+    });
+
+    // Finish drawing
+    function finishDrawing(e) {
+
+        if (!drawing) return;
+
+        drawing = false;
+
+        if (canvas.hasPointerCapture(e.pointerId)) {
+            canvas.releasePointerCapture(e.pointerId);
+        }
+
+    }
+
+    canvas.addEventListener("pointerup", finishDrawing);
+
+    canvas.addEventListener("pointercancel", finishDrawing);
+
+    canvas.addEventListener("lostpointercapture", () => {
+        drawing = false;
+    });
+
+}
+
+
+// Attach events to both canvases
+attachDrawingEvents(editCanvas);
+
+attachDrawingEvents(whiteboardCanvas);
 // ==========================
 // WHITEBOARD EVENTS
 // ==========================
@@ -1322,11 +1837,16 @@ document.addEventListener("click", (e) => {
 // DRAG TEXT BOX (NEW FEATURE)
 // ==========================
 function enableDrag(el) {
+
     let offsetX = 0;
     let offsetY = 0;
     let dragging = false;
 
-    el.addEventListener("mousedown", (e) => {
+    el.addEventListener("pointerdown", (e) => {
+
+        // Don't interfere with editing text
+        if (e.target !== el) return;
+
         dragging = true;
 
         const rect = el.getBoundingClientRect();
@@ -1334,22 +1854,41 @@ function enableDrag(el) {
         offsetX = e.clientX - rect.left;
         offsetY = e.clientY - rect.top;
 
+        el.setPointerCapture(e.pointerId);
+
         document.body.style.userSelect = "none";
+
     });
 
-    document.addEventListener("mousemove", (e) => {
+    el.addEventListener("pointermove", (e) => {
+
         if (!dragging) return;
 
-        const parentRect = el.parentElement.getBoundingClientRect();
+        e.preventDefault();
 
-        el.style.left = (e.clientX - parentRect.left - offsetX) + "px";
-        el.style.top = (e.clientY - parentRect.top - offsetY) + "px";
+        const parentRect =
+            el.parentElement.getBoundingClientRect();
+
+        el.style.left =
+            (e.clientX - parentRect.left - offsetX) + "px";
+
+        el.style.top =
+            (e.clientY - parentRect.top - offsetY) + "px";
+
     });
 
-    document.addEventListener("mouseup", () => {
+    function stopDragging() {
+
         dragging = false;
+
         document.body.style.userSelect = "auto";
-    });
+
+    }
+
+    el.addEventListener("pointerup", stopDragging);
+
+    el.addEventListener("pointercancel", stopDragging);
+
 }
 // ==========================
 // INITIAL SETUP
@@ -1400,3 +1939,177 @@ function updateCursor() {
         drawingCanvas.style.cursor = "pointer";
     }
 }
+// ==========================
+// SIDEBAR TOGGLE
+// ==========================
+
+const sidebarToggle = document.getElementById("sidebar-toggle");
+
+sidebarToggle.addEventListener("click", function() {
+
+    document.body.classList.toggle("sidebar-hidden");
+
+    const isHidden =
+        document.body.classList.contains("sidebar-hidden");
+
+    sidebarToggle.textContent = isHidden ? "›" : "‹";
+
+    sidebarToggle.setAttribute(
+        "aria-label",
+        isHidden ? "Show sidebar" : "Hide sidebar"
+    );
+
+});
+/* =====================================================
+   PRACTICE ENVIRONMENT
+===================================================== */
+
+const practiceBtn = document.getElementById("practice-btn");
+
+const practiceEnvironment =
+    document.getElementById("practice-environment");
+
+const practiceFrame =
+    document.getElementById("practice-frame");
+
+const practicePageLabel =
+    document.getElementById("practice-page-label");
+
+const hidePracticeBtn =
+    document.getElementById("hide-practice-btn");
+
+
+// =====================================================
+// IDENTIFY CURRENT PRESENTATION PAGE
+// =====================================================
+
+function getCurrentPracticePage() {
+
+    if (!currentImages || currentImages.length === 0) {
+        return null;
+    }
+
+    const pageSrc = currentImages[currentIndex];
+
+    if (!pageSrc) {
+        return null;
+    }
+
+    let bookType;
+
+    if (pageSrc.includes("student-book-pages")) {
+
+        bookType = "student";
+
+    } else if (pageSrc.includes("activity-book-pages")) {
+
+        bookType = "activity";
+
+    } else {
+
+        return null;
+
+    }
+
+    const unitMatch = pageSrc.match(/unit_(\d+)/i);
+
+    const pageMatch = pageSrc.match(/page(\d+)/i);
+
+    if (!unitMatch || !pageMatch) {
+        return null;
+    }
+
+    return {
+
+        book: bookType,
+
+        unit: Number(unitMatch[1]),
+
+        page: Number(pageMatch[1])
+
+    };
+
+}
+
+
+// =====================================================
+// UPDATE PRACTICE BUTTON
+// =====================================================
+
+function updatePracticeButton() {
+
+    const page = getCurrentPracticePage();
+
+    practiceBtn.style.display = page ? "flex" : "none";
+
+}
+
+
+// =====================================================
+// OPEN PRACTICE ENVIRONMENT
+// =====================================================
+
+practiceBtn.addEventListener("click", function(e) {
+
+    e.preventDefault();
+
+    e.stopPropagation();
+
+    const page = getCurrentPracticePage();
+
+    if (!page) return;
+
+    const practiceUrl =
+
+        `practice/index.html?book=${page.book}` +
+        `&unit=${page.unit}` +
+        `&page=${page.page}`;
+
+    practiceFrame.src = practiceUrl;
+    saveEnvironmentState("practice", practiceUrl);
+
+    practicePageLabel.textContent =
+
+        `${page.book.toUpperCase()} BOOK | ` +
+        `UNIT ${String(page.unit).padStart(2, "0")} | ` +
+        `PAGE ${page.page}`;
+
+    practiceEnvironment.classList.add("active");
+
+});
+
+
+// =====================================================
+// CLOSE PRACTICE ENVIRONMENT
+// =====================================================
+
+hidePracticeBtn.addEventListener("click", function() {
+
+    practiceFrame.src = "about:blank";
+        clearEnvironmentState();
+
+    practiceEnvironment.classList.remove("active");
+
+});
+
+
+// =====================================================
+// UPDATE BUTTON WHEN CHANGING PAGES
+// =====================================================
+
+const originalLoadImage = loadImage;
+
+loadImage = function(src) {
+
+    originalLoadImage(src);
+
+    updatePracticeButton();
+
+};
+
+
+// =====================================================
+// INITIAL STATE
+// =====================================================
+
+updatePracticeButton();
