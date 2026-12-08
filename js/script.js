@@ -854,7 +854,7 @@ window.addEventListener("click", () => {
 // VIDEO FUNCTIONALITY
 // ==========================
 
-const videoBtn = document.querySelector('a img[alt="Videos"]')?.parentElement;
+const videoBtn = document.querySelector('a img[alt="Videos"]').parentElement;
 
 const videoListContainer = document.createElement("div");
 videoListContainer.id = "video-list-container";
@@ -864,153 +864,117 @@ const videoPlayer = document.getElementById("slide-video");
 const videoSource = document.getElementById("video-source");
 const hideVideoBtn = document.getElementById("hide-video-btn");
 
-// Check that the required HTML elements exist
-if (!videoBtn || !videoPlayer || !videoSource || !hideVideoBtn) {
-    console.error("Video functionality: One or more required HTML elements are missing.");
-} else {
+function showVideoPlayer() {
+    videoPlayer.style.display = "block";
+    hideVideoBtn.style.display = "inline-block";
+}
 
-    // Show video player
-    function showVideoPlayer() {
-        videoPlayer.style.display = "block";
-        hideVideoBtn.style.display = "inline-block";
+hideVideoBtn.addEventListener("click", () => {
+    videoPlayer.pause();
+    videoPlayer.style.display = "none";
+    hideVideoBtn.style.display = "none";
+});
+
+videoPlayer.addEventListener("dblclick", () => {
+    if (!document.fullscreenElement) {
+        videoPlayer.requestFullscreen().catch(err => console.log(err));
+    } else {
+        document.exitFullscreen();
+    }
+});
+
+// VIDEO MAPPING: UNIT → PAGE → VIDEO FILES
+
+const unitVideos = {
+    1: {
+        10: ["Headway-Openers---Beginner---Unit-1"],
+        17: ["Hw5e-Beginner-U01---Hello!"]
+    },
+    3: {
+        24: ["br2_004_v1_1", "br2_004_v1_2"],
+        25: ["br2_004_v1_3"]
+    },
+    6: {
+        44: ["br2_004_v2_1"],
+        45: ["br2_004_v2_2", "br2_004_v2_3"]
+    },
+    9: {
+        64: ["br2_004_v3_1", "br2_004_v3_2"],
+        65: ["br2_004_v3_3", "br2_004_v3_4", "br2_004_v3_5", "br2_004_v3_6"]
+    },
+    12: {
+        84: ["br2_004_v4_1"],
+        85: ["br2_004_v4_2", "br2_004_v4_3", "br2_004_v4_4"]
+    }
+};
+
+// VIDEO BUTTON
+
+videoBtn.addEventListener("click", function(e) {
+
+    e.preventDefault();
+    e.stopPropagation();
+
+    if (videoListContainer.style.display === "flex") {
+        videoListContainer.style.display = "none";
+        return;
     }
 
-    // Hide video player
-    hideVideoBtn.addEventListener("click", () => {
-        videoPlayer.pause();
-        videoPlayer.style.display = "none";
-        hideVideoBtn.style.display = "none";
-        videoSource.src = "";
-        videoPlayer.load();
-    });
+    videoListContainer.innerHTML = "";
 
-    // Double-click to toggle fullscreen
-    videoPlayer.addEventListener("dblclick", () => {
-        if (!document.fullscreenElement) {
-            videoPlayer.requestFullscreen().catch(err => {
-                console.error("Fullscreen error:", err);
-            });
-        } else {
-            document.exitFullscreen();
-        }
-    });
+    if (!currentImages.length) return;
 
-    // Display playback errors
-    videoPlayer.addEventListener("error", () => {
-        console.error("Video playback error:", videoPlayer.error);
-        alert("The video could not be loaded. Please check the video file and its location.");
-    });
+    const pageSrc = currentImages[currentIndex];
 
-    // Video mapping
-    const unitVideos = {
-        1: {
-            7: ["Headway-Openers---Beginner---Unit-1"],
-            10: ["Hw5e-Beginner-U01---Hello!"]
-        },
+    if (!pageSrc.includes("student-book-pages")) return;
 
-        2: {
-            15: ["Headway-Openers---Beginner---Unit-2"],
-            20: ["Hw5e-Beginner-U02---About-Me"]
-        },
+    const unitMatch = pageSrc.match(/unit_(\d+)/i);
+    const pageMatch = pageSrc.match(/page(\d+)/i);
 
-        3: {
-            24: ["br2_004_v1_1", "br2_004_v1_2"],
-            25: ["br2_004_v1_3"]
-        },
+    if (!unitMatch || !pageMatch) return;
 
-        6: {
-            44: ["br2_004_v2_1"],
-            45: ["br2_004_v2_2", "br2_004_v2_3"]
-        },
+    const unit = Number(unitMatch[1]);
+    const pageNum = Number(pageMatch[1]);
 
-        9: {
-            64: ["br2_004_v3_1", "br2_004_v3_2"],
-            65: ["br2_004_v3_3", "br2_004_v3_4", "br2_004_v3_5", "br2_004_v3_6"]
-        },
+    const tracks = unitVideos[unit]?.[pageNum] || [];
 
-        12: {
-            84: ["br2_004_v4_1"],
-            85: ["br2_004_v4_2", "br2_004_v4_3", "br2_004_v4_4"]
-        }
-    };
+    if (!tracks.length) return;
 
-    // Video icon click
-    videoBtn.addEventListener("click", function(e) {
-        e.preventDefault();
-        e.stopPropagation();
+    const unitFolder = `unit_${unit}`;
 
-        // Toggle video list
-        if (videoListContainer.style.display === "flex") {
-            videoListContainer.style.display = "none";
-            return;
-        }
+    tracks.forEach((track, index) => {
 
-        videoListContainer.innerHTML = "";
+        const btn = document.createElement("button");
 
-        // Check current page
-        if (!currentImages || currentImages.length === 0) return;
+        btn.textContent = `Video ${index + 1}`;
 
-        const pageSrc = currentImages[currentIndex];
+        btn.addEventListener("click", () => {
 
-        // Student Book pages only
-        if (!pageSrc || !pageSrc.includes("student-book-pages")) return;
+            const videoPath = `/video/${unitFolder}/${track}.Mp4`;
 
-        // Extract unit
-        const unitMatch = pageSrc.match(/unit_(\d+)/i);
-        if (!unitMatch) return;
+            console.log("Loading video:", videoPath);
 
-        const unit = parseInt(unitMatch[1]);
+            videoSource.src = videoPath;
 
-        // Extract page
-        const pageMatch = pageSrc.match(/page(\d+)/i);
-        if (!pageMatch) return;
+            videoPlayer.load();
 
-        const pageNum = parseInt(pageMatch[1]);
+            showVideoPlayer();
 
-        // Find available videos
-        const tracks = unitVideos[unit]?.[pageNum] || [];
-
-        // Do not display an empty video list
-        if (tracks.length === 0) return;
-
-        videoListContainer.style.display = "flex";
-
-        // Create video buttons
-        tracks.forEach((track, index) => {
-            const btn = document.createElement("button");
-            btn.textContent = `Video ${index + 1}`;
-
-            btn.addEventListener("click", async (event) => {
-                event.stopPropagation();
-
-                const videoPath = `/video/unit_${unit}/${track}.mp4`;
-
-                // Set video source
-                videoPlayer.pause();
-                videoSource.src = videoPath;
-                videoPlayer.load();
-
-                showVideoPlayer();
-
-                // Start playback
-                try {
-                    await videoPlayer.play();
-                } catch (error) {
-                    console.error("Could not start video:", error);
-                }
-
-                videoListContainer.style.display = "none";
-            });
-
-            videoListContainer.appendChild(btn);
         });
+
+        videoListContainer.appendChild(btn);
+
     });
 
-    // Close video list when clicking outside
-    window.addEventListener("click", () => {
-        videoListContainer.style.display = "none";
-    });
-}
+    videoListContainer.style.display = "flex";
+
+});
+
+// HIDE VIDEO LIST WHEN CLICKING OUTSIDE
+
+window.addEventListener("click", () => {
+    videoListContainer.style.display = "none";
+});
 /* =========================================================
    GAMES ENVIRONMENT
 ========================================================= */
