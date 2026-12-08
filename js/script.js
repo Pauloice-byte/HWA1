@@ -851,10 +851,11 @@ window.addEventListener("click", () => {
     audioListContainer.style.display = "none";
 });
 // ==========================
-// VIDEO FUNCTIONALITY FOR UNIT 1
+// VIDEO FUNCTIONALITY
 // ==========================
 
-const videoBtn = document.querySelector('a img[alt="Videos"]').parentElement;
+const videoBtn = document.querySelector('a img[alt="Videos"]')?.parentElement;
+
 const videoListContainer = document.createElement("div");
 videoListContainer.id = "video-list-container";
 document.body.appendChild(videoListContainer);
@@ -863,113 +864,153 @@ const videoPlayer = document.getElementById("slide-video");
 const videoSource = document.getElementById("video-source");
 const hideVideoBtn = document.getElementById("hide-video-btn");
 
-// Show video player and hide button
-function showVideoPlayer() {
-    videoPlayer.style.display = "block";
-    hideVideoBtn.style.display = "inline-block";
-}
+// Check that the required HTML elements exist
+if (!videoBtn || !videoPlayer || !videoSource || !hideVideoBtn) {
+    console.error("Video functionality: One or more required HTML elements are missing.");
+} else {
 
-// Hide video player when hide button is clicked
-hideVideoBtn.addEventListener("click", () => {
-    videoPlayer.pause();
-    videoPlayer.style.display = "none";
-    hideVideoBtn.style.display = "none";
-});
-
-// Double-click to toggle fullscreen
-videoPlayer.addEventListener("dblclick", () => {
-    if (!document.fullscreenElement) {
-        videoPlayer.requestFullscreen().catch(err => console.log(err));
-    } else {
-        document.exitFullscreen();
-    }
-});
-
-// Define videos for Unit 1
-const unitVideos = {
-     1: {
-        7: ["Headway-Openers---Beginner---Unit-1"],
-        10: ["Hw5e-Beginner-U01---Hello!"]
-        },
-     2: {
-        17: ["Headway-Openers---Beginner---Unit-2"],
-        20: ["Hw5e-Beginner-U02---About-Me"]
-        },
-    3: {
-        24: ["br2_004_v1_1","br2_004_v1_2"],
-        25: ["br2_004_v1_3"]
-    },
-
-    6: {
-        44: ["br2_004_v2_1"],
-        45: ["br2_004_v2_2","br2_004_v2_3"]
-    },
-
-    9: {
-        64: ["br2_004_v3_1", "br2_004_v3_2"],
-        65: ["br2_004_v3_3","br2_004_v3_4","br2_004_v3_5","br2_004_v3_6"]
-    },
-
-    12: {
-        84: ["br2_004_v4_1"],
-        85: ["br2_004_v4_2","br2_004_v4_3","br2_004_v4_4"]
-    }
-};
-
-// Click event for video icon (Student Book only)
-videoBtn.addEventListener("click", function(e) {
-    e.preventDefault();
-    e.stopPropagation();
-   // TOGGLE: hide if already visible
-    if (videoListContainer.style.display === "flex") {
-        videoListContainer.style.display = "none";
-        return;
+    // Show video player
+    function showVideoPlayer() {
+        videoPlayer.style.display = "block";
+        hideVideoBtn.style.display = "inline-block";
     }
 
-    // Clear previous buttons
-    videoListContainer.innerHTML = "";
-    videoListContainer.style.display = "flex";
-
-    if (currentImages.length === 0) return;
-
-    const pageSrc = currentImages[currentIndex];
-
-    // ONLY show videos for Student Book pages
-    if (!pageSrc.includes("student-book-pages")) return; // <- key change
-
-    // Extract unit number
-    const unitMatch = pageSrc.match(/unit_(\d+)/i);
-    if (!unitMatch) return;
-    const unit = parseInt(unitMatch[1]);
-
-    // Extract page number
-    const pageMatch = pageSrc.match(/page(\d+)/i);
-    if (!pageMatch) return;
-    const pageNum = parseInt(pageMatch[1]);
-
-    // Get videos for this page
-    const tracks = unitVideos[unit] ? unitVideos[unit][pageNum] || [] : [];
-
-    if (tracks.length === 0) return; // <- do nothing if no videos
-
-    tracks.forEach((track, index) => {
-        const btn = document.createElement("button");
-        btn.textContent = `Video ${index + 1}`;
-
-        btn.addEventListener("click", () => {
-            videoSource.src = `video/unit_${unit}/${track}.mp4`;
-            videoPlayer.load();
-            showVideoPlayer();
-        });
-
-        videoListContainer.appendChild(btn);
+    // Hide video player
+    hideVideoBtn.addEventListener("click", () => {
+        videoPlayer.pause();
+        videoPlayer.style.display = "none";
+        hideVideoBtn.style.display = "none";
+        videoSource.src = "";
+        videoPlayer.load();
     });
-});
 
-// Hide video list if click outside
-window.addEventListener("click", () => {
-    videoListContainer.style.display = "none";
-});
+    // Double-click to toggle fullscreen
+    videoPlayer.addEventListener("dblclick", () => {
+        if (!document.fullscreenElement) {
+            videoPlayer.requestFullscreen().catch(err => {
+                console.error("Fullscreen error:", err);
+            });
+        } else {
+            document.exitFullscreen();
+        }
+    });
+
+    // Display playback errors
+    videoPlayer.addEventListener("error", () => {
+        console.error("Video playback error:", videoPlayer.error);
+        alert("The video could not be loaded. Please check the video file and its location.");
+    });
+
+    // Video mapping
+    const unitVideos = {
+        1: {
+            7: ["Headway-Openers---Beginner---Unit-1"],
+            10: ["Hw5e-Beginner-U01---Hello!"]
+        },
+
+        2: {
+            17: ["Headway-Openers---Beginner---Unit-2"],
+            20: ["Hw5e-Beginner-U02---About-Me"]
+        },
+
+        3: {
+            24: ["br2_004_v1_1", "br2_004_v1_2"],
+            25: ["br2_004_v1_3"]
+        },
+
+        6: {
+            44: ["br2_004_v2_1"],
+            45: ["br2_004_v2_2", "br2_004_v2_3"]
+        },
+
+        9: {
+            64: ["br2_004_v3_1", "br2_004_v3_2"],
+            65: ["br2_004_v3_3", "br2_004_v3_4", "br2_004_v3_5", "br2_004_v3_6"]
+        },
+
+        12: {
+            84: ["br2_004_v4_1"],
+            85: ["br2_004_v4_2", "br2_004_v4_3", "br2_004_v4_4"]
+        }
+    };
+
+    // Video icon click
+    videoBtn.addEventListener("click", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        // Toggle video list
+        if (videoListContainer.style.display === "flex") {
+            videoListContainer.style.display = "none";
+            return;
+        }
+
+        videoListContainer.innerHTML = "";
+
+        // Check current page
+        if (!currentImages || currentImages.length === 0) return;
+
+        const pageSrc = currentImages[currentIndex];
+
+        // Student Book pages only
+        if (!pageSrc || !pageSrc.includes("student-book-pages")) return;
+
+        // Extract unit
+        const unitMatch = pageSrc.match(/unit_(\d+)/i);
+        if (!unitMatch) return;
+
+        const unit = parseInt(unitMatch[1]);
+
+        // Extract page
+        const pageMatch = pageSrc.match(/page(\d+)/i);
+        if (!pageMatch) return;
+
+        const pageNum = parseInt(pageMatch[1]);
+
+        // Find available videos
+        const tracks = unitVideos[unit]?.[pageNum] || [];
+
+        // Do not display an empty video list
+        if (tracks.length === 0) return;
+
+        videoListContainer.style.display = "flex";
+
+        // Create video buttons
+        tracks.forEach((track, index) => {
+            const btn = document.createElement("button");
+            btn.textContent = `Video ${index + 1}`;
+
+            btn.addEventListener("click", async (event) => {
+                event.stopPropagation();
+
+                const videoPath = `/video/unit_${unit}/${track}.mp4`;
+
+                // Set video source
+                videoPlayer.pause();
+                videoSource.src = videoPath;
+                videoPlayer.load();
+
+                showVideoPlayer();
+
+                // Start playback
+                try {
+                    await videoPlayer.play();
+                } catch (error) {
+                    console.error("Could not start video:", error);
+                }
+
+                videoListContainer.style.display = "none";
+            });
+
+            videoListContainer.appendChild(btn);
+        });
+    });
+
+    // Close video list when clicking outside
+    window.addEventListener("click", () => {
+        videoListContainer.style.display = "none";
+    });
+}
 /* =========================================================
    GAMES ENVIRONMENT
 ========================================================= */
