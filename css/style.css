@@ -44,9 +44,10 @@ body {
         ),
         url('../images/background.jpg');
 
-    background-size: cover;
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
+   background-attachment: fixed;
 }
 
 
@@ -168,8 +169,8 @@ body::before {
    ========================================================= */
 
 .control-icon {
-    width: 50px;
-    height: 50px;
+    width: 80px;
+    height: 80px;
 
     margin: 12px 0;
 
@@ -2407,8 +2408,8 @@ body::before {
     }
 
     .control-icon {
-        width: 44px;
-        height: 44px;
+        width: 100px;
+        height: 100px;
 
         margin: 9px 0;
     }
@@ -2453,8 +2454,8 @@ body::before {
     }
 
     .control-icon {
-        width: 42px;
-        height: 42px;
+        width: 100px;
+        height: 100px;
 
         margin: 8px 0;
     }
@@ -2527,8 +2528,8 @@ body::before {
 
 
     .control-icon {
-        width: 38px;
-        height: 38px;
+        width: 80px;
+        height: 80px;
 
         margin: 6px 0;
 
@@ -3160,4 +3161,2005 @@ select:focus-visible {
         left: calc(100% + 52px);
     }
 
+}
+/* =========================================================
+   GAMES ENVIRONMENT
+========================================================= */
+
+#games-environment {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+  background: linear-gradient(
+    180deg,
+    rgba(22, 91, 116, 0.97),
+    rgba(13, 57, 73, 0.98)
+);
+    color: #ffffff;
+    overflow-y: auto;
+    font-family: inherit;
+}
+
+#games-environment.active {
+    display: block;
+}
+
+.games-screen {
+    display: none;
+    width: 100%;
+    min-height: 100%;
+    padding: 65px 30px 45px;
+    text-align: center;
+}
+
+.games-screen.active {
+    display: block;
+}
+
+.games-header {
+    margin: 0 auto 45px;
+}
+
+.games-label {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #41d6a0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.games-header h1 {
+    margin: 0 0 12px;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+}
+
+.games-header p {
+    color: #a9c4bf;
+    font-size: 15px;
+}
+
+.games-header strong {
+    color: #41d6a0;
+}
+
+
+/* UNIT SELECTION */
+
+#games-unit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(130px, 190px));
+    justify-content: center;
+    gap: 18px;
+    max-width: 900px;
+    margin: 0 auto 40px;
+}
+
+.games-unit-card {
+    min-height: 110px;
+    border: 1px solid rgba(65, 214, 160, 0.2);
+    border-radius: 14px;
+    background: rgba(15, 48, 46, 0.85);
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.games-unit-card:hover {
+    border-color: #41d6a0;
+    background: #124b40;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+/* GAMES HUB */
+
+#games-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 300px));
+    justify-content: center;
+    gap: 22px;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.game-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 190px;
+    padding: 25px;
+    border: 1px solid rgba(65, 214, 160, 0.2);
+    border-radius: 16px;
+    background: rgba(15, 48, 46, 0.85);
+    color: #ffffff;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.game-card:hover:not(.disabled) {
+    border-color: #41d6a0;
+    background: #12433c;
+    transform: translateY(-5px);
+}
+
+.game-card-number {
+    margin-bottom: 18px;
+    color: #41d6a0;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.game-card-title {
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.game-card-description {
+    color: #a9c4bf;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.game-coming-soon {
+    margin-top: 15px;
+    color: #e6bd6a;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.game-card.disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* NAVIGATION BUTTONS */
+
+#change-game-unit-btn,
+#games-exit-btn,
+#games-hub-exit-btn {
+    padding: 11px 22px;
+    border: 1px solid rgba(65, 214, 160, 0.4);
+    border-radius: 8px;
+    background: transparent;
+    color: #41d6a0;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#change-game-unit-btn {
+    margin: -20px 0 35px;
+}
+
+#change-game-unit-btn:hover,
+#games-exit-btn:hover,
+#games-hub-exit-btn:hover {
+    background: #124b40;
+    color: #ffffff;
+}
+
+
+/* GAME VIEWER */
+
+#game-viewer {
+    display: none;
+    position: absolute;
+    inset: 0;
+    flex-direction: column;
+    background: #071817;
+}
+
+#game-viewer.active {
+    display: flex;
+}
+
+.game-viewer-header {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 55px;
+    padding: 8px 20px;
+    background: #0c2927;
+    border-bottom: 1px solid rgba(65, 214, 160, 0.2);
+}
+
+#game-viewer-unit-label {
+    color: #41d6a0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+#hide-game-btn {
+    padding: 9px 16px;
+    border: 1px solid rgba(65, 214, 160, 0.4);
+    border-radius: 7px;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+#hide-game-btn:hover {
+    background: #124b40;
+}
+
+#game-frame {
+    width: 100%;
+    flex: 1;
+    border: none;
+    background: #ffffff;
+}
+
+
+/* RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .games-screen {
+        padding: 45px 18px 30px;
+    }
+
+    #games-unit-grid {
+        grid-template-columns: repeat(3, minmax(80px, 1fr));
+        gap: 12px;
+    }
+
+    .games-unit-card {
+        min-height: 85px;
+        font-size: 16px;
+    }
+
+    #games-card-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+    }
+
+    .game-card {
+        min-height: 150px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    #games-unit-grid {
+        grid-template-columns: repeat(2, minmax(100px, 1fr));
+    }
+
+    .games-header {
+        margin-bottom: 30px;
+    }
+
+}
+/* =========================================================
+   SIDEBAR TOGGLE SYSTEM
+   ========================================================= */
+
+/* =========================================================
+   SIDEBAR TOGGLE — TOP POSITION
+   ========================================================= */
+
+#sidebar-toggle {
+    position: fixed;
+    top: 15px;
+    left: 90px;
+
+    transform: none;
+
+    width: 30px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    font-size: 22px;
+    font-weight: 600;
+
+    color: #ffffff;
+    background: rgba(13, 57, 73, 0.95);
+
+    border: 1px solid rgba(72, 224, 130, 0.25);
+    border-radius: 0 8px 8px 0;
+
+    cursor: pointer;
+    z-index: 6000;
+
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.25);
+
+    transition:
+        left 0.3s ease,
+        background 0.2s ease;
+}
+
+#sidebar-toggle:hover {
+    background: #165b74;
+}
+
+/* Sidebar visible */
+
+body:not(.sidebar-hidden) #sidebar-toggle {
+    left: 90px;
+}
+
+/* Sidebar hidden */
+
+body.sidebar-hidden #sidebar-toggle {
+    left: 0;
+}
+
+/* Responsive positioning */
+
+@media (min-width: 1400px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 94px;
+    }
+}
+
+@media (max-width: 1100px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 78px;
+    }
+}
+
+@media (max-width: 850px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 70px;
+    }
+}
+
+@media (max-width: 600px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 62px;
+    }
+}
+
+@media (max-width: 420px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 56px;
+    }
+}
+
+
+/* =========================================================
+   SMOOTH SIDEBAR TRANSITIONS
+   ========================================================= */
+
+.control-bar,
+.slide-container {
+    transition:
+        left 0.3s ease,
+        width 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* =========================================================
+   HIDDEN SIDEBAR
+   ========================================================= */
+
+body.sidebar-hidden .control-bar {
+    transform: translateX(-100%);
+}
+
+body.sidebar-hidden .slide-container {
+    left: 0;
+    width: 100%;
+}
+
+body.sidebar-hidden #sidebar-toggle {
+    left: 0;
+    border-left: 1px solid rgba(72, 224, 130, 0.25);
+    border-radius: 0 9px 9px 0;
+}
+
+
+/* =========================================================
+   NAVIGATION ADJUSTMENT
+   ========================================================= */
+
+body.sidebar-hidden #prev-btn {
+    left: 35px;
+}
+
+
+/* =========================================================
+   RESTORE SIDEBAR POSITION
+   ========================================================= */
+
+body:not(.sidebar-hidden) #sidebar-toggle {
+    left: 90px;
+}
+
+
+/* =========================================================
+   MOBILE ADJUSTMENTS
+   ========================================================= */
+
+@media (max-width: 1100px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 78px;
+    }
+}
+
+@media (max-width: 850px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 70px;
+    }
+}
+
+@media (max-width: 600px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 62px;
+    }
+}
+
+@media (max-width: 420px) {
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 56px;
+    }
+}
+/* =========================================================
+   NAVIGATION BUTTONS — HOVER TO REVEAL
+   ========================================================= */
+
+#prev-btn,
+#next-btn {
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+/* Show buttons when hovering over them */
+
+#prev-btn:hover,
+#next-btn:hover {
+    opacity: 1;
+}
+
+/* Keep buttons visible when selected using the keyboard */
+
+#prev-btn:focus-visible,
+#next-btn:focus-visible {
+    opacity: 1;
+}
+/* =========================================================
+   ZOOM AND SCROLL FIX
+   ========================================================= */
+
+/* Allow scrolling in both directions */
+.slide-container {
+    overflow: auto !important;
+    scroll-behavior: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent the image from shrinking */
+#slide-image {
+    flex-shrink: 0;
+}
+
+/* When zoomed, start from the top-left corner */
+.slide-container.is-zoomed .slide-wrapper {
+    width: max-content;
+    height: max-content;
+    min-width: 100%;
+    min-height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+/* =====================================================
+   PRACTICE BUTTON
+===================================================== */
+
+#practice-btn {
+
+    position: fixed;
+
+    top: 20px;
+    right: 25px;
+
+    z-index: 5000;
+
+    display: none;
+
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: linear-gradient(
+    180deg,
+    rgba(22, 91, 116, 0.97),
+    rgba(13, 57, 73, 0.98)
+);
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.15);
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+
+}
+
+
+#practice-btn:hover {
+
+    background: linear-gradient(
+    180deg,
+    rgba(22, 91, 116, 0.97),
+    rgba(13, 57, 73, 0.98)
+);
+
+    transform: translateY(-2px);
+
+}
+
+
+#practice-btn span {
+
+    font-size: 17px;
+
+}
+
+
+/* =====================================================
+   PRACTICE ENVIRONMENT
+===================================================== */
+
+#practice-environment {
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: #f3f7f7;
+
+    z-index: 99990;
+
+    display: none;
+
+}
+
+
+#practice-environment.active {
+
+    display: block;
+
+}
+
+
+/* =====================================================
+   PRACTICE VIEWER
+===================================================== */
+
+#practice-viewer {
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.practice-viewer-header {
+
+    height: 65px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 25px;
+
+    background: linear-gradient(
+    180deg,
+    rgba(22, 91, 116, 0.97),
+    rgba(13, 57, 73, 0.98)
+);
+
+    color: white;
+
+}
+
+
+.practice-viewer-header div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+}
+
+
+.practice-viewer-header span {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.7;
+
+}
+
+
+.practice-viewer-header strong {
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+
+}
+
+
+#hide-practice-btn {
+
+    padding: 10px 17px;
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    border-radius: 5px;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+}
+
+
+#hide-practice-btn:hover {
+
+    background: rgba(255,255,255,0.12);
+
+}
+
+
+/* =====================================================
+   PRACTICE IFRAME
+===================================================== */
+
+#practice-frame {
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+
+    background: #f3f7f7;
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    #practice-btn {
+
+        top: 12px;
+        right: 12px;
+
+        padding: 10px 15px;
+
+        font-size: 11px;
+
+    }
+
+    .practice-viewer-header {
+
+        padding: 0 12px;
+
+    }
+
+}
+#game-viewer {
+    background: #071b20;
+}
+
+#game-frame {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: #071b20;
+    opacity: 1;
+}
+/* =================================
+   PROTECT PRESENTATION IMAGES
+================================= */
+
+#slide-image {
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+    pointer-events: auto;
+}
+/* =========================================================
+   ANDROID SIDEBAR ICON FIX
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .control-bar {
+        width: 62px;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .control-icon {
+        width: 48px !important;
+        height: 48px !important;
+
+        min-width: 48px;
+        min-height: 48px;
+
+        margin: 5px auto !important;
+        padding: 5px !important;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .control-icon img,
+    .control-icon svg {
+        width: 28px !important;
+        height: 28px !important;
+
+        max-width: 100%;
+        max-height: 100%;
+
+        object-fit: contain;
+    }
+}
+
+
+/* VERY SMALL ANDROID SCREENS */
+
+@media (max-width: 420px) {
+
+    .control-bar {
+        width: 56px;
+    }
+
+    .control-icon {
+        width: 42px !important;
+        height: 42px !important;
+
+        min-width: 42px;
+        min-height: 42px;
+
+        margin: 4px auto !important;
+    }
+
+    .control-icon img,
+    .control-icon svg {
+        width: 25px !important;
+        height: 25px !important;
+    }
+}
+/* =========================================================
+   SCROLLABLE SIDEBAR — INVISIBLE SCROLLBAR
+========================================================= */
+
+.control-bar {
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    height: 100vh;
+    height: 100dvh;
+
+    box-sizing: border-box;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    -webkit-overflow-scrolling: touch;
+}
+
+.control-bar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+}
+/* =========================================================
+   DROPDOWN PANELS — OUTSIDE SCROLLABLE SIDEBAR
+========================================================= */
+
+.dropdown-content {
+    position: fixed !important;
+
+    z-index: 100000 !important;
+
+    max-height: calc(100vh - 20px);
+    max-height: calc(100dvh - 20px);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    display: none !important;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.dropdown-content.dropdown-open {
+    display: flex !important;
+}
+
+.dropdown-content::-webkit-scrollbar {
+    display: none;
+}
+/* =========================================================
+   ACADEMIA POLIGLOTA — NEW PLATFORM DESIGN
+   VISUAL REDESIGN LAYER
+   ========================================================= */
+
+
+/* =========================================================
+   1. DESIGN SYSTEM
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --nav-width: 300px;
+
+    --teal-dark: #04282B;
+    --teal-mid: #073A3D;
+    --teal-light: #0A4A4D;
+
+    --teal-accent: #20C1B6;
+    --teal-bright: #3FD6CA;
+
+    --gold: #F0C34E;
+
+    --page-background: #EEF6F6;
+
+    --text-dark: #173C3D;
+    --text-muted: #789493;
+}
+
+
+/* =========================================================
+   2. GLOBAL BACKGROUND
+   ========================================================= */
+
+html,
+body {
+    font-family: 'Inter', sans-serif !important;
+    background: var(--page-background) !important;
+    color: var(--text-dark);
+}
+
+body {
+    background-image: none !important;
+}
+
+body::before {
+    display: none !important;
+}
+
+
+/* =========================================================
+   3. SIDEBAR
+   ========================================================= */
+
+.control-bar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: var(--nav-width);
+    height: 100vh;
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+
+    gap: 5px;
+
+    padding: 125px 18px 28px;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background:
+        radial-gradient(
+            140% 50% at 0% 0%,
+            rgba(32, 193, 182, 0.28),
+            transparent 55%
+        ),
+        radial-gradient(
+            120% 40% at 100% 100%,
+            rgba(32, 193, 182, 0.16),
+            transparent 60%
+        ),
+        linear-gradient(
+            180deg,
+            #0A4A4D 0%,
+            #073A3D 50%,
+            #04282B 100%
+        ) !important;
+
+    border-right: none !important;
+
+    box-shadow:
+        6px 0 30px rgba(4, 40, 43, 0.28);
+
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+
+    z-index: 5000;
+
+    scrollbar-width: none;
+}
+
+
+/* Hide scrollbar */
+
+.control-bar::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Decorative gold edge */
+
+.control-bar::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 2px;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(240, 195, 78, 0.9) 18%,
+            rgba(240, 195, 78, 0.2) 60%,
+            transparent
+        );
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   4. SIDEBAR LOGO
+   ========================================================= */
+
+.control-bar::before {
+    content: "";
+
+    position: absolute;
+
+    top: 25px;
+    left: 24px;
+
+    width: 205px;
+    height: 70px;
+
+    background-image: url('../images/logo.png');
+
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: contain;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   5. NAVIGATION ITEMS
+   ========================================================= */
+
+.control-bar > a,
+.control-bar > .dropdown {
+    position: relative;
+
+    width: 100%;
+    min-height: 64px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 14px;
+
+    padding: 3px 12px 3px 4px;
+
+    border: 1px solid transparent;
+    border-radius: 15px;
+
+    background: transparent;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+/* Hover */
+
+.control-bar > a:hover,
+.control-bar > .dropdown:hover {
+    background: rgba(255, 255, 255, 0.07);
+
+    border-color:
+        rgba(255, 255, 255, 0.10);
+}
+
+
+/* =========================================================
+   6. NAVIGATION ICON TILES
+   ========================================================= */
+
+.control-bar .control-icon {
+    width: 58px !important;
+    height: 58px !important;
+
+    min-width: 58px;
+    min-height: 58px;
+
+    flex: 0 0 58px;
+
+    margin: 0 !important;
+
+    padding: 9px !important;
+
+    object-fit: contain;
+
+    border-radius: 17px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.16),
+            transparent 50%
+        ),
+        linear-gradient(
+            160deg,
+            #2C7376 0%,
+            #0F4D50 50%,
+            #072F32 100%
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.14);
+
+    box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.3),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.35),
+        0 8px 16px rgba(0, 0, 0, 0.25);
+
+    transform: none !important;
+
+    filter: none !important;
+
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Icon hover */
+
+.control-bar > a:hover .control-icon,
+.control-bar > .dropdown:hover .control-icon {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.22),
+            transparent 50%
+        ),
+        linear-gradient(
+            160deg,
+            #3FD6CA 0%,
+            #149A92 50%,
+            #075450 100%
+        );
+
+    box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.45),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.3),
+        0 8px 20px rgba(32, 193, 182, 0.3);
+}
+
+
+/* =========================================================
+   7. NAVIGATION LABELS
+   ========================================================= */
+
+.control-bar > a::after,
+.control-bar > .dropdown::after {
+    flex: 1;
+
+    color: #DCEFEE;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    letter-spacing: 0;
+
+    text-align: left;
+
+    white-space: nowrap;
+}
+
+
+/* Home */
+
+#home-btn::after {
+    content: "Home";
+}
+
+
+/* Student Book */
+
+.control-bar > .dropdown:nth-of-type(1)::after {
+    content: "Student Book";
+}
+
+
+/* Activity Book */
+
+.control-bar > .dropdown:nth-of-type(2)::after {
+    content: "Activity Book";
+}
+
+
+/* Audio */
+
+#audio-btn::after {
+    content: "Audio";
+}
+
+
+/* Video */
+
+.control-bar > a:nth-of-type(3)::after {
+    content: "Videos";
+}
+
+
+/* Edit */
+
+#edit-btn::after {
+    content: "Edit";
+}
+
+
+/* Whiteboard */
+
+#whiteboard-btn::after {
+    content: "Whiteboard";
+}
+
+
+/* Games */
+
+#games-btn::after {
+    content: "Challenges";
+}
+
+
+/* =========================================================
+   ACTIVE NAVIGATION ITEM
+========================================================= */
+
+.control-bar > a.active-section,
+.control-bar > .dropdown.active-section {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(32, 193, 182, 0.30),
+            rgba(32, 193, 182, 0.05)
+        );
+
+    border-color:
+        rgba(64, 214, 204, 0.38);
+}
+
+
+.control-bar > a.active-section::after,
+.control-bar > .dropdown.active-section::after {
+
+    color: #ffffff;
+
+    font-weight: 700;
+}
+
+
+.control-bar > a.active-section::before,
+.control-bar > .dropdown.active-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    right: 15px;
+    top: 50%;
+
+    width: 7px;
+    height: 7px;
+
+    transform: translateY(-50%);
+
+    border-radius: 50%;
+
+    background: var(--gold);
+
+    box-shadow:
+        0 0 10px rgba(240, 195, 78, 0.8);
+}
+
+
+/* =========================================================
+   9. NAVIGATION GROUP LABELS
+   ========================================================= */
+
+#audio-btn {
+    margin-top: 25px;
+}
+
+#audio-btn::before {
+    content: "MEDIA";
+
+    position: absolute;
+
+    left: 12px;
+    top: -25px;
+
+    color: #86C3BF;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 0.16em;
+}
+
+
+#edit-btn {
+    margin-top: 25px;
+}
+
+#edit-btn::before {
+    content: "CLASSROOM";
+
+    position: absolute;
+
+    left: 12px;
+    top: -25px;
+
+    color: #86C3BF;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 0.16em;
+}
+
+
+/* =========================================================
+   10. DROPDOWN BEHAVIOUR
+   ========================================================= */
+
+.control-bar > .dropdown {
+    position: relative;
+    justify-content: flex-start;
+}
+
+.dropdown-content {
+    background:
+        linear-gradient(
+            145deg,
+            #123C3E,
+            #06282B
+        ) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================================================
+   11. MAIN CONTENT AREA
+   ========================================================= */
+
+.slide-container {
+    position: absolute;
+
+    left: var(--nav-width) !important;
+    top: 0;
+
+    width: calc(100% - var(--nav-width)) !important;
+    height: 100vh;
+
+    background:
+        radial-gradient(
+            ellipse at 75% 20%,
+            rgba(32, 193, 182, 0.08),
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #F8FCFC 0%,
+            #EEF6F6 55%,
+            #E5F2F1 100%
+        ) !important;
+
+    background-image:
+        radial-gradient(
+            ellipse at 75% 20%,
+            rgba(32, 193, 182, 0.08),
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #F8FCFC 0%,
+            #EEF6F6 55%,
+            #E5F2F1 100%
+        ) !important;
+
+    overflow: auto !important;
+}
+
+
+/* =========================================================
+   12. PRESENTATION IMAGE
+   ========================================================= */
+
+#slide-image {
+    border-radius: 5px;
+
+    box-shadow:
+        0 18px 50px rgba(20, 65, 65, 0.16);
+}
+
+
+/* Hide empty homepage image */
+
+#slide-image[src=""] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   13. HOMEPAGE VISUAL
+   ========================================================= */
+
+.slide-container:has(#slide-image[src=""]) .slide-wrapper {
+    position: relative;
+
+    min-height: 100%;
+}
+
+
+/* Homepage heading */
+
+.slide-container:has(#slide-image[src=""]) .slide-wrapper::before {
+    content:
+        "ACADEMIA POLIGLOTA\A Your Global Learning Platform";
+
+    position: absolute;
+
+    top: 17%;
+    left: 9%;
+
+    z-index: 2;
+
+    white-space: pre-line;
+
+    color: #17494A;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: clamp(25px, 3.2vw, 43px);
+    font-weight: 800;
+
+    line-height: 1.5;
+
+    letter-spacing: -1.2px;
+}
+
+
+/* Decorative map / connection artwork */
+
+.slide-container:has(#slide-image[src=""]) .slide-wrapper::after {
+    content: "";
+
+    position: absolute;
+
+    right: 5%;
+    bottom: 5%;
+
+    width: 65%;
+    height: 65%;
+
+    z-index: 0;
+
+    pointer-events: none;
+
+    opacity: 0.75;
+
+    background-image:
+        radial-gradient(circle at 20% 40%, #20C1B6 0 4px, transparent 5px),
+        radial-gradient(circle at 45% 25%, #F0C34E 0 4px, transparent 5px),
+        radial-gradient(circle at 70% 45%, #20C1B6 0 4px, transparent 5px),
+        radial-gradient(circle at 82% 75%, #20C1B6 0 4px, transparent 5px),
+        radial-gradient(circle at 35% 78%, #F0C34E 0 4px, transparent 5px);
+
+    background-repeat: no-repeat;
+
+    filter: drop-shadow(0 4px 8px rgba(20, 100, 95, 0.1));
+}
+
+
+/* =========================================================
+   14. SIDEBAR TOGGLE
+   ========================================================= */
+
+#sidebar-toggle {
+    left: var(--nav-width) !important;
+
+    width: 32px;
+    height: 40px;
+
+    color: #ffffff;
+
+    background: #075450 !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 0 9px 9px 0;
+
+    box-shadow:
+        4px 0 15px rgba(0, 0, 0, 0.18);
+
+    z-index: 6000;
+}
+
+body:not(.sidebar-hidden) #sidebar-toggle {
+    left: var(--nav-width) !important;
+}
+
+body.sidebar-hidden #sidebar-toggle {
+    left: 0 !important;
+}
+
+body.sidebar-hidden .control-bar {
+    transform: translateX(-100%);
+}
+
+body.sidebar-hidden .slide-container {
+    left: 0 !important;
+    width: 100% !important;
+}
+
+
+/* =========================================================
+   15. PRESENTATION NAVIGATION
+   ========================================================= */
+
+#prev-btn {
+    left: calc(var(--nav-width) + 20px) !important;
+}
+
+body.sidebar-hidden #prev-btn {
+    left: 35px !important;
+}
+
+
+/* =========================================================
+   16. MEDIA PANELS
+   ========================================================= */
+
+#audio-list-container,
+#video-list-container,
+#presentation-list-container,
+#presentations-unit-container {
+    left: calc(var(--nav-width) + 22px);
+}
+
+#slide-audio {
+    left: calc(var(--nav-width) + 22px);
+}
+
+#whiteboard {
+    left: calc(var(--nav-width) + 20px);
+    width: calc(100% - var(--nav-width) - 40px);
+}
+
+
+/* =========================================================
+   17. PRACTICE BUTTON
+   ========================================================= */
+
+#practice-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #0E7C77,
+            #05403E
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 8px 20px rgba(4, 64, 62, 0.2);
+}
+
+#practice-btn:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #149A92,
+            #075450
+        );
+}
+
+
+/* =========================================================
+   18. RESPONSIVE SIDEBAR
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    :root {
+        --nav-width: 250px;
+    }
+
+    .control-bar {
+        padding-left: 13px;
+        padding-right: 13px;
+    }
+
+    .control-bar::before {
+        left: 18px;
+        width: 185px;
+    }
+
+}
+
+
+/* =========================================================
+   19. MOBILE SIDEBAR
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    :root {
+        --nav-width: 76px;
+    }
+
+    .control-bar {
+        width: 76px;
+
+        padding: 15px 8px;
+
+        align-items: center;
+    }
+
+    .control-bar::before {
+        top: 18px;
+        left: 12px;
+
+        width: 50px;
+        height: 42px;
+
+        background-image: url('../images/logo.png');
+    }
+
+    .control-bar > a,
+    .control-bar > .dropdown {
+        width: 58px;
+        min-height: 60px;
+
+        justify-content: center;
+
+        padding: 0;
+    }
+
+    .control-bar .control-icon {
+        width: 48px !important;
+        height: 48px !important;
+
+        min-width: 48px;
+        min-height: 48px;
+
+        flex-basis: 48px;
+    }
+
+    .control-bar > a::after,
+    .control-bar > .dropdown::after {
+        display: none;
+    }
+
+    .control-bar > a::before {
+        display: none;
+    }
+
+    #audio-btn,
+    #edit-btn {
+        margin-top: 15px;
+    }
+
+    #audio-btn::before,
+    #edit-btn::before {
+        display: none;
+    }
+
+    .slide-container {
+        left: 76px !important;
+        width: calc(100% - 76px) !important;
+    }
+
+    #sidebar-toggle {
+        left: 76px !important;
+    }
+
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 76px !important;
+    }
+
+    body.sidebar-hidden #sidebar-toggle {
+        left: 0 !important;
+    }
+
+    #prev-btn {
+        left: 88px !important;
+    }
+
+    body.sidebar-hidden #prev-btn {
+        left: 35px !important;
+    }
+
+    #audio-list-container,
+    #video-list-container,
+    #presentation-list-container,
+    #presentations-unit-container {
+        left: 88px;
+        max-width: calc(100vw - 100px);
+    }
+
+    #slide-audio {
+        left: 88px;
+        width: calc(100vw - 105px);
+    }
+
+    #whiteboard {
+        left: 88px;
+        width: calc(100% - 100px);
+    }
+
+}
+
+
+/* =========================================================
+   20. SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+    :root {
+        --nav-width: 64px;
+    }
+
+    .control-bar {
+        width: 64px;
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .control-bar::before {
+        left: 9px;
+        width: 45px;
+    }
+
+    .control-bar > a,
+    .control-bar > .dropdown {
+        width: 54px;
+    }
+
+    .control-bar .control-icon {
+        width: 44px !important;
+        height: 44px !important;
+
+        min-width: 44px;
+        min-height: 44px;
+
+        flex-basis: 44px;
+    }
+
+    .slide-container {
+        left: 64px !important;
+        width: calc(100% - 64px) !important;
+    }
+
+    #sidebar-toggle,
+    body:not(.sidebar-hidden) #sidebar-toggle {
+        left: 64px !important;
+    }
+
+    #prev-btn {
+        left: 76px !important;
+    }
+
+    #audio-list-container,
+    #video-list-container,
+    #presentation-list-container,
+    #presentations-unit-container {
+        left: 76px;
+    }
+
+    #slide-audio {
+        left: 76px;
+        width: calc(100vw - 90px);
+    }
+
+    #whiteboard {
+        left: 76px;
+        width: calc(100% - 88px);
+    }
+
+}
+
+
+/* =========================================================
+   21. ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .control-bar,
+    .control-bar *,
+    .slide-container {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+/* =========================================================
+   PLATFORM DESIGN — FIXES
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   1. MAKE SIDEBAR LABELS BOLD
+   --------------------------------------------------------- */
+
+.control-bar > a::after,
+.control-bar .dropdown::after {
+    font-weight: 700 !important;
+}
+
+
+/* ---------------------------------------------------------
+   2. RESTORE STUDENT BOOK AND ACTIVITY BOOK CLICKS
+   --------------------------------------------------------- */
+
+/* Keep the dropdown containers interactive */
+.control-bar .dropdown {
+    position: relative;
+    z-index: 20;
+    pointer-events: auto !important;
+    cursor: pointer;
+}
+
+/* Make sure the actual icons receive clicks */
+.control-bar .dropdown-btn {
+    position: relative;
+    z-index: 21;
+    pointer-events: auto !important;
+    cursor: pointer;
+}
+
+/* Keep decorative pseudo-elements from blocking clicks */
+.control-bar::before,
+.control-bar::after,
+.control-bar > a::before,
+.control-bar > a::after,
+.control-bar .dropdown::before,
+.control-bar .dropdown::after {
+    pointer-events: none !important;
+}
+
+/* Keep dropdown menus above the sidebar */
+.dropdown-content {
+    z-index: 5000 !important;
+}
+
+
+/* ---------------------------------------------------------
+   3. RESTORE THE BACKGROUND IMAGE
+   --------------------------------------------------------- */
+
+.slide-container {
+    background-color: transparent !important;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 18, 24, 0.10),
+            rgba(5, 18, 24, 0.10)
+        ),
+        url("../images/background.jpg") !important;
+
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed;
+}
+/* =========================================================
+   STUDENT BOOK / ACTIVITY BOOK DROPDOWNS
+   ========================================================= */
+
+.dropdown-content {
+    position: fixed !important;
+
+    display: none !important;
+
+    flex-direction: column !important;
+
+    min-width: 160px;
+
+    max-height: calc(100vh - 20px);
+
+    overflow-y: auto;
+
+    z-index: 10000 !important;
+
+    pointer-events: none;
+}
+
+/* OPEN MENU */
+
+.dropdown-content.dropdown-open {
+    display: flex !important;
+
+    visibility: visible !important;
+
+    opacity: 1 !important;
+
+    pointer-events: auto !important;
+}
+
+/* MENU LINKS */
+
+.dropdown-content a {
+    display: flex !important;
+
+    align-items: center;
+
+    padding: 12px 18px;
+
+    color: #DCEFEE !important;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background: rgba(32, 193, 182, 0.2);
+    color: #ffffff !important;
+}
+/* =========================================================
+   AUDIO PLAYER CLOSE BUTTON
+========================================================= */
+
+#hide-audio-btn {
+    position: fixed;
+
+    bottom: 90px;
+    left: calc(var(--nav-width) + 22px);
+
+    z-index: 6001;
+
+    display: none;
+
+    padding: 9px 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 7px;
+
+    background: #073A3D;
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+#hide-audio-btn:hover {
+    background: #0A4A4D;
+}
+
+@media (max-width: 600px) {
+    #hide-audio-btn {
+        left: 88px;
+    }
+}
+
+@media (max-width: 420px) {
+    #hide-audio-btn {
+        left: 76px;
+    }
 }
