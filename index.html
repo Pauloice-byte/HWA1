@@ -472,7 +472,7 @@ function checkTeacherPassword() {
         document.getElementById("password-error");
 
     const correctPassword =
-        "angola";
+        "angola1";
 
 
     if (password === correctPassword) {
@@ -528,6 +528,9 @@ window.addEventListener("load", function() {
 </script>
 
     
+<!-- SIDEBAR TOGGLE -->
+<button id="sidebar-toggle" aria-label="Hide sidebar">‹</button>
+
 <!-- Vertical control bar -->
 
 <div class="control-bar">
@@ -573,7 +576,7 @@ window.addEventListener("load", function() {
     </div>
 
 <!-- PRESENTATION BUTTONS -->
-    </a>
+
     <a href="#" id="audio-btn"><img src="images/control-panel-icons/audio-icon.png" alt="Audios" class="control-icon"></a>
     <a href="#"><img src="images/control-panel-icons/video-icon.png" alt="Videos" class="control-icon"></a>
    <a href="#" id="edit-btn">
@@ -582,7 +585,7 @@ window.addEventListener("load", function() {
     <img src="images/control-panel-icons/whiteboard-icon.png" alt="Whiteboard" class="control-icon">
    </a>
    <a href="#" id="games-btn">
-    <img src="images/control-panel-icons/games-icon.png" alt="Games" class="control-icon">
+    <img src="images/control-panel-icons/games-icon.png" alt="Challenges" class="control-icon">
 </a>
 
 </div>
@@ -592,6 +595,48 @@ window.addEventListener("load", function() {
     <div class="slide-wrapper">
     <img id="slide-image" src="" alt="Slide Image">
     <canvas id="edit-canvas"></canvas>
+</div>
+    <!-- ==========================
+     PRACTICE BUTTON
+========================== -->
+
+<button id="practice-btn">
+    PRACTICE
+    <span>↗</span>
+</button>
+
+
+<!-- ==========================
+     PRACTICE ENVIRONMENT
+========================== -->
+
+<div id="practice-environment">
+
+    <div id="practice-viewer">
+
+        <div class="practice-viewer-header">
+
+            <div>
+                <span>ACADEMIA POLIGLOTA</span>
+                <strong id="practice-page-label">
+                    UNIT 01
+                </strong>
+            </div>
+
+            <button id="hide-practice-btn">
+                ✕ Close
+            </button>
+
+        </div>
+
+        <iframe
+            id="practice-frame"
+            title="Poliglota Practice Environment"
+            allow="autoplay"
+        ></iframe>
+
+    </div>
+
 </div>
     <button id="prev-btn">&#9664;</button>
     <button id="next-btn">&#9654;</button>
@@ -633,11 +678,8 @@ window.addEventListener("load", function() {
 </button>
 
 <!-- Hide Audio Button -->
-<button
-    id="hide-audio-btn"
-    style="display:none; position:fixed; bottom:90px; left:120px; z-index:2001; padding:4px 8px;"
->
-    Hide Player
+<button id="hide-audio-btn">
+    ✕ Hide Player
 </button>
 <!-- ==========================
      EDIT TRAY
@@ -658,44 +700,127 @@ window.addEventListener("load", function() {
     <button class="edit-tool-btn" id="text-tool">🔤</button>
     <button class="edit-tool-btn" id="clear-tool">🗑️</button>
     
-</button>
-</div>
-<!-- ==========================
-     GAMES HUB
-========================== -->
-
-<div id="games-hub">
-
-    <div class="game-card" data-game="hangman">
-        Hangman
-    </div>
-
-    <div class="game-card" data-game="poliglota-around">
-        Poliglota Around
-    </div>
-
-    <div class="game-card" data-game="scattergories">
-        Scattergories
-    </div>
-
-    <div class="game-card" data-game="trivia">
-        Trivia
-    </div>
-
-</div>
-<!-- ==========================
-     GAME VIEWER
-========================== -->
-
-<div id="game-viewer">
-
-    <iframe id="game-frame"></iframe>
 
 </div>
 
-<button id="hide-game-btn">
-    Close Game
-</button>
+<!-- =====================================================
+     GAMES ENVIRONMENT
+===================================================== -->
+
+<div id="games-environment">
+
+    <!-- UNIT SELECTION -->
+    <section id="games-unit-screen" class="games-screen">
+
+        <div class="games-header">
+            <span class="games-label">ACADEMIA POLIGLOTA</span>
+            <h1>Select Your Unit</h1>
+            <p>Choose one of the 12 units before starting a game.</p>
+        </div>
+
+        <div id="games-unit-grid">
+
+            <button class="games-unit-card" data-unit="1">Unit 01</button>
+            <button class="games-unit-card" data-unit="2">Unit 02</button>
+            <button class="games-unit-card" data-unit="3">Unit 03</button>
+            <button class="games-unit-card" data-unit="4">Unit 04</button>
+            <button class="games-unit-card" data-unit="5">Unit 05</button>
+            <button class="games-unit-card" data-unit="6">Unit 06</button>
+            <button class="games-unit-card" data-unit="7">Unit 07</button>
+            <button class="games-unit-card" data-unit="8">Unit 08</button>
+            <button class="games-unit-card" data-unit="9">Unit 09</button>
+            <button class="games-unit-card" data-unit="10">Unit 10</button>
+            <button class="games-unit-card" data-unit="11">Unit 11</button>
+            <button class="games-unit-card" data-unit="12">Unit 12</button>
+
+        </div>
+
+        <button id="games-exit-btn">Return to Presentation</button>
+
+    </section>
+
+
+    <!-- GAMES HUB -->
+    <section id="games-hub" class="games-screen">
+
+        <div class="games-header">
+            <span class="games-label">ACADEMIA POLIGLOTA</span>
+            <h1>Games Hub</h1>
+
+            <p>
+                Selected unit:
+                <strong id="selected-game-unit-label">Unit 01</strong>
+            </p>
+        </div>
+
+        <button id="change-game-unit-btn">Change Unit</button>
+
+        <div id="games-card-grid">
+
+            <button class="game-card" data-game="poliglotaaround">
+                <span class="game-card-number"></span>
+                <span class="game-card-title">PoliglotaAround</span>
+                <span class="game-card-description">
+                    Explore vocabulary and challenge yourself.
+                </span>
+            </button>
+
+            <button class="game-card" data-game="hangman">
+                <span class="game-card-number"></span>
+                <span class="game-card-title">Word Ladder</span>
+                <span class="game-card-description">
+                    Guess the word before time runs out.
+                </span>
+                <span class="game-coming-soon"></span>
+            </button>
+
+            <button class="game-card" data-game="scattergories">
+                <span class="game-card-number"></span>
+                <span class="game-card-title">categories</span>
+                <span class="game-card-description">
+                    Think fast and find words in different categories.
+                </span>
+                <span class="game-coming-soon"></span>
+            </button>
+
+            <button class="game-card" data-game="trivia">
+                <span class="game-card-number"></span>
+                <span class="game-card-title">Mind Box</span>
+                <span class="game-card-description">
+                    Test your knowledge and earn points.
+                </span>
+                <span class="game-coming-soon"></span>
+            </button>
+
+        </div>
+
+        <button id="games-hub-exit-btn">Return to Presentation</button>
+
+    </section>
+
+
+    <!-- GAME VIEWER -->
+    <section id="game-viewer">
+
+        <div class="game-viewer-header">
+
+            <span id="game-viewer-unit-label">UNIT 01</span>
+
+            <button id="hide-game-btn">
+                ✕ Close Game
+            </button>
+
+        </div>
+
+        <iframe
+            id="game-frame"
+            title="Poliglota Learning Game"
+            allow="autoplay; fullscreen"
+        ></iframe>
+
+    </section>
+
+</div>
 <script src="js/script.js"></script>
 </body>
 </html>
