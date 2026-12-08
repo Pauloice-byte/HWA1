@@ -888,7 +888,7 @@ videoPlayer.addEventListener("dblclick", () => {
 // Define videos for Unit 1
 const unitVideos = {
      1: {
-        7: ["Headway-Openers---Beginner---Unit-1.Mp4"],
+        7: ["Headway-Openers---Beginner---Unit-1"],
         10: ["Hw5e-Beginner-U01---Hello!"]
         },
      2: {
