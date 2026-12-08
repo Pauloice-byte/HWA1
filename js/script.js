@@ -890,8 +890,8 @@ const unitVideos = {
         7: ["Headway-Openers---Beginner---Unit-1"],
         10: ["Hw5e-Beginner-U01---Hello!"]
     },
-    3: {
-        24: ["br2_004_v1_1", "br2_004_v1_2"],
+    2: {
+        15: ["Headway-Openers---Beginner---Unit-2"],
         25: ["br2_004_v1_3"]
     },
     6: {
