@@ -887,8 +887,8 @@ videoPlayer.addEventListener("dblclick", () => {
 
 const unitVideos = {
     1: {
-        10: ["Headway-Openers---Beginner---Unit-1"],
-        17: ["Hw5e-Beginner-U01---Hello!"]
+        7: ["Headway-Openers---Beginner---Unit-1"],
+        10: ["Hw5e-Beginner-U01---Hello!"]
     },
     3: {
         24: ["br2_004_v1_1", "br2_004_v1_2"],
