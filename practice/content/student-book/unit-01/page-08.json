@@ -1,0 +1,115 @@
+{
+    "book": "student-book",
+    "unit": 1,
+    "page": 8,
+    "title": "Unit 1 - Page 8",
+    "activities": [
+        {
+            "id": "activity-03",
+            "type": "true-false",
+            "title": "True or False",
+            "instructions": "Are these sentences about Gazprom, Nestlé and Toyota true or false?",
+            "questions": [
+                {
+                    "type": "true-false",
+                    "question": "Gazprom produces energy.",
+                    "answer": true
+                },
+                {
+                    "type": "true-false",
+                    "question": "The companies aren't competitors.",
+                    "answer": true
+                },
+                {
+                    "type": "true-false",
+                    "question": "Nestlé provides services but it doesn't produce anything.",
+                    "answer": false
+                },
+                {
+                    "type": "true-false",
+                    "question": "Two of the companies produce cars.",
+                    "answer": false
+                },
+                {
+                    "type": "true-false",
+                    "question": "Toyota isn't Russian.",
+                    "answer": true
+                },
+                {
+                    "type": "true-false",
+                    "question": "Nestlé and Gazprom don't have their head office in Japan.",
+                    "answer": true
+                }
+            ]
+        },
+        {
+            "id": "activity-04",
+            "type": "sentence-choice",
+            "title": "Choose the Correct Word",
+            "instructions": "Read the text and choose the correct word or expression in each gap.",
+            "questions": [
+                {
+                    "type": "sentence-choice",
+                    "parts": [
+                        "You ",
+                        {
+                            "options": ["probably know", "probably knows"],
+                            "answer": "probably know"
+                        },
+                        " that Nestlé ",
+                        {
+                            "options": ["produce", "produces"],
+                            "answer": "produces"
+                        },
+                        " Nespresso machines and Nescafé instant coffee. And many people ",
+                        {
+                            "options": ["see", "sees"],
+                            "answer": "see"
+                        },
+                        " the Nestlé name on their breakfast cereal packet every morning. But what else ",
+                        {
+                            "options": ["do", "does"],
+                            "answer": "do"
+                        },
+                        " you know about the company? What other products ",
+                        {
+                            "options": ["is", "does"],
+                            "answer": "does"
+                        },
+                        " it sell, and where? And the food industry ",
+                        {
+                            "options": ["isn't", "doesn't"],
+                            "answer": "isn't"
+                        },
+                        " always green, so what ",
+                        {
+                            "options": ["does the company do", "does the company does"],
+                            "answer": "does the company do"
+                        },
+                        " to protect the environment? Our reporter Rosa Manning ",
+                        {
+                            "options": ["talk", "talks"],
+                            "answer": "talks"
+                        },
+                        " to employees of Nestlé and discovers what they do. She ",
+                        {
+                            "options": ["learn", "learns"],
+                            "answer": "learns"
+                        },
+                        " why most employees ",
+                        {
+                            "options": ["are", "do"],
+                            "answer": "are"
+                        },
+                        " happy to work there and why most of Nestlé's employees ",
+                        {
+                            "options": ["isn't", "don't"],
+                            "answer": "don't"
+                        },
+                        " want to leave.\n\nListen to Nestlé in Focus tonight at 8 p.m. to learn more about one of the world's biggest food companies."
+                    ]
+                }
+            ]
+        }
+    ]
+}

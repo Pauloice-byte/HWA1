@@ -1,0 +1,172 @@
+{
+    "book": "student-book",
+    "unit": 1,
+    "page": 9,
+    "title": "Listening - Company Profile",
+    "activities": [
+        {
+            "id": "activity-06",
+            "type": "multiple-choice",
+            "title": "Listening Comprehension",
+            "instructions": "Listen to the recording and answer questions 1–9.",
+             "media": {
+                "type": "audio",
+                "src": "../audios/student-book-audios/unit_1/page9_Track_1.2.mp3",
+                "controls": true,
+                "download": false,
+                "playbackSpeed": [0.75, 1, 1.25, 1.5]
+            },
+            "questions": [
+                {
+                   "question": "How old is the company?",
+        "options": [
+            "50 years old",
+            "over 150 years old",
+            "100 years old"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "What products does it produce?",
+        "options": [
+            "cars and shoes",
+            "computers and mobile phones",
+            "baby products, food and drink products"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "What is its annual revenue?",
+        "options": [
+            "90 million Swiss francs",
+            "9 billion Swiss francs",
+            "90 billion Swiss francs"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Where is the head office?",
+        "options": [
+            "Geneva in Switzerland",
+            "Vevey in Switzerland",
+            "Zurich in Switzerland"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "How many factories does it have?",
+        "options": [
+            "447",
+            "250",
+            "520"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "How many employees does it have?",
+        "options": [
+            "over 100,000",
+            "over 200,000",
+            "over 300,000"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Is employee training important for the company?",
+        "options": [
+            "No, it isn't",
+            "Yes, it is",
+            "Only for managers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Does the company help local communities?",
+        "options": [
+            "No, it doesn't",
+            "Only in Switzerland",
+            "Yes, it does"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Is it a green company?",
+        "options": [
+            "Yes, it is",
+            "No, it isn't",
+            "Only in some countries"
+        ],
+        "answer": 0
+                }
+            ]
+        },
+
+        {
+    "id": "activity-07",
+    "type": "short-answer",
+    "title": "Listening - Company Information",
+    "instructions": "Listen to the conversation and write the information about the company, write each number in full. e.g. two hundred and fifty",
+         "media": {
+                "type": "audio",
+                "src": "../audios/student-book-audios/unit_1/page9_Track_1.3.mp3",
+                "controls": true,
+                "download": false,
+                "playbackSpeed": [0.75, 1, 1.25, 1.5]
+            },    
+    "questions": [
+        {
+            "question": "Number of countries:",
+            "answer": "One hundred and sixty five"
+        },
+        {
+            "question": "Number of factories:",
+            "answer": "Eighty nine"
+        },
+        {
+            "question": "Number of employees:",
+            "answer": "Three hundred and five thousand"
+        },
+        {
+            "question": "Annual sales:",
+            "answer": "Seventeen point eight billion"
+        }
+    ]
+},
+
+{
+    "id": "activity-05",
+    "type": "cloze",
+    "title": "Asking Someone to Repeat Information",
+    "instructions": "Listen again and complete the expressions for asking somebody to repeat the information.",
+    "media": {
+        "type": "audio",
+        "src": "../audios/student-book-audios/unit_1/page9_Track_1.3.mp3",
+        "controls": true,
+        "download": false,
+        "playbackSpeed": [0.75, 1, 1.25, 1.5]
+    },
+    "questions": [
+        {
+            "text": "Sorry, can you {{blank}}?",
+            "answer": ["say that again"]
+        },
+        {
+            "text": "Sorry, can you {{blank}} a bit {{blank}}?",
+            "answer": ["speak", "more slowly"]
+        },
+        {
+            "text": "Sorry, {{blank}} employees do you have?",
+            "answer": ["how many"]
+        },
+        {
+            "text": "And {{blank}} your annual sales {{blank}}?",
+            "answer": ["what are", "again"]
+        }
+    ]
+}
+
+
+        
+        
+    ]
+}

@@ -1,0 +1,155 @@
+{
+    "book": "student-book",
+    "unit": 1,
+    "page": 7,
+    "title": "Unit 1 - Page 7",
+    "activities": [
+        {
+            "id": "activity-01",
+            "type": "writing",
+            "title": "writing",
+            "instructions": "Complete these sentences with the words below",
+            "text": "provide | revenue | based | employee | operates | specializes | subsidiary | competitor | produce | exporter",
+            "questions": [
+                { 
+                    "type": "cloze",
+                    "text": "Some companies make or {{blank}} goods.",
+                    "answer": ["produce"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "Other companies {{blank}} or offer services.",
+                    "answer": ["provide"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "If you {{blank}} in a product or service, it's your main activity.",
+                    "answer": ["specialize"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "If you work for a company, you are an {{blank}}.",
+                    "answer": ["employee"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "Your company is {{blank}} in the town or City where it has its head office.",
+                    "answer": ["based"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "If you work in a {{blank}} your company is part of a bigger group.",
+                    "answer": ["subsidiary"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "Your company {{blank}} in a country where it sells or makes its products.",
+                    "answer": ["operates"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "A company in the same business as you is your{{blank}}.",
+                    "answer": ["competitor"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "A company that sells its products in other countries is an {{blank}}",
+                    "answer": ["exporter"]
+                },
+                {
+                    "type": "cloze",
+                    "text": "Your {{blank}} is the money you receive for your products or services.",
+                    "answer": ["revenue"]
+                }
+            ]
+        },
+        {
+            "id": "activity-02",
+            "type": "writing",
+            "title": "writing",
+            "instructions": "Complete this text with words below. Sometimes you need to change the form.",
+            "text": "Company names: provide | based | employee | operates | specializes | subsidiary | competitor | produce",
+            "questions": [
+                {
+                    "type": "cloze",
+                    "text": "Skoda {{blank}} cars and other vehicles. It is a {{blank}} of Volkswagen (VW) Group and it is the third oldest car maker in the world. It's {{blank}} in the Czech Republic, but it is a global company. It {{blank}} in 103 markets and has more than 25,000 {{blank}} worldwide.\n\n Skoda has the advantages of a central European location and technology from the VW Group. For this reason, its costs are lower than many of its {{blank}}, and it {{blank}} in cars which Offer good value for money.\n\n When the company started, it produced bicycles. Today, it continues to {{blank}} support services to the Tour de France and Tour of Britain cycle races.",
+                    "answer": [
+                        "produces",
+                        "subsidiary",
+                        "based",
+                        "operates",
+                        "employees",
+                        "competitors",
+                        "specializes",
+                        "provide"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "activity-03",
+            "type": "writing",
+            "title": "ASSA ABLOY Group",
+            "instructions": "Listen and complete the information about the ASSA ABLOY Group.",
+            "media": {
+                "type": "audio",
+                "src": "../audios/student-book-audios/unit_1/page7_Track_1.1.mp3",
+                "controls": true,
+                "download": false,
+                "playbackSpeed": [0.75, 1, 1.25, 1.5]
+            },
+            "questions": [
+                {
+                    "type": "table-cloze",
+                    "columns": [
+                        "Name of group",
+                        "ASSA ABLOY"
+                    ],
+                    "rows": [
+                        {
+                            "label": "Products",
+                            "text": "{{blank}} and {{blank}}{{blank}}"
+                        },
+                        {
+                            "label": "Competitors",
+                            "text": "{{blank}}{{blank}} Ingersoll-Rand, and Master Lock"
+                        },
+                        {
+                            "label": "Nationality",
+                            "text": "{{blank}}"
+                        },
+                        {
+                            "label": "Number of employees",
+                            "text": "{{blank}},000"
+                        },
+                        {
+                            "label": "Revenue",
+                            "text": "€{{blank}} billion"
+                        },
+                        {
+                            "label": "International operations",
+                            "text": "Over {{blank}} countries, {{blank}} companies"
+                        },
+                        {
+                            "label": "Name of the subsidiary",
+                            "text": "{{blank}}"
+                        }
+                    ],
+                     "answer": [
+                         "locks",
+                         "security",
+                         "systems",
+                         "eastern",
+                         "company",
+                         "swedish",
+                         "43",
+                         "5",
+                         "70",
+                         "150",
+                         "besam"
+                     ]
+                }
+            ]
+        }
+    ]
+}

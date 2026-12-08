@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Poliglota | Practice</title>
+
+    <link rel="stylesheet" href="css/practice.css">
+
+</head>
+
+<body>
+
+ <div class="practice-container">
+
+    <!-- =================================
+         PRACTICE HOME
+    ================================== -->
+
+    <section id="practice-home">
+
+        <header class="practice-header">
+
+            <div>
+                <span class="brand">ACADEMIA POLIGLOTA</span>
+
+                <h1>Practice Zone</h1>
+
+                <p>
+                    Choose how you want to practise today.
+                </p>
+            </div>
+
+            <div class="page-information">
+                <span id="unit-label">UNIT 01</span>
+                <strong id="page-label">PAGE 06</strong>
+            </div>
+
+        </header>
+
+
+        <div class="practice-options">
+
+            <!-- FREE PRACTICE -->
+
+            <button class="practice-option"
+                    id="free-practice-btn">
+
+                <span class="practice-option-number">01</span>
+
+                <span class="practice-option-icon">✦</span>
+
+                <strong>Free Practice</strong>
+
+                <p>
+                    Explore additional activities based on
+                    the content of this page.
+                </p>
+
+                <span class="practice-option-link">
+                    Start practising →
+                </span>
+
+            </button>
+
+
+            <!-- INTERACTIVE PAGE -->
+
+            <button class="practice-option"
+                    id="interactive-page-btn">
+
+                <span class="practice-option-number">02</span>
+
+                <span class="practice-option-icon">▤</span>
+
+                <strong>Interactive Page</strong>
+
+                <p>
+                    Complete the original book exercises
+                    digitally and check your answers.
+                </p>
+
+                <span class="practice-option-link">
+                    Open interactive page →
+                </span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         FREE PRACTICE
+    ================================== -->
+
+    <section id="free-practice-view" style="display:none;">
+
+        <button class="practice-back-btn"
+                id="free-practice-back">
+            ← Back to Practice Zone
+        </button>
+
+
+        <header class="practice-header">
+
+            <div>
+
+                <span class="brand">ACADEMIA POLIGLOTA</span>
+
+                <h1>Free Practice</h1>
+
+                <p id="practice-description">
+                    Improve your English through interactive exercises.
+                </p>
+
+            </div>
+
+            <div class="page-information">
+
+                <span id="free-unit-label">UNIT 01</span>
+
+                <strong id="free-page-label">PAGE 06</strong>
+
+            </div>
+
+        </header>
+
+
+        <!-- PROGRESS -->
+
+        <div class="progress-section">
+
+            <div class="progress-information">
+
+                <span id="exercise-counter">
+                    Exercise 1
+                </span>
+
+                <span id="exercise-progress">
+                    0%
+                </span>
+
+            </div>
+
+            <div class="progress-track">
+
+                <div id="progress-bar"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- EXERCISE AREA -->
+
+        <main id="exercise-container">
+
+            <div class="loading-message">
+                Loading practice activities...
+            </div>
+
+        </main>
+
+
+        <!-- NAVIGATION -->
+
+        <footer class="practice-navigation">
+
+            <button id="previous-exercise">
+                ← Previous
+            </button>
+
+            <button id="check-answer">
+                Check Answer
+            </button>
+
+            <button id="next-exercise">
+                Next Exercise →
+            </button>
+
+        </footer>
+
+    </section>
+
+
+    <!-- =================================
+         INTERACTIVE PAGE
+    ================================== -->
+
+    <section id="interactive-page-view" style="display:none;">
+
+        <button class="practice-back-btn"
+                id="interactive-page-back">
+            ← Back to Practice Zone
+        </button>
+
+
+        <header class="practice-header">
+
+            <div>
+
+                <span class="brand">ACADEMIA POLIGLOTA</span>
+
+                <h1>Interactive Page</h1>
+
+                <p>
+                    Complete the exercises and check your answers.
+                </p>
+
+            </div>
+
+            <div class="page-information">
+
+                <span id="interactive-unit-label">UNIT 01</span>
+
+                <strong id="interactive-page-label">PAGE 06</strong>
+
+            </div>
+
+        </header>
+
+
+        <!-- INTERACTIVE EXERCISES -->
+
+        <main id="interactive-exercise-container">
+
+            <div class="loading-message">
+                Loading interactive page...
+            </div>
+
+        </main>
+        <!-- INTERACTIVE PAGE NAVIGATION -->
+
+        <footer class="interactive-page-navigation">
+
+            <button id="previous-interactive-page">
+                ← Previous Page
+            </button>
+
+            <span id="interactive-page-position">
+                PAGE 06
+            </span>
+
+            <button id="next-interactive-page">
+                Next Page →
+            </button>
+
+        </footer>
+
+        <!-- INTERACTIVE CONTROLS -->
+
+        <footer class="interactive-navigation">
+
+            <button id="interactive-check-btn">
+                Check Answers
+            </button>
+
+            <button id="show-all-answers-btn">
+                Show All Answers
+            </button>
+
+            <button id="interactive-try-again-btn">
+                Try Again
+            </button>
+
+        </footer>
+
+        <!-- =================================
+     INTERACTIVE RESULTS MODAL
+================================== -->
+
+<div class="results-modal-overlay"
+     id="results-modal"
+     aria-hidden="true">
+
+    <div class="results-modal"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="results-title">
+
+        <button class="results-close-btn"
+                id="results-close-btn"
+                aria-label="Close results">
+            &times;
+        </button>
+
+        <div class="results-icon" id="results-icon">
+            ✓
+        </div>
+
+        <span class="results-eyebrow">
+            INTERACTIVE PAGE COMPLETED
+        </span>
+
+        <h2 id="results-title">
+            Your Results
+        </h2>
+
+        <div class="results-score">
+            <strong id="results-percentage">0%</strong>
+            <span>Overall Score</span>
+        </div>
+
+        <div class="results-progress-track">
+            <div id="results-progress-bar"></div>
+        </div>
+
+        <div class="results-summary">
+
+            <div class="results-stat correct-stat">
+
+                <span class="results-stat-icon">✓</span>
+
+                <strong id="results-correct">0</strong>
+
+                <span>Correct</span>
+
+            </div>
+
+            <div class="results-stat incorrect-stat">
+
+                <span class="results-stat-icon">×</span>
+
+                <strong id="results-incorrect">0</strong>
+
+                <span>Incorrect</span>
+
+            </div>
+
+        </div>
+
+        <p class="results-message" id="results-message">
+            Keep practising. Every attempt helps you improve.
+        </p>
+
+        <div class="results-actions">
+
+            <button id="results-retry-btn">
+                Try Again
+            </button>
+
+            <button id="results-close-action">
+                Continue
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+    </section>
+
+</div>
+
+
+  <script src="js/practice-data.js"></script>
+
+<script src="js/exercise-engine.js"></script>
+
+<script src="js/practice.js"></script>
+
+<script src="js/board-game.js"></script>
+
+<script src="js/interactive.js"></script>
+
+</body>
+
+</html>

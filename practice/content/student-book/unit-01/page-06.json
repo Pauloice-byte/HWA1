@@ -1,0 +1,47 @@
+{
+    "book": "student-book",
+    "unit": 1,
+    "page": 6,
+    "title": "Unit 1 - Page 6",
+    "activities": [
+        {
+            "id": "activity-01",
+            "type": "reading",
+            "title": "Reading Practice",
+            "instructions": "Read the descriptions. Identify the companies in the picture and write their names.",
+            "text": "Company names: Yahoo! | Michelin | IKEA | Ben & Jerry's | Samsung",
+            "media": {
+                "type": "image",
+                "src": "media/images/page6.jpg",
+                "alt": "Five companies identified by letters"
+            },
+            "questions": [
+                {
+                    "type": "short-answer",
+                    "question": "This company provides many different Internet services, including news, online shopping and email. Most of its revenue comes from advertising on its website. Its head office is in Sunnyvale, California.",
+                    "answer": "Yahoo!"
+                },
+                {
+                    "type": "short-answer",
+                    "question": "This company makes tyres for cars and other vehicles. It is based in France, but it has more than 111,000 employees all over the world. It is also well known for its red and green travel guides.",
+                    "answer": "Michelin"
+                },
+                {
+                    "type": "short-answer",
+                    "question": "It is a Swedish company and operates in 37 countries. It specializes in low-price household products, including furniture, bathrooms and kitchens.",
+                    "answer": "IKEA"
+                },
+                {
+                    "type": "short-answer",
+                    "question": "It is a subsidiary of Unilever. The company makes ice cream and frozen yoghurt, and its main competitor is Häagen-Dazs.",
+                    "answer": "Ben & Jerry's"
+                },
+                {
+                    "type": "short-answer",
+                    "question": "This company produces many different electrical and electronic products, such as TVs, computers and mobile phones. It is South Korea's largest company and exporter.",
+                    "answer": "Samsung"
+                }
+            ]
+        }
+    ]
+}
