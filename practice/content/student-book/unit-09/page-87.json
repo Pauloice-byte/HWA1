@@ -1,0 +1,21 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "The Lottery Ticket",
+      "instructions": "Complete the news article using the irregular verbs from the previous page.",
+      "questions": [
+        {
+          "text": "Last Saturday, Tina Green, a 56-year-old grandmother from Cambridge in England, {{blank}} to her local newsagent's and {{blank}} a lottery ticket for £2. She was very excited because this week the jackpot was £35 million! Every Saturday Tina plays the same numbers, and she always puts her ticket in her bag. But this Saturday she {{blank}} her small grandson, Billy, with her. He was a little monkey! He {{blank}} round the shop and {{blank}} a lot of noise. She was so busy with him that she {{blank}} the ticket in the back pocket of her jeans. The lottery is on TV every Saturday evening, and Tina loves watching it. It is really exciting. I love listening for my numbers — they're my lucky numbers, well ... they {{blank}} my lucky numbers! Last Saturday, Tina made a cup of tea and {{blank}} on the sofa to watch the lottery. One by one, she {{blank}} her numbers on the TV. She was amazed — all the numbers were on her ticket. She was very excited, and she went to find the ticket in her bag, but the ticket wasn't there. It {{blank}} in her jeans' pocket, and her jeans were in the washing machine.",
+          "answer": ["went", "bought", "took", "ran", "made", "put", "are", "sat", "saw", "was"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Tell the story",
+      "instructions": "Look at the pictures and retell the story of Tina and her lottery ticket using the Past Simple.",
+      "questions": []
+    }
+  ]
+}
