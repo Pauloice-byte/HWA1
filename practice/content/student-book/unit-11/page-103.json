@@ -1,0 +1,46 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Can and can't",
+      "instructions": "Choose the correct short answer.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Can Marcus speak Spanish? Yes, he ______.",
+          "options": ["can", "can't"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Can you speak Spanish? No, I ______.",
+          "options": ["can", "can't"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Can Leo make cakes? Yes, he ______.",
+          "options": ["can", "can't"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Can you make cakes? No, I ______.",
+          "options": ["can", "can't"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Of course I can!",
+      "instructions": "Complete the conversation using can or can't.",
+      "questions": [
+        {
+          "text": "James: Lucy, you're really good at using the computer. I can't do that kind of thing on it. Lucy: Of course I {{blank}}, Grandad! I can play lots of games on it. My favourite game is Minecraft. James: Can you build a house for me? Lucy: Of course I can. I {{blank}} make a really big one for you with six bedrooms. James: What other things can you {{blank}} on your computer? Lucy: I can do my maths homework and write stories. Sometimes I {{blank}} my stories to my friends. James: Now, your mum says you {{blank}} speak a little French. Lucy: Don't tell Mum, but I'm terrible at French. I {{blank}} speak it at all. James: They {{blank}} French at home all the time. Lucy: You can learn from Helen. {{blank}} you speak any other languages? James: No, I {{blank}}. I can speak German. Lucy: I can cook! I can {{blank}} delicious cakes!",
+          "answer": ["can", "can", "do", "send", "can", "can't", "speak", "Can", "can", "make"]
+        }
+      ]
+    }
+  ]
+}
