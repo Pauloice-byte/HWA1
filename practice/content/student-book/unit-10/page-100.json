@@ -1,0 +1,65 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Past Simple",
+      "instructions": "Choose the correct past form of the verbs.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "play",
+          "options": ["played", "plaied"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "watch",
+          "options": ["watcht", "watched"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "listen",
+          "options": ["listened", "listend"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "go",
+          "options": ["goed", "went"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "see",
+          "options": ["saw", "seed"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "have",
+          "options": ["haved", "had"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Past Simple questions and negatives",
+      "instructions": "Complete the questions and negatives.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "{{blank}} you play football yesterday? Yes, I {{blank}}. They {{blank}} go shopping.",
+          "answer": ["Did", "did", "didn't"]
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Wordlist",
+      "instructions": "Practise the vocabulary from Unit 10. Write the meanings of the words in your notebook.",
+      "questions": []
+    }
+  ]
+}
