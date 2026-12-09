@@ -1,0 +1,54 @@
+{
+  "activities": [
+    {
+      "type": "reading",
+      "title": "An email from Dubai",
+      "instructions": "Read Louise's email and answer the questions.",
+      "text": "Hi Dom,\n\nI'm on holiday in Dubai this month. Our hotel is fantastic — really new and comfortable, and really near the Burj Al Arab. I'm here with my best friend, Helen. She's really nice and funny.\n\nThe food is international and delicious. I like all the restaurants at the hotel, but the Indian restaurant is my favourite. It's wonderful!\n\nDubai is an interesting place — very modern. It's really hot — too hot to walk — so we always travel by car. All the buildings are so big and tall. The Burj Khalifa has 163 floors! The view is amazing — you can see all the way to the sand of the desert. The shops are great, but very expensive.\n\nThere are no green parks, but there are lovely golden beaches, and we love swimming here.\n\nThis is a super holiday. It's great in Dubai!\n\nSee you soon.\n\nLove,\nLouise",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. Who is the email from?",
+          "options": ["Dom", "Louise", "Helen"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. Where is she?",
+          "options": ["London", "Dubai", "Rome"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. Who is she with?",
+          "options": ["Her sister", "Her mother", "Her best friend Helen"],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. Why are they in Dubai?",
+          "options": ["For work", "On holiday", "To study"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. What isn't good about the shops?",
+          "options": ["They are very expensive", "They are very small", "They are closed"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6. Is their holiday good?",
+          "options": ["Yes, it is", "No, it isn't"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title": "Write a holiday email",
+      "instructions": "Write an email to a friend about your holiday. Describe the place, the people, the food and the weather.",
+      "questions": []
+    }
+  ]
+}
