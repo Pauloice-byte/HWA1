@@ -1,0 +1,247 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Numbers 1–10",
+      "instructions": "Say the numbers 1–10 round the class.",
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Numbers 11–20",
+      "instructions": "Listen, read and repeat.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page21_Track_2.12.mp3"
+      },
+      "text": "11 – eleven\n12 – twelve\n13 – thirteen\n14 – fourteen\n15 – fifteen\n16 – sixteen\n17 – seventeen\n18 – eighteen\n19 – nineteen\n20 – twenty",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Practise numbers 1–20",
+      "instructions": "Say the numbers 1–20 round the class.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Write and say the numbers",
+      "instructions": "Write the numbers your teacher says. Then say the numbers your teacher writes.",
+      "questions": []
+    },
+    {
+      "type": "matching",
+      "title": "Match the numbers",
+      "instructions": "Match the numbers with their written forms.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "21",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "22",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 4
+        },
+        {
+          "type": "multiple-choice",
+          "question": "23",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 7
+        },
+        {
+          "type": "multiple-choice",
+          "question": "24",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 5
+        },
+        {
+          "type": "multiple-choice",
+          "question": "25",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "26",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 9
+        },
+        {
+          "type": "multiple-choice",
+          "question": "27",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "28",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "multiple-choice",
+          "question": "29",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 6
+        },
+        {
+          "type": "multiple-choice",
+          "question": "30",
+          "options": [
+            "twenty-five",
+            "twenty-seven",
+            "twenty-one",
+            "twenty-eight",
+            "twenty-two",
+            "twenty-four",
+            "twenty-nine",
+            "twenty-three",
+            "thirty",
+            "twenty-six"
+          ],
+          "answer": 8
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and repeat",
+      "instructions": "Listen and repeat. Say the numbers 1–30 round the class.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page21_Track_2.13.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Listen and tick the numbers you hear",
+      "instructions": "Listen and select the numbers you hear.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page21_Track_2.14.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "How old is he/she?",
+      "instructions": "Look at the photographs. Ask and answer questions about the people's ages.",
+      "text": "A: How old is he?\nB: I think he's about 26.\n\nA: How old is she?\nB: I think she's 30.",
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Listen and find out",
+      "instructions": "Listen and find out the ages of the people in the photographs.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page21_Track_2.15.mp3"
+      },
+      "questions": []
+    }
+  ]
+}
