@@ -1,0 +1,37 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "At a railway station",
+      "instructions": "Complete the conversations using suitable words and expressions.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. Can I have a return ______ to Oxford, please?",
+          "answer": ["ticket"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. How much ______?",
+          "answer": ["is it"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. Twenty-three ______ fifty, please.",
+          "answer": ["pounds"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. Can I ______ by ______ card?",
+          "answer": ["pay / credit"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Role-play",
+      "instructions": "Practise conversations in a clothes shop, post office, café and chemist's.",
+      "questions": []
+    }
+  ]
+}
