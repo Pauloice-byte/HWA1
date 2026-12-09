@@ -1,0 +1,35 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "My last holiday",
+      "instructions": "Talk about your last holiday. Ask your partner where they went, when they went, where they stayed and what they did.",
+      "questions": []
+    },
+    {
+      "type": "writing",
+      "title": "Write about your last holiday",
+      "instructions": "Write a short description of your last holiday. Include where you went, when you went, where you stayed, what you did, the food and the weather.",
+      "questions": []
+    },
+    {
+      "type": "grammar",
+      "title": "Ago",
+      "instructions": "Choose the correct meaning of ago.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Two years ago means:",
+          "options": ["Two years before now", "Two years after now"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Five minutes ago means:",
+          "options": ["Five minutes before now", "Five minutes after now"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
