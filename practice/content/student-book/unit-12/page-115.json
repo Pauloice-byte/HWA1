@@ -1,0 +1,134 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Like and would like",
+      "instructions": "Choose the correct expression according to the meaning of each sentence.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence describes something you enjoy doing regularly?",
+          "options": [
+            "I like going to the cinema.",
+            "I'd like to go to the cinema tonight."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence describes something you want to do now or soon?",
+          "options": [
+            "I like coffee.",
+            "I'd like a coffee, please."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Choose the correct sentence.",
+          "options": [
+            "I'd like a coffee.",
+            "I'd like coffee a."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Choose the correct question.",
+          "options": [
+            "What do you like doing?",
+            "What would you like doing?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Choose the correct question when offering someone a drink.",
+          "options": [
+            "Do you like a Coke?",
+            "Would you like a Coke?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Talking about free time",
+      "instructions": "Ask and answer questions about things you enjoy doing and things you want to do.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Write one thing you like doing in your free time.",
+          "answer": ["I like watching films."]
+        },
+        {
+          "type": "short-answer",
+          "question": "Write one thing you would like to do this weekend.",
+          "answer": ["I'd like to go for a walk."]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Check it",
+      "instructions": "Choose the correct sentence in each pair.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            "I like leave early today.",
+            "I'd like to leave early today."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence asks politely about someone's job?",
+          "options": [
+            "Do you like your job?",
+            "Would you like your job?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence offers someone a drink?",
+          "options": [
+            "Would you like tea or coffee?",
+            "You like tea or coffee?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence is a polite request?",
+          "options": [
+            "I'd love any cake, please.",
+            "I'd love some cake, please."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            "They like something to eat.",
+            "They'd like something to eat."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            "I don't need any stamps.",
+            "I don't need some stamps."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
