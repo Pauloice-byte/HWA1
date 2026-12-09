@@ -1,0 +1,52 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "There is / There isn't / There are / There aren't",
+      "instructions": "Complete the descriptions of the two flats.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "My flat isn't very big, but because my kitchen and living room are one room, it feels big. I love it! {{blank}} a blue sofa, and {{blank}} two old armchairs. {{blank}} a small kitchen table. I always have a bowl of fruit on it. {{blank}} four chairs round the table. I'm an artist, so {{blank}} a lot of my pictures on the walls. {{blank}} also lots of art books and magazines on the table and the floor!",
+          "answer": ["There is", "there are", "There is", "There are", "there are", "There are"]
+        },
+        {
+          "type": "cloze",
+          "text": "I have a really cool flat. {{blank}} a great view of the park. My living room is big and comfortable. {{blank}} two new large black sofas and my favourite old armchair. {{blank}} a coffee table with a PlayStation on it, and {{blank}} a huge TV on the wall and {{blank}} a lot of posters of David Bowie. {{blank}} also a desk with a lamp on it.",
+          "answer": ["There is", "There are", "There is", "there is", "there are", "There is"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Questions and answers",
+      "instructions": "Choose the correct short answer.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Is there a sofa?",
+          "options": ["Yes, there is.", "Yes, there are."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Are there any pictures?",
+          "options": ["Yes, there is.", "Yes, there are."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Is there a kitchen table?",
+          "options": ["No, there isn't.", "No, there aren't."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Are there any books?",
+          "options": ["No, there isn't.", "No, there aren't."],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
