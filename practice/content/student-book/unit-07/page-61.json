@@ -1,0 +1,10 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Favourite things",
+      "instructions": "Answer the questions about your favourite day of the week and what you do on that day.",
+      "questions": []
+    }
+  ]
+}
