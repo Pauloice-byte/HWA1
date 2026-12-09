@@ -1,0 +1,29 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Words that go together",
+      "instructions": "Match the verbs in column A with the correct words or phrases in column B.",
+      "questions": [
+        {
+          "question": "Match the expressions.",
+          "pairs": [
+            {"left": "get up", "right": "early"},
+            {"left": "go", "right": "to bed late"},
+            {"left": "have", "right": "lunch"},
+            {"left": "watch", "right": "TV"},
+            {"left": "listen to", "right": "music"},
+            {"left": "work", "right": "in a hospital"}
+          ],
+          "answer": ["early", "to bed late", "lunch", "TV", "music", "in a hospital"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Lifestyle questionnaire",
+      "instructions": "Ask a partner about their lifestyle. Use always, usually, sometimes or never.",
+      "questions": []
+    }
+  ]
+}
