@@ -1,0 +1,57 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Irregular verbs",
+      "instructions": "Match the present forms with their past forms.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the verbs.",
+          "pairs": [
+            {"left": "be", "right": "was/were"},
+            {"left": "buy", "right": "bought"},
+            {"left": "go", "right": "went"},
+            {"left": "have", "right": "had"},
+            {"left": "make", "right": "made"},
+            {"left": "put", "right": "put"},
+            {"left": "run", "right": "ran"},
+            {"left": "see", "right": "saw"},
+            {"left": "sit", "right": "sat"}
+          ],
+          "answer": [
+            "was/were",
+            "bought",
+            "went",
+            "had",
+            "made",
+            "put",
+            "ran",
+            "saw",
+            "sat"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "The Lottery Ticket",
+      "instructions": "Look at the pictures and read the sentences. Put the story in the correct order.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each sentence with the correct picture number.",
+          "pairs": [
+            {"left": "a. Tina made a cup of tea and sat on the sofa to watch the lottery on TV.", "right": "4"},
+            {"left": "b. She was angry with her grandson because he ran around the shop and made a lot of noise.", "right": "2"},
+            {"left": "c. She went to the washing machine. The lottery ticket was in the pocket of her jeans.", "right": "6"},
+            {"left": "d. She bought a ticket and put it in the back pocket of her jeans.", "right": "3"},
+            {"left": "e. Tina Green went to her local newsagent's with her grandson to buy a lottery ticket.", "right": "1"},
+            {"left": "f. She went to get her bag and check her lottery ticket. The ticket wasn't there!", "right": "5"}
+          ],
+          "answer": ["4", "2", "6", "3", "1", "5"]
+        }
+      ]
+    }
+  ]
+}
