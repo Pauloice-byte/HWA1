@@ -854,7 +854,7 @@ window.addEventListener("click", () => {
 // VIDEO FUNCTIONALITY
 // ==========================
 
-const videoBtn = document.querySelector('a img[alt="Videos"]').parentElement;
+const videoBtn = document.querySelector('a img[alt="Videos"]')?.parentElement;
 
 const videoListContainer = document.createElement("div");
 videoListContainer.id = "video-list-container";
@@ -864,16 +864,22 @@ const videoPlayer = document.getElementById("slide-video");
 const videoSource = document.getElementById("video-source");
 const hideVideoBtn = document.getElementById("hide-video-btn");
 
+// SHOW VIDEO PLAYER
+
 function showVideoPlayer() {
     videoPlayer.style.display = "block";
     hideVideoBtn.style.display = "inline-block";
 }
+
+// HIDE VIDEO PLAYER
 
 hideVideoBtn.addEventListener("click", () => {
     videoPlayer.pause();
     videoPlayer.style.display = "none";
     hideVideoBtn.style.display = "none";
 });
+
+// FULLSCREEN
 
 videoPlayer.addEventListener("dblclick", () => {
     if (!document.fullscreenElement) {
@@ -936,7 +942,9 @@ const unitVideos = {
     }
 };
 
-// LOAD VIDEO WITH AUTOMATIC EXTENSION DETECTION
+// ==========================
+// LOAD VIDEO (.Mp4 / .mp4)
+// ==========================
 
 function loadVideoWithExtension(track, unitFolder) {
 
@@ -946,6 +954,110 @@ function loadVideoWithExtension(track, unitFolder) {
     function tryNextExtension() {
 
         if (extensionIndex >= extensions.length) {
+            videoPlayer.onerror = null;
+
+            console.error("Video not found:", track);
+
+            alert("Unable to load this video. Please check its filename.");
+
+            return;
+        }
+
+        const videoPath =
+            `/video/${unitFolder}/${track}${extensions[extensionIndex]}`;
+
+        extensionIndex++;
+
+        console.log("Trying video:", videoPath);
+
+        videoPlayer.onerror = tryNextExtension;
+
+        videoSource.src = videoPath;
+
+        videoPlayer.load();
+    }
+
+    videoPlayer.onerror = null;
+
+    videoPlayer.pause();
+
+    tryNextExtension();
+}
+
+// ==========================
+// VIDEO BUTTON
+// ==========================
+
+if (videoBtn) {
+
+    videoBtn.addEventListener("click", function(e) {
+
+        e.preventDefault();
+        e.stopPropagation();
+
+        if (videoListContainer.style.display === "flex") {
+            videoListContainer.style.display = "none";
+            return;
+        }
+
+        videoListContainer.innerHTML = "";
+
+        if (!currentImages.length) return;
+
+        const pageSrc = currentImages[currentIndex];
+
+        if (!pageSrc.includes("student-book-pages")) return;
+
+        const unitMatch = pageSrc.match(/unit_(\d+)/i);
+        const pageMatch = pageSrc.match(/page(\d+)/i);
+
+        if (!unitMatch || !pageMatch) return;
+
+        const unit = Number(unitMatch[1]);
+        const pageNum = Number(pageMatch[1]);
+
+        const tracks = unitVideos[unit]?.[pageNum] || [];
+
+        if (!tracks.length) return;
+
+        const unitFolder = `unit_${unit}`;
+
+        tracks.forEach((track, index) => {
+
+            const btn = document.createElement("button");
+
+            btn.textContent = `Video ${index + 1}`;
+
+            btn.addEventListener("click", (e) => {
+
+                e.preventDefault();
+                e.stopPropagation();
+
+                loadVideoWithExtension(track, unitFolder);
+
+                showVideoPlayer();
+
+                videoListContainer.style.display = "none";
+
+            });
+
+            videoListContainer.appendChild(btn);
+
+        });
+
+        videoListContainer.style.display = "flex";
+
+    });
+
+}
+
+// ==========================
+// HIDE VIDEO LIST WHEN CLICKING OUTSIDE
+// ==========================
+
+window.addEventListener("click", () => {
+    videoListContainer.style.display = "none";
+});
 /* =========================================================
    GAMES ENVIRONMENT
 ========================================================= */
