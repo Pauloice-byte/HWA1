@@ -1,0 +1,70 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Jobs and abilities",
+      "instructions": "Match the jobs with their descriptions.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each job with its ability.",
+          "pairs": [
+            {"left": "interpreter", "right": "speak different languages"},
+            {"left": "athlete", "right": "run very fast"},
+            {"left": "mechanic", "right": "repair cars"},
+            {"left": "pilot", "right": "fly an aeroplane"},
+            {"left": "musician", "right": "play a musical instrument"},
+            {"left": "schoolgirl", "right": "study and learn"},
+            {"left": "dad", "right": "make fantastic cakes"}
+          ],
+          "answer": [
+            "speak different languages",
+            "run very fast",
+            "repair cars",
+            "fly an aeroplane",
+            "play a musical instrument",
+            "study and learn",
+            "make fantastic cakes"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Can and can't",
+      "instructions": "Complete the sentences with the correct job.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Seb is an athlete. He can run very ______.",
+          "options": ["fast", "slow"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Tomas is a mechanic. He can ______ cars.",
+          "options": ["fly", "mend"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Anna is a pilot. She can fly an ______.",
+          "options": ["aeroplane", "instrument"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Sara is a musician. She can play the ______.",
+          "options": ["violin", "car"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Lucy is a schoolgirl. She can write interesting ______.",
+          "options": ["stories", "cars"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
