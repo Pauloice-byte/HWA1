@@ -1,0 +1,112 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Would like",
+      "instructions": "Practise using would like to make polite requests and offers.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Choose the correct sentence.",
+          "options": [
+            "I'd like a cup of tea.",
+            "I'd like to a cup of tea.",
+            "I like would a cup of tea."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Choose the correct question when offering someone cake.",
+          "options": [
+            "Would you like some cake?",
+            "Do you like some cake?",
+            "Would like you cake?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Choose the correct sentence.",
+          "options": [
+            "I'd like go shopping.",
+            "I'd like to go shopping.",
+            "I would like going shopping."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "short-answer",
+          "question": "Complete: Would you like _____ coffee?",
+          "answer": ["some"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Some and any",
+      "instructions": "Complete each sentence with some or any.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "I'd like _____ ham.",
+          "answer": ["some"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Is there _____ bread?",
+          "answer": ["any"]
+        },
+        {
+          "type": "short-answer",
+          "question": "We don't have _____ friends here.",
+          "answer": ["any"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Would you like _____ wine?",
+          "answer": ["some"]
+        },
+        {
+          "type": "short-answer",
+          "question": "There aren't _____ books.",
+          "answer": ["any"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Like and would like",
+      "instructions": "Choose the correct expression.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence describes something you always enjoy?",
+          "options": [
+            "I like coffee.",
+            "I'd like a coffee."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Which sentence describes something you want now?",
+          "options": [
+            "She likes swimming.",
+            "I'd like a coffee, please."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Choose the correct sentence.",
+          "options": [
+            "She likes swimming in summer.",
+            "She like swimming in summer."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
