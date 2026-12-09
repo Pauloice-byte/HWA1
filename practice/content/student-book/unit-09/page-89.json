@@ -1,0 +1,48 @@
+{
+  "activities": [
+    {
+      "type": "ordering",
+      "title": "Months of the year",
+      "instructions": "Put the months in the correct order, starting with January.",
+      "questions": [
+        {
+          "question": "Order the months.",
+          "items": ["March", "January", "December", "June", "February", "October", "April", "August", "May", "November", "July", "September"],
+          "answer": [3, 1, 12, 6, 2, 10, 4, 8, 5, 11, 7, 9]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Ordinal numbers",
+      "instructions": "Match the numbers with their ordinal forms.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the numbers.",
+          "pairs": [
+            {"left": "1", "right": "first"},
+            {"left": "2", "right": "second"},
+            {"left": "3", "right": "third"},
+            {"left": "4", "right": "fourth"},
+            {"left": "5", "right": "fifth"},
+            {"left": "6", "right": "sixth"},
+            {"left": "7", "right": "seventh"},
+            {"left": "8", "right": "eighth"},
+            {"left": "9", "right": "ninth"},
+            {"left": "10", "right": "tenth"},
+            {"left": "11", "right": "eleventh"},
+            {"left": "12", "right": "twelfth"}
+          ],
+          "answer": ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth", "eleventh", "twelfth"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Birthdays",
+      "instructions": "Ask your classmates when their birthdays are and when they were born.",
+      "questions": []
+    }
+  ]
+}
