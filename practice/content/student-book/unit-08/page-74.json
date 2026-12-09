@@ -1,0 +1,47 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Prepositions of place",
+      "instructions": "Complete the sentences using in, on, under or next to.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. Jack's cap is ______ the bed.",
+          "answer": ["on"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. His trainers are ______ the bed.",
+          "answer": ["under"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. There are some sports magazines ______ the floor ______ his bed.",
+          "answer": ["on / next to"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. His car keys are ______ the drawer.",
+          "answer": ["in"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. There's a football ______ the floor ______ the chair.",
+          "answer": ["on / under"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. There are some credit cards ______ the bedside table ______ his bed.",
+          "answer": ["on / next to"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Where are Jack's things?",
+      "instructions": "Ask and answer questions about the objects in Jack's bedroom.",
+      "questions": []
+    }
+  ]
+}
