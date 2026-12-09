@@ -1,0 +1,45 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Going sightseeing",
+      "instructions": "Talk about two cities you visited. Say when you went, what you saw and what you bought.",
+      "questions": []
+    },
+    {
+      "type": "matching",
+      "title": "London sightseeing",
+      "instructions": "Match the places with their descriptions.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the London attractions.",
+          "pairs": [
+            {"left": "British Museum", "right": "Museum"},
+            {"left": "Theatre Royal", "right": "Theatre"},
+            {"left": "Chinatown", "right": "Area with Chinese restaurants and shops"},
+            {"left": "Covent Garden", "right": "Shopping and entertainment area"},
+            {"left": "Trafalgar Square", "right": "Famous public square"},
+            {"left": "Big Ben", "right": "Famous clock tower"},
+            {"left": "London Eye", "right": "Large observation wheel"}
+          ],
+          "answer": [
+            "Museum",
+            "Theatre",
+            "Area with Chinese restaurants and shops",
+            "Shopping and entertainment area",
+            "Famous public square",
+            "Famous clock tower",
+            "Large observation wheel"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "At the tourist office",
+      "instructions": "Role-play a conversation. Student A is a tourist asking for information. Student B works at the tourist office and gives information.",
+      "questions": []
+    }
+  ]
+}
