@@ -285,35 +285,7 @@ async function loadInteractivePage() {
 
     updateInteractiveNavigation();
 
-    // =====================================
-    // PAGE 11: LOAD BOARD GAME
-    // =====================================
-
-    if (page === 11) {
-
-        checkInteractiveBtn.style.display = "none";
-        showAnswersBtn.style.display = "none";
-        tryAgainBtn.style.display = "none";
-
-        try {
-
-            await BoardGame.init(interactiveContainer, { unit });
-
-        } catch (error) {
-
-            console.error("Board game loading error:", error);
-
-            interactiveContainer.innerHTML = `
-                <div class="empty-state">
-                    <h2>Board Game Unavailable</h2>
-                    <p>There was a problem loading this board game.</p>
-                </div>
-            `;
-
-        }
-
-        return;
-    }
+  
 
     // =====================================
     // ALL OTHER PAGES: EXISTING JSON SYSTEM
