@@ -1,0 +1,35 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Past tense of be",
+      "instructions": "Complete the chart using was or were.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each subject with the correct past form.",
+          "pairs": [
+            {"left": "I", "right": "was"},
+            {"left": "You", "right": "were"},
+            {"left": "He/She/It", "right": "was"},
+            {"left": "We", "right": "were"},
+            {"left": "They", "right": "were"}
+          ],
+          "answer": ["was", "were", "was", "were", "were"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Rolf's family",
+      "instructions": "Look at Rolf Ackman's family tree. Ask and answer questions about his family and when they were born.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Your family",
+      "instructions": "Write the names of people in your family. Ask a partner questions about their family.",
+      "questions": []
+    }
+  ]
+}
