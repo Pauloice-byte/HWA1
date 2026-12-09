@@ -1,148 +1,82 @@
 {
-    "book": "student-book",
-    "unit": 1,
-    "page": 10,
-    "title": "Unit 1 - Page 10",
-    "activities": [
+  "activities": [
+    {
+      "type": "listening",
+      "title": "How are you?",
+      "instructions": "Read and listen to the conversations.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page10_Track_1.5.mp3"
+      },
+      "text": "Artur: Hi, Dinos. How are you?\nDinos: Fine, thanks, Artur. And you?\nArtur: I'm OK, thanks.\n\nLinda: Hello, May. How are you?\nMay: Very well, thank you. How are you?\nLinda: Fine.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Listen again and repeat",
+      "instructions": "Listen to the conversations again and repeat.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page10_Track_1.5.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Grammar Spot – am, is or are",
+      "instructions": "Complete the sentences using am, is or are.",
+      "questions": [
         {
-            "id": "activity-02",
-            "type": "short-answer",
-            "title": "Meeting Someone at a Conference",
-            "instructions": "Listen to Gianluca introducing himself to Carmen at a conference. Make notes about the following information.",
-            "media": {
-                "type": "audio",
-                "src": "../audios/student-book-audios/unit_1/page10_Track_1.4.mp3",
-                "controls": true,
-                "download": false,
-                "playbackSpeed": [0.75, 1, 1.25, 1.5]
-            },
-            "questions": [
-                {
-                    "question": "What is Carmen's nationality?",
-                    "answer": "argentinian"
-                },
-                {
-                    "question": "What is Carmen's job?",
-                    "answer": "journalist"
-                },
-                {
-                    "question": "Why is Carmen at the conference?",
-                    "answer": "research an article"
-                }
-            ]
+          "type": "cloze",
+          "text": "I {{blank}} Helen.",
+          "answer": ["am"]
         },
         {
-            "id": "activity-03",
-            "type": "cloze",
-            "title": "Introducing Yourself",
-            "instructions": "Complete what Gianluca says. Then listen again and check your answers.",
-              "media": {
-                "type": "audio",
-                "src": "../audios/student-book-audios/unit_1/page10_Track_1.4.mp3",
-                "controls": true,
-                "download": false,
-                "playbackSpeed": [0.75, 1, 1.25, 1.5]
-            },
-            "questions": [
-                {
-                    "text": "Excuse me. {{blank}} this seat free?",
-                    "answer": ["Is"]
-                },
-                {
-                    "text": "Thanks very much. Can I {{blank}} myself? I'm Gianluca Donatelli.",
-                    "answer": ["introduce"]
-                },
-                {
-                    "text": "Nice to meet you {{blank}}, Carmen. Where are you {{blank}}?",
-                    "answer": ["too", "from"]
-                },
-                {
-                    "text": "And {{blank}} do you work for?",
-                    "answer": ["who"]
-                },
-                {
-                    "text": "Oh really? And what do you {{blank}}?",
-                    "answer": ["do"]
-                },
-                {
-                    "text": "So {{blank}} are you at this conference?",
-                    "answer": ["why"]
-                },
-                {
-                    "text": "That's interesting. A friend of mine works for an Italian service provider. Can I introduce {{blank}} to {{blank}}?",
-                    "answer": ["you", "him"]
-                },
-                {
-                    "text": "Roberto. Can you come here a minute? This is ... Sorry, what's your name {{blank}}?",
-                    "answer": ["again"]
-                },
-                {
-                    "text": "Roberto. {{blank}} is Carmen. She's writing an article on Internet service providers.",
-                    "answer": ["This"]
-                }
-            ]
+          "type": "cloze",
+          "text": "How {{blank}} you?",
+          "answer": ["are"]
         },
         {
-            "id": "activity-04",
-            "type": "matching",
-            "title": "Matching Questions and Responses",
-            "instructions": "Match questions 1–8 in Exercise 3 to Carmen's responses a–h. Then listen and check your answers.",
-              "media": {
-                "type": "audio",
-                "src": "../audios/student-book-audios/unit_1/page10_Track_1.4.mp3",
-                "controls": true,
-                "download": false,
-                "playbackSpeed": [0.75, 1, 1.25, 1.5]
-            },
-            "questions": [
-                {
-                    "question": "Match each question to the correct response.",
-                    "pairs": [
-                        {
-                            "left": "Excuse me. Is this seat free?",
-                            "right": "h. I'm from Argentina."
-                        },
-                        {
-                            "left": "Thanks very much. Can I introduce myself? I'm Gianluca Donatelli.",
-                            "right": "b. Carmen. Carmen Sanchez."
-                        },
-                        {
-                            "left": "Nice to meet you too, Carmen. Where are you from?",
-                            "right": "f. I don't work for a company. I'm self-employed."
-                        },
-                        {
-                            "left": "And who do you work for?",
-                            "right": "c. Yes, it is."
-                        },
-                        {
-                            "left": "Oh really? And what do you do?",
-                            "right": "a. I'm a journalist."
-                        },
-                        {
-                            "left": "So why are you at this conference?",
-                            "right": "g. Yes, of course. That would be nice."
-                        },
-                        {
-                            "left": "That's interesting. A friend of mine works for an Italian service provider. Can I introduce you to him?",
-                            "right": "e. I'm here to research an article on Internet service providers."
-                        },
-                        {
-                            "left": "Roberto. Can you come here a minute? This is ... Sorry, what's your name again?",
-                            "right": "d. Nice to meet you. I'm Carmen Sanchez."
-                        }
-                    ],
-                    "answer": [
-                        "c. Yes, it is.",
-                        "d. Nice to meet you. I'm Carmen Sanchez.",
-                        "h. I'm from Argentina.",
-                        "f. I don't work for a company. I'm self-employed.",
-                        "a. I'm a journalist.",
-                        "e. I'm here to research an article on Internet service providers.",
-                        "g. Yes, of course. That would be nice.",
-                        "b. Carmen. Carmen Sanchez."
-                    ]
-                }
-            ]
+          "type": "cloze",
+          "text": "This {{blank}} Tom.",
+          "answer": ["is"]
         }
-    ]
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Answer your teacher",
+      "instructions": "Practise answering these questions aloud.",
+      "text": "Hi, __________. How are you?\n\nFine, thanks. And you?\n\nVery well, thank you.\n\nOK, thanks.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Stand up and practise",
+      "instructions": "Stand up and practise greeting your classmates. Ask how they are and respond.",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Check it – Complete the conversations",
+      "instructions": "Complete the three conversations using the correct words.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "A: Hello. {{blank}} name's Usha. {{blank}} your name?\nB: {{blank}} {{blank}} Ben.",
+          "answer": ["My", "What's", "My", "name's"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: Shi, {{blank}} is Huan.\nB: Hello, Huan.\nC: Hello, Shi. {{blank}} to meet you.",
+          "answer": ["this", "Nice"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: Hi, Sophie. How {{blank}} you?\nB: Fine, thanks, Amy. And {{blank}}?\nA: {{blank}} well, thanks.",
+          "answer": ["are", "you", "Very"]
+        }
+      ]
+    }
+  ]
 }
