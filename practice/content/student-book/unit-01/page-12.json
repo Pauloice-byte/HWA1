@@ -1,0 +1,106 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Vocabulary and Speaking – What's this in English?",
+      "instructions": "Look at the pictures and complete each answer with the correct word. Use the vocabulary in the word bank.",
+      "text": "Word bank: a bus · a phone · an apple · a laptop · an umbrella · a bike · a house · a bag · a watch · a book · a photo · a sandwich",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. {{blank}}",
+          "answer": ["a book"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. {{blank}}",
+          "answer": ["a phone"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. {{blank}}",
+          "answer": ["a photo"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. {{blank}}",
+          "answer": ["a bike"]
+        },
+        {
+          "type": "cloze",
+          "text": "5. {{blank}}",
+          "answer": ["a sandwich"]
+        },
+        {
+          "type": "cloze",
+          "text": "6. {{blank}}",
+          "answer": ["a house"]
+        },
+        {
+          "type": "cloze",
+          "text": "7. {{blank}}",
+          "answer": ["a laptop"]
+        },
+        {
+          "type": "cloze",
+          "text": "8. {{blank}}",
+          "answer": ["a bag"]
+        },
+        {
+          "type": "cloze",
+          "text": "9. {{blank}}",
+          "answer": ["a watch"]
+        },
+        {
+          "type": "cloze",
+          "text": "10. {{blank}}",
+          "answer": ["a bus"]
+        },
+        {
+          "type": "cloze",
+          "text": "11. {{blank}}",
+          "answer": ["an apple"]
+        },
+        {
+          "type": "cloze",
+          "text": "12. {{blank}}",
+          "answer": ["an umbrella"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and repeat the words",
+      "instructions": "Listen and repeat the vocabulary words.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page12_Track_1.8.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Listen and repeat",
+      "instructions": "Listen again and repeat the words.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page12_Track_1.9.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Practise with a partner",
+      "instructions": "Work with a partner. Point to a photo and ask and answer the question.",
+      "text": "A: What's this in English?\nB: It's a photo.\n\nA: What's this in English?\nB: It's a watch.\n\nA: What's this in English?\nB: It's an apple.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Point to things in the room",
+      "instructions": "Point to things in the room. Ask your teacher what they are in English. Use the question and answer pattern.",
+      "text": "A: What's this in English?\nB: It's a/an __________.",
+      "questions": []
+    }
+  ]
+}
