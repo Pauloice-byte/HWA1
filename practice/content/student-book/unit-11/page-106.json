@@ -1,0 +1,104 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Smartphone apps",
+      "instructions": "Match the app descriptions with their functions.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the apps with their functions.",
+          "pairs": [
+            {"left": "1. Health app", "right": "Check your health"},
+            {"left": "2. Weather app", "right": "Check the weather"},
+            {"left": "3. Messaging app", "right": "Send messages"},
+            {"left": "4. Camera app", "right": "Take photographs"},
+            {"left": "5. Word game", "right": "Play word games"},
+            {"left": "6. Language app", "right": "Learn languages"}
+          ],
+          "answer": [
+            "Check your health",
+            "Check the weather",
+            "Send messages",
+            "Take photographs",
+            "Play word games",
+            "Learn languages"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Verbs and nouns",
+      "instructions": "Match the verbs with the nouns they go with.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the expressions.",
+          "pairs": [
+            {"left": "send", "right": "a message"},
+            {"left": "play", "right": "games"},
+            {"left": "text", "right": "a friend"},
+            {"left": "take", "right": "photos"},
+            {"left": "pay", "right": "a bill"},
+            {"left": "listen to", "right": "music"},
+            {"left": "watch", "right": "videos"},
+            {"left": "read", "right": "emails"},
+            {"left": "book", "right": "a hotel"},
+            {"left": "find", "right": "information on the Internet"}
+          ],
+          "answer": [
+            "a message",
+            "games",
+            "a friend",
+            "photos",
+            "a bill",
+            "music",
+            "videos",
+            "emails",
+            "a hotel",
+            "information on the Internet"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "The Smartphone",
+      "instructions": "Read the text and answer the questions.",
+      "text": "Was there ever a world with no smartphones? Well, yes there was! IBM made the first smartphone in 1993. It was big and heavy. It also cost an amazing $899! The first Blackberry went on sale in 2002. Tens of millions of people used the Blackberry. It sent emails and surfed the net. In 2007 Apple's first iPhone arrived in the shops and it was very popular. Today Samsung sells the most smartphones worldwide. Now more people in the world have mobile phones than have toilets, and we use our smartphones more than 110 times a day!",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. Who made the first smartphone?",
+          "options": ["Apple", "IBM", "Samsung"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. When was the first smartphone made?",
+          "options": ["1993", "2002", "2007"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. Was the first smartphone cheap?",
+          "options": ["Yes", "No"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. When did the first Blackberry go on sale?",
+          "options": ["1993", "2002", "2007"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. Which company sells the most smartphones worldwide today?",
+          "options": ["IBM", "Apple", "Samsung"],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
