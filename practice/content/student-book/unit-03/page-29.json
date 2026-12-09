@@ -1,0 +1,67 @@
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "Social expressions (1)",
+      "instructions": "Listen and look at the photographs.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_3/page29_Track_3.12.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Complete the conversations",
+      "instructions": "Complete the conversations using the words in the boxes.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. A: I'm so {{blank}}.\nB: That's {{blank}}. No {{blank}}.",
+          "answer": ["sorry", "OK", "problem"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. C: A black coffee, {{blank}}.\nD: That's £2.40.\nC: {{blank}} very much.",
+          "answer": ["please", "Thanks"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. E: {{blank}} me! Where's the station?\nF: I'm sorry. I {{blank}}.",
+          "answer": ["Excuse", "don't know"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. G: Thank you {{blank}}. That's very {{blank}}.\nH: You're {{blank}}.",
+          "answer": ["very much", "kind", "welcome"]
+        },
+        {
+          "type": "cloze",
+          "text": "5. I: ¿Qué hora es?\nJ: I'm {{blank}}. I {{blank}}.",
+          "answer": ["sorry", "don't understand"]
+        },
+        {
+          "type": "cloze",
+          "text": "6. K: {{blank}} me! Where are the toilets?\nL: They're {{blank}}.\nK: {{blank}}.",
+          "answer": ["Excuse", "over there", "Thanks a lot"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen again and check",
+      "instructions": "Listen again and check your answers.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_3/page29_Track_3.12.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Practise the conversations",
+      "instructions": "Work with a partner. Practise the conversations. Stand up and act them out.",
+      "questions": []
+    }
+  ]
+}

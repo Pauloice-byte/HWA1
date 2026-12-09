@@ -1,0 +1,79 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Grammar Reference – Possessive adjectives",
+      "instructions": "Study the examples and practise using possessive adjectives.",
+      "text": "This is my family.\nThis is your family.\nThis is his family.\nThis is her family.\nThis is our family.\nThis is their family.",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Possessive adjectives",
+      "instructions": "Complete the sentences using the correct possessive adjectives.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. This is {{blank}} family.",
+          "answer": ["my"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. This is {{blank}} school.",
+          "answer": ["your"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. This is {{blank}} office.",
+          "answer": ["his"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. This is {{blank}} family.",
+          "answer": ["her"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Possessive 's",
+      "instructions": "Study the examples and practise saying the sentences.",
+      "text": "This is John. This is his bike. → This is John's bike.\nThis is Marie. This is her car. → This is Marie's car.\nKelly and Tim are married. This is their son. → This is Kelly and Tim's son.",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Common verbs",
+      "instructions": "Complete the sentences using the correct form of the verbs.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "I/You/We/They {{blank}} football.",
+          "answer": ["like"]
+        },
+        {
+          "type": "cloze",
+          "text": "He/She/It {{blank}} football.",
+          "answer": ["likes"]
+        },
+        {
+          "type": "cloze",
+          "text": "I/You/We/They {{blank}} a good job.",
+          "answer": ["have"]
+        },
+        {
+          "type": "cloze",
+          "text": "He/She/It {{blank}} a good job.",
+          "answer": ["has"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Wordlist",
+      "instructions": "Practise the vocabulary and learn the meanings of the words.",
+      "text": "airport, a lot of, apartment, at home, boy, boyfriend, business card, businesswoman, charity, chef, children, class, classroom, college, competition, dance, dancing, dog, e-pal, famous, fan, fashion, friend, funny, hard, have, have fun, head teacher, important, interest, like, love, model, Northern Ireland, people, rich, school, schoolgirl, shop, spell, tennis, text, traditional, Turkish, university, work, young.\n\nThe family: brother, daughter, father, husband, mother, parents, sister, son, wife.",
+      "questions": []
+    }
+  ]
+}

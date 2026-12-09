@@ -1,0 +1,22 @@
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "My family",
+      "instructions": "Look at the family tree. Listen to the description.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_4/page31_Track_4.1.mp3"
+      },
+      "text": "Pablo and Gina are the parents. Bruno and Nina are their children.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Describe the family tree",
+      "instructions": "Work with a partner. Describe the family tree.",
+      "text": "Her name's Nina and ...",
+      "questions": []
+    }
+  ]
+}
