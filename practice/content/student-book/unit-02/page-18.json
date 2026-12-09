@@ -1,0 +1,75 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Cities and Countries",
+      "instructions": "Complete the sentences. Where are the cities? Match each city to its country.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. Venice is in {{blank}}.",
+          "answer": ["Italy"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. New York is in {{blank}}.",
+          "answer": ["the US"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. Moscow is in {{blank}}.",
+          "answer": ["Russia"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. Paris is in {{blank}}.",
+          "answer": ["France"]
+        },
+        {
+          "type": "cloze",
+          "text": "5. Beijing is in {{blank}}.",
+          "answer": ["China"]
+        },
+        {
+          "type": "cloze",
+          "text": "6. Sydney is in {{blank}}.",
+          "answer": ["Australia"]
+        },
+        {
+          "type": "cloze",
+          "text": "7. Rio de Janeiro is in {{blank}}.",
+          "answer": ["Brazil"]
+        },
+        {
+          "type": "cloze",
+          "text": "8. Istanbul is in {{blank}}.",
+          "answer": ["Turkey"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and check",
+      "instructions": "Listen and check your answers.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page18_Track_2.6.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Work with a partner",
+      "instructions": "Student A looks at the photographs on page 18. Student B looks at the photographs on page 141. Ask and answer questions to complete the information.",
+      "text": "A: What's her name?\nB: Her name's ...\n\nA: Where's she from?\nB: She's from ...",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Talking about you",
+      "instructions": "Ask about the students in your class.",
+      "text": "What's his name?\nHis name's Marco.\nWhere's he from?\nHe's from Rome.\n\nWhat's her name?\nHer name's Donatella.\nWhere's she from?\nShe's from Rome, too.",
+      "questions": []
+    }
+  ]
+}
