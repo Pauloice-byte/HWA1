@@ -1,0 +1,22 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Gary and Cathy's holidays",
+      "instructions": "Discuss the months of the year, seasons and your favourite holiday destinations.",
+      "questions": []
+    },
+    {
+      "type": "grammar",
+      "title": "Last year's holiday",
+      "instructions": "Complete the sentences using the Past Simple. Use the information in the holiday comparison.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. They didn't go on holiday in winter; they {{blank}} in summer. 2. They {{blank}} to Barbados; they {{blank}} to the Ardèche, in France. 3. They {{blank}} in a hotel; they {{blank}} in a cabin. 4. They {{blank}} in restaurants; they {{blank}} outside. 5. They {{blank}} swimming; they {{blank}} canoeing.",
+          "answer": ["went", "didn't go", "went", "didn't stay", "stayed", "didn't eat", "cooked", "didn't go", "went"]
+        }
+      ]
+    }
+  ]
+}
