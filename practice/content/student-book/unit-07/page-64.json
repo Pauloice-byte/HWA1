@@ -1,0 +1,83 @@
+{
+  "activities": [
+    {
+      "type": "sentence-choice",
+      "title": "This and that",
+      "instructions": "Complete the conversations using this or that.",
+      "questions": [
+        {
+          "question": "1. Complete the conversation.",
+          "parts": [
+            "A: ",
+            {"options": ["This", "That"], "answer": "This"},
+            " is my favourite teddy bear."
+          ]
+        },
+        {
+          "question": "2. Complete the conversation.",
+          "parts": [
+            "A: Wow! Who's ",
+            {"options": ["this", "that"], "answer": "that"},
+            " girl over there?"
+          ]
+        },
+        {
+          "question": "3. Complete the conversation.",
+          "parts": [
+            "A: Look at ",
+            {"options": ["this", "that"], "answer": "this"},
+            " new app!"
+          ]
+        },
+        {
+          "question": "4. Complete the conversation.",
+          "parts": [
+            "A: How much is ",
+            {"options": ["this", "that"], "answer": "that"},
+            " bag?"
+          ]
+        },
+        {
+          "question": "5. Complete the conversation.",
+          "parts": [
+            "A: Look at ",
+            {"options": ["this", "that"], "answer": "that"},
+            "!"
+          ]
+        },
+        {
+          "question": "6. Complete the conversation.",
+          "parts": [
+            "A: Is ",
+            {"options": ["this", "that"], "answer": "that"},
+            " your coat?"
+          ]
+        },
+        {
+          "question": "7. Complete the conversation.",
+          "parts": [
+            "A: I like ",
+            {"options": ["this", "that"], "answer": "that"},
+            " ring."
+          ]
+        },
+        {
+          "question": "8. Complete the conversation.",
+          "parts": [
+            "A: I like ",
+            {"options": ["this", "that"], "answer": "this"},
+            " wine. Where's it from?"
+          ]
+        },
+        {
+          "question": "9. Complete the conversation.",
+          "parts": [
+            "A: ",
+            {"options": ["This", "That"], "answer": "This"},
+            " is for you, Daddy."
+          ]
+        }
+      ]
+    }
+  ]
+}
