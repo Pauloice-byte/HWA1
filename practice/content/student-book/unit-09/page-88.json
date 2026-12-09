@@ -1,0 +1,67 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Have, do and go",
+      "instructions": "Match the expressions with the correct verb.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each expression with have, do or go.",
+          "pairs": [
+            {"left": "lunch", "right": "have"},
+            {"left": "a shower", "right": "have"},
+            {"left": "the housework", "right": "do"},
+            {"left": "my homework", "right": "do"},
+            {"left": "some exercise", "right": "do"},
+            {"left": "shopping", "right": "go"},
+            {"left": "for a walk", "right": "go"},
+            {"left": "on holiday", "right": "go"},
+            {"left": "to work", "right": "go"},
+            {"left": "breakfast", "right": "have"}
+          ],
+          "answer": [
+            "have",
+            "have",
+            "do",
+            "do",
+            "do",
+            "go",
+            "go",
+            "go",
+            "go",
+            "have"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Past forms",
+      "instructions": "Match the verbs with their Past Simple forms.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the verbs.",
+          "pairs": [
+            {"left": "have", "right": "had"},
+            {"left": "do", "right": "did"},
+            {"left": "go", "right": "went"}
+          ],
+          "answer": ["had", "did", "went"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Yesterday",
+      "instructions": "Complete the sentences with went, had or did.",
+      "questions": [
+        {
+          "text": "1. Yesterday I met my husband at one o'clock and we {{blank}} lunch in a restaurant. 2. I hate doing housework, but last Sunday I {{blank}} a lot because my house was a mess. 3. Yesterday was a lovely day so I {{blank}} for a walk in the park. 4. I usually walk, but yesterday I {{blank}} to work by bus. 5. On Saturday night we {{blank}} to the beach. 6. I {{blank}} my homework on the bus this morning. 7. The party wasn't very good so we {{blank}} home early.",
+          "answer": ["had", "did", "went", "went", "went", "did", "went"]
+        }
+      ]
+    }
+  ]
+}
