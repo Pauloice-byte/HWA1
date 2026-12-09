@@ -1,0 +1,56 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Sport and leisure",
+      "instructions": "Match the activities with the pictures.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the activities with their picture numbers.",
+          "pairs": [
+            {"left": "swimming", "right": "1"},
+            {"left": "tennis", "right": "2"},
+            {"left": "rugby", "right": "3"},
+            {"left": "skiing", "right": "4"},
+            {"left": "cards", "right": "5"},
+            {"left": "volleyball", "right": "6"},
+            {"left": "canoeing", "right": "7"},
+            {"left": "fishing", "right": "8"},
+            {"left": "windsurfing", "right": "9"},
+            {"left": "ice-skating", "right": "10"},
+            {"left": "running", "right": "11"},
+            {"left": "cycling", "right": "12"},
+            {"left": "golf", "right": "13"},
+            {"left": "walking", "right": "14"},
+            {"left": "sailing", "right": "15"}
+          ],
+          "answer": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Play or go?",
+      "instructions": "Match the activities with play or go.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Choose play or go.",
+          "pairs": [
+            {"left": "rugby", "right": "play"},
+            {"left": "skiing", "right": "go"},
+            {"left": "tennis", "right": "play"},
+            {"left": "ice-skating", "right": "go"},
+            {"left": "cards", "right": "play"},
+            {"left": "running", "right": "go"},
+            {"left": "golf", "right": "play"},
+            {"left": "fishing", "right": "go"},
+            {"left": "volleyball", "right": "play"}
+          ],
+          "answer": ["play", "go", "play", "go", "play", "go", "play", "go", "play"]
+        }
+      ]
+    }
+  ]
+}
