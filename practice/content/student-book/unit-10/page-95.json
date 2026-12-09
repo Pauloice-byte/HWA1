@@ -1,0 +1,64 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Past Simple practice",
+      "instructions": "Complete the sentences using the Past Simple form of the verbs in brackets.",
+      "questions": [
+        {
+          "text": "1. She {{blank}} (start) doing her homework at 5 o'clock and she {{blank}} (not finish) until bedtime. 2. I {{blank}} (not play) golf at the weekend. 3. What {{blank}} you {{blank}} (do) in the evening? We {{blank}} (have) dinner with friends. 4. We {{blank}} (go) to the cinema on Saturday afternoon. 5. When {{blank}} you {{blank}} (work) in New York? 6. It was Ted's birthday. I {{blank}} (buy) him a jumper.",
+          "answer": ["started", "didn't finish", "didn't play", "did", "do", "had", "went", "did", "work", "bought"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Choose the correct sentence",
+      "instructions": "Choose the grammatically correct sentence.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1.",
+          "options": ["They left the party early.", "They leaved the party early."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2.",
+          "options": ["Did you go skiing in January?", "Did you went skiing in January?"],
+          "answer": 0s
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3.",
+          "options": ["Did they went shopping yesterday?", "Did they go shopping yesterday?"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4.",
+          "options": ["What did you do last weekend?", "What did you did last weekend?"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5.",
+          "options": ["Did you like the film? Yes, I did.", "Did you like the film? Yes, I liked."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6.",
+          "options": ["I saw John last night.", "I seed John last night."],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Making conversation",
+      "instructions": "Reply to the statements with interested questions. Use What, Where, Who and When.",
+      "questions": []
+    }
+  ]
+}s
