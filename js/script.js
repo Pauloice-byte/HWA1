@@ -936,73 +936,16 @@ const unitVideos = {
     }
 };
 
-// VIDEO BUTTON
+// LOAD VIDEO WITH AUTOMATIC EXTENSION DETECTION
 
-videoBtn.addEventListener("click", function(e) {
+function loadVideoWithExtension(track, unitFolder) {
 
-    e.preventDefault();
-    e.stopPropagation();
+    const extensions = [".Mp4", ".mp4"];
+    let extensionIndex = 0;
 
-    if (videoListContainer.style.display === "flex") {
-        videoListContainer.style.display = "none";
-        return;
-    }
+    function tryNextExtension() {
 
-    videoListContainer.innerHTML = "";
-
-    if (!currentImages.length) return;
-
-    const pageSrc = currentImages[currentIndex];
-
-    if (!pageSrc.includes("student-book-pages")) return;
-
-    const unitMatch = pageSrc.match(/unit_(\d+)/i);
-    const pageMatch = pageSrc.match(/page(\d+)/i);
-
-    if (!unitMatch || !pageMatch) return;
-
-    const unit = Number(unitMatch[1]);
-    const pageNum = Number(pageMatch[1]);
-
-    const tracks = unitVideos[unit]?.[pageNum] || [];
-
-    if (!tracks.length) return;
-
-    const unitFolder = `unit_${unit}`;
-
-    tracks.forEach((track, index) => {
-
-        const btn = document.createElement("button");
-
-        btn.textContent = `Video ${index + 1}`;
-
-        btn.addEventListener("click", () => {
-
-            const videoPath = `/video/${unitFolder}/${track}.Mp4`;
-
-            console.log("Loading video:", videoPath);
-
-            videoSource.src = videoPath;
-
-            videoPlayer.load();
-
-            showVideoPlayer();
-
-        });
-
-        videoListContainer.appendChild(btn);
-
-    });
-
-    videoListContainer.style.display = "flex";
-
-});
-
-// HIDE VIDEO LIST WHEN CLICKING OUTSIDE
-
-window.addEventListener("click", () => {
-    videoListContainer.style.display = "none";
-});
+        if (extensionIndex >= extensions.length) {
 /* =========================================================
    GAMES ENVIRONMENT
 ========================================================= */
