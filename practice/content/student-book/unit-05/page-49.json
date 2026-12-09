@@ -1,0 +1,63 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Numbers 1–30",
+      "instructions": "Count from 1–30 round the class.",
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Numbers 10–100",
+      "instructions": "Listen and repeat the numbers.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page49_Track_5.14.mp3"
+      },
+      "text": "10 – ten\n20 – twenty\n30 – thirty\n40 – forty\n50 – fifty\n60 – sixty\n70 – seventy\n80 – eighty\n90 – ninety\n100 – one hundred",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Write and say numbers",
+      "instructions": "Work with a partner. Student A writes some numbers and says them. Student B writes the numbers they hear.",
+      "text": "37 – thirty-seven\n65 – sixty-five\n42 – forty-two",
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Read and listen to the prices",
+      "instructions": "Read and listen to the prices. Practise saying them.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page49_Track_5.15.mp3"
+      },
+      "text": "30p – thirty p\n50p – fifty p\n75p – seventy-five p\n£1 – one pound\n£20 – twenty pounds\n£75 – seventy-five pounds\n£1.60 – one pound sixty\n£3.45 – three pounds forty-five\n£22.80 – twenty-two pounds eighty",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Say the prices",
+      "instructions": "Say the prices aloud.",
+      "text": "60p\n97p\n£17\n£70\n£25\n£1.50\n£3.99\n£16.80\n£46.99\n£20\n£50\n£100",
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Listen and tick the prices",
+      "instructions": "Listen and select the correct price for each picture.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page49_Track_5.17.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Ask and answer about prices",
+      "instructions": "Ask and answer questions about the photographs with a partner.",
+      "text": "How much is the cheese sandwich?\n£2.99",
+      "questions": []
+    }
+  ]
+}

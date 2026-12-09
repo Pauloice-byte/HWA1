@@ -1,0 +1,17 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Things I like",
+      "instructions": "Write the names of two countries, two foods, two drinks and two sports you like.",
+      "text": "Countries:\n1. __________\n2. __________\n\nFood:\n1. __________\n2. __________\n\nDrinks:\n1. __________\n2. __________\n\nSports:\n1. __________\n2. __________",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Compare your lists",
+      "instructions": "Work with a partner. Compare your lists.",
+      "questions": []
+    }
+  ]
+}

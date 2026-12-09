@@ -1,0 +1,72 @@
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "Present Simple negative",
+      "instructions": "Listen and repeat the negative sentences.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page43_Track_5.3.mp3"
+      },
+      "text": "I don't like tomatoes.\nI don't like football.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Things you don't like",
+      "instructions": "Say three things you don't like from pictures 1–16 on page 42.",
+      "text": "I don't like beer, tomatoes or baseball.",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Listen to Dexter – Complete the text",
+      "instructions": "Listen to Dexter and complete the text.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page43_Track_5.4.mp3"
+      },
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Sports: I like {{blank}} a lot. I {{blank}} and {{blank}} and I love {{blank}}, but I don't like golf very much.",
+          "answer": ["sports", "play tennis", "play football", "swimming"]
+        },
+        {
+          "type": "cloze",
+          "text": "Food and drink: I like {{blank}} and {{blank}}. And I like {{blank}} food a lot. But I don't like {{blank}} and I really don't like {{blank}}.",
+          "answer": ["ice cream", "chocolate", "Italian", "tomatoes", "beer"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Questions – I/you/we/they",
+      "instructions": "Listen and repeat the questions and answers.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page43_Track_5.5.mp3"
+      },
+      "text": "Do you like golf? Yes, I do.\nDo you like tennis? No, I don't.",
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Dexter and Daisy",
+      "instructions": "Listen to Dexter and Daisy. What do they like? What don't they like? Write the adjectives.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page43_Track_5.6.mp3"
+      },
+      "text": "Adjectives: disgusting, boring, delicious, great, fantastic, horrible, cool, exciting.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Talk about Dexter and Daisy",
+      "instructions": "Talk about Dexter and Daisy with a partner. What do they like?",
+      "text": "They like ice cream and ...",
+      "questions": []
+    }
+  ]
+}

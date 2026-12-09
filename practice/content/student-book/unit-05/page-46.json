@@ -1,0 +1,123 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Languages and nationalities",
+      "instructions": "Match the countries with the nationalities.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "England",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 8
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Turkey",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 11
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Mexico",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 3
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Italy",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Spain",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 12
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Ireland",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 10
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Scotland",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "China",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 5
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Germany",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 7
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Switzerland",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 6
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Brazil",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 9
+        },
+        {
+          "type": "multiple-choice",
+          "question": "The United States",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Poland",
+          "options": ["American", "Italian", "Scottish", "Mexican", "Polish", "Chinese", "Swiss", "German", "English", "Brazilian", "Irish", "Turkish", "Spanish"],
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and repeat",
+      "instructions": "Listen and repeat the countries and nationalities.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page46_Track_5.10.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "What nationality are they?",
+      "instructions": "Look at the photographs. What nationality are the people?",
+      "text": "I think they're Irish.\nI don't. I think they're Italian.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Languages spoken in different countries",
+      "instructions": "Match countries with the languages they speak. Then ask and answer questions with a partner.",
+      "text": "Switzerland – French and German\nThe United States – English\nBrazil – Portuguese\nMexico – Spanish\nIreland – English and Gaelic\nEgypt – Arabic\nCanada – English and French\nJapan – Japanese\nTurkey – Turkish",
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Listen and check",
+      "instructions": "Listen and check your answers.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page46_Track_5.11.mp3"
+      },
+      "questions": []
+    }
+  ]
+}
