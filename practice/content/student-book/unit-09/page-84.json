@@ -1,0 +1,56 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "Jobs",
+      "instructions": "Match the people with their jobs.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each person with the correct job.",
+          "pairs": [
+            {"left": "Neil Armstrong", "right": "astronaut"},
+            {"left": "Diana Spencer", "right": "princess"},
+            {"left": "Nelson Mandela", "right": "politician"},
+            {"left": "Muhammad Ali", "right": "boxer"},
+            {"left": "Leo Tolstoy", "right": "writer"},
+            {"left": "Carrie Fisher", "right": "actor"},
+            {"left": "Zaha Hadid", "right": "architect"},
+            {"left": "Christopher Columbus", "right": "explorer"},
+            {"left": "Marie Curie", "right": "scientist"}
+          ],
+          "answer": [
+            "astronaut",
+            "princess",
+            "politician",
+            "boxer",
+            "writer",
+            "actor",
+            "architect",
+            "explorer",
+            "scientist"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Wasn't and weren't",
+      "instructions": "Choose the correct negative form.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Steve Jobs ______ an architect.",
+          "options": ["wasn't", "weren't"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Steve Jobs and Neil Armstrong ______ English.",
+          "options": ["wasn't", "weren't"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
