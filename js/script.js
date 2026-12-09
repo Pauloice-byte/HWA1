@@ -946,44 +946,43 @@ const unitVideos = {
 // LOAD VIDEO (.Mp4 / .mp4)
 // ==========================
 
-function loadVideoWithExtension(track, unitFolder) {
+async function loadVideoWithExtension(track, unitFolder) {
 
     const extensions = [".Mp4", ".mp4"];
-    let extensionIndex = 0;
 
-    function tryNextExtension() {
+    for (const extension of extensions) {
 
-        if (extensionIndex >= extensions.length) {
-            videoPlayer.onerror = null;
+        const videoPath = `/video/${unitFolder}/${track}${extension}`;
 
-            console.error("Video not found:", track);
+        try {
 
-            alert("Unable to load this video. Please check its filename.");
+            const response = await fetch(videoPath, {
+                method: "HEAD",
+                cache: "no-store"
+            });
 
-            return;
+            if (response.ok) {
+
+                console.log("Video found:", videoPath);
+
+                videoPlayer.pause();
+
+                videoSource.src = videoPath;
+
+                videoPlayer.load();
+
+                return;
+            }
+
+        } catch (error) {
+            console.log("Checking next extension:", extension);
         }
-
-        const videoPath =
-            `/video/${unitFolder}/${track}${extensions[extensionIndex]}`;
-
-        extensionIndex++;
-
-        console.log("Trying video:", videoPath);
-
-        videoPlayer.onerror = tryNextExtension;
-
-        videoSource.src = videoPath;
-
-        videoPlayer.load();
     }
 
-    videoPlayer.onerror = null;
+    console.error("Video not found:", track);
 
-    videoPlayer.pause();
-
-    tryNextExtension();
+    alert("Video not found. Check the filename and extension on GitHub.");
 }
-
 // ==========================
 // VIDEO BUTTON
 // ==========================
