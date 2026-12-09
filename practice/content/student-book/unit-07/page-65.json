@@ -1,0 +1,61 @@
+{
+  "activities": [
+    {
+      "type": "sentence-choice",
+      "title": "Object pronouns",
+      "instructions": "Complete the sentences with you, her, he, it, us or them.",
+      "questions": [
+        {
+          "question": "1. Do you like pizza? Yes, I love ______.",
+          "parts": ["Yes, I love ", {"options": ["it", "them", "her"], "answer": "it"}, "."]
+        },
+        {
+          "question": "2. Do you like cats? No, I hate ______.",
+          "parts": ["No, I hate ", {"options": ["it", "them", "us"], "answer": "them"}, "."]
+        },
+        {
+          "question": "3. Do you like me? Yes, of course I like ______!",
+          "parts": ["Yes, of course I like ", {"options": ["you", "him", "her"], "answer": "you"}, "!"]
+        },
+        {
+          "question": "4. Does your teacher teach you French? No, she teaches ______ English.",
+          "parts": ["No, she teaches ", {"options": ["us", "them", "you"], "answer": "us"}, " English."]
+        },
+        {
+          "question": "5. Do you like your teacher? Yes, we like ______ very much.",
+          "parts": ["Yes, we like ", {"options": ["her", "it", "them"], "answer": "her"}, " very much."]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Questions and answers",
+      "instructions": "Match the questions with the correct answers.",
+      "questions": [
+        {
+          "question": "Match each question to its answer.",
+          "pairs": [
+            {"left": "1. How do you come to school?", "right": "By bus."},
+            {"left": "2. What do you have for breakfast?", "right": "Toast and coffee."},
+            {"left": "3. Who's your favourite pop singer?", "right": "I don't have a favourite."},
+            {"left": "4. Where does your father work?", "right": "In an office in the centre of town."},
+            {"left": "5. Why do you want to learn English?", "right": "Because it's an international language."},
+            {"left": "6. How much money do you have on you?", "right": "About £5."},
+            {"left": "7. What time do lessons start at your school?", "right": "They start at nine o'clock."},
+            {"left": "8. How many languages does your teacher speak?", "right": "Three."}
+          ],
+          "answer": [
+            "By bus.",
+            "Toast and coffee.",
+            "I don't have a favourite.",
+            "In an office in the centre of town.",
+            "Because it's an international language.",
+            "About £5.",
+            "They start at nine o'clock.",
+            "Three."
+          ]
+        }
+      ]
+    }
+  ]
+}
