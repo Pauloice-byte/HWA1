@@ -1,0 +1,59 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Present Simple — I/you",
+      "instructions": "Choose the correct time to complete each sentence about Felipe's working day.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. I get up at",
+          "options": ["6.00", "6.45"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. I have breakfast at",
+          "options": ["6.30", "7.00"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. I go to work at",
+          "options": ["7.15", "7.30"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. I have lunch at",
+          "options": ["12.00", "12.15"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. I leave work at",
+          "options": ["4.30", "4.45"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6. I get home at",
+          "options": ["5.00", "5.15"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "7. I go to bed at",
+          "options": ["10.30", "10.45"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Talking about you",
+      "instructions": "Ask and answer questions about your daily routine.",
+      "questions": []
+    }
+  ]
+}
