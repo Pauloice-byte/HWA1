@@ -1,0 +1,87 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "There is / There are",
+      "instructions": "Choose the correct form.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "______ a sofa in the living room.",
+          "options": ["There is", "There are"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ two bedrooms in my house.",
+          "options": ["There is", "There are"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ a TV.",
+          "options": ["There isn't", "There aren't"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ any photos.",
+          "options": ["There isn't", "There aren't"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Prepositions",
+      "instructions": "Complete the sentences using in, on, under or next to.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. The credit cards are ______ the drawer.",
+          "answer": ["in"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. There's a lamp ______ the bedside table.",
+          "answer": ["on"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. The trainers are ______ the bed.",
+          "answer": ["under"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. There are some photos ______ the books.",
+          "answer": ["next to"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Some and any",
+      "instructions": "Choose some or any.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "There are ______ books.",
+          "options": ["some", "any"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Are there ______ magazines?",
+          "options": ["some", "any"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "There aren't ______ lamps.",
+          "options": ["some", "any"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
