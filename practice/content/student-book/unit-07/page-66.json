@@ -1,0 +1,70 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "Adjectives",
+      "instructions": "Unscramble the letters to make adjectives.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. The pizza is delicious. (LESICUDOD)",
+          "answer": ["delicious"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. Your sister is really ______. (CENI)",
+          "answer": ["nice"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. Our house is ______. (VOLELY)",
+          "answer": ["lovely"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. It's the weekend. I'm really ______. (APHYP)",
+          "answer": ["happy"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. Our English lessons are ______. (NTIRSEGNTIE)",
+          "answer": ["interesting"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. Paris is a ______ city. (ETFLBAUIU)",
+          "answer": ["beautiful"]
+        },
+        {
+          "type": "short-answer",
+          "question": "7. Rain again! The weather is ______. (EWAL)",
+          "answer": ["awful"]
+        },
+        {
+          "type": "short-answer",
+          "question": "8. Ugh! This coffee is ______. (DGUSIGINST)",
+          "answer": ["disgusting"]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Opposite adjectives",
+      "instructions": "Match each adjective with its opposite.",
+      "questions": [
+        {
+          "question": "Match the opposite pairs.",
+          "pairs": [
+            {"left": "old", "right": "new"},
+            {"left": "expensive", "right": "cheap"},
+            {"left": "big", "right": "small"},
+            {"left": "hot", "right": "cold"},
+            {"left": "right", "right": "wrong"},
+            {"left": "dirty", "right": "clean"}
+          ],
+          "answer": ["new", "cheap", "small", "cold", "wrong", "clean"]
+        }
+      ]
+    }
+  ]
+}
