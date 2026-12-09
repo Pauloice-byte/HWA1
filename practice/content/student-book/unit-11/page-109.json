@@ -1,0 +1,57 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Everyday problems",
+      "instructions": "Match the problems with the pictures.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each problem with its picture number.",
+          "pairs": [
+            {"left": "computers", "right": "6"},
+            {"left": "directions", "right": "1"},
+            {"left": "lost keys", "right": "4"},
+            {"left": "arriving late", "right": "3"},
+            {"left": "a ticket machine", "right": "2"},
+            {"left": "an accident", "right": "5"}
+          ],
+          "answer": ["6", "1", "4", "3", "2", "5"]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "What is the problem?",
+      "instructions": "Match the expressions with the situations.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the sentences.",
+          "pairs": [
+            {"left": "I can't find them anywhere!", "right": "lost keys"},
+            {"left": "This machine doesn't work.", "right": "a ticket machine"},
+            {"left": "I'm lost!", "right": "directions"},
+            {"left": "I'm so sorry I'm late!", "right": "arriving late"},
+            {"left": "I can't get on the Internet!", "right": "computers"},
+            {"left": "Are you all right?", "right": "an accident"}
+          ],
+          "answer": [
+            "lost keys",
+            "a ticket machine",
+            "directions",
+            "arriving late",
+            "computers",
+            "an accident"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Everyday problems",
+      "instructions": "Practise the conversations. Choose two problems and act out the conversations with a partner.",
+      "questions": []
+    }
+  ]
+}
