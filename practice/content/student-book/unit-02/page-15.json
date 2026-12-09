@@ -1,0 +1,31 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Countries and Flags",
+      "instructions": "Match the countries below to the flags. Choose the correct country for each flag.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Flag A",
+          "pairs": [
+            {"left": "A", "right": "The UK"},
+            {"left": "B", "right": "Scotland"},
+            {"left": "C", "right": "Canada"},
+            {"left": "D", "right": "England"},
+            {"left": "E", "right": "Australia"},
+            {"left": "F", "right": "The US"}
+          ],
+          "answer": ["The UK", "Scotland", "Canada", "England", "Australia", "The US"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Compare your answers",
+      "instructions": "Work with a partner. Compare your answers and say the names of the countries.",
+      "text": "Canada – Australia – the US – the UK – England – Scotland",
+      "questions": []
+    }
+  ]
+}
