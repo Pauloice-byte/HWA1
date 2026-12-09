@@ -1,0 +1,73 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Questions and negatives",
+      "instructions": "Complete the answers about Anna.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. What time does she get up? She ______ at 6.00.",
+          "answer": ["gets up"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. When does she go to bed? She ______ to bed at 10.45.",
+          "answer": ["goes"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. Does she go to work by car? ______, she doesn't.",
+          "answer": ["No"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. Does she go to work by bike? ______, she does.",
+          "answer": ["Yes"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. Does she have lunch at home? ______, she doesn't.",
+          "answer": ["No"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. Does she work for her exams in the evening? ______, she does.",
+          "answer": ["Yes"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Make negative sentences",
+      "instructions": "Rewrite the sentences in the negative.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. live / New York",
+          "answer": ["She doesn't live in New York", "She does not live in New York"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. drive / work",
+          "answer": ["She doesn't drive to work", "She does not drive to work"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. work / in a school",
+          "answer": ["She doesn't work in a school", "She does not work in a school"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. visit / friends in the week",
+          "answer": ["She doesn't visit friends in the week", "She does not visit friends in the week"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. go / to bed late",
+          "answer": ["She doesn't go to bed late", "She does not go to bed late"]
+        }
+      ]
+    }
+  ]
+}
