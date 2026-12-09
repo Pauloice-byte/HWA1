@@ -1,0 +1,138 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Anna or Toby?",
+      "instructions": "Write He or She.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. ______'s a doctor.",
+          "options": ["He", "She"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. ______'s a student.",
+          "options": ["He", "She"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. ______ gets up very early.",
+          "options": ["He", "She"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. ______ cycles to work.",
+          "options": ["He", "She"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. ______ walks a lot every day.",
+          "options": ["He", "She"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6. ______ doesn't have lunch.",
+          "options": ["He", "She"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "7. ______ eats at work.",
+          "options": ["He", "She"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "8. ______ sometimes goes out in the evening.",
+          "options": ["He", "She"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Correct the sentences",
+      "instructions": "Rewrite each sentence correctly using the information about Anna and Toby.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. He's a doctor.",
+          "answer": ["He isn't a doctor. He's a student of music.", "He is not a doctor. He is a student of music."]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. She gets up at ten thirty.",
+          "answer": ["She gets up at six o'clock."]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. He's 29.",
+          "answer": ["He's 31.", "He is 31."]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. She goes to work by car.",
+          "answer": ["She goes to work by bike."]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. She meets friends in the evening.",
+          "answer": ["She meets friends in the evening."]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Do and does",
+      "instructions": "Complete the questions and answers.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. ______ you like pizza? Yes, I ______.",
+          "answer": ["Do / do"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. ______ she work in London? Yes, she ______.",
+          "answer": ["Does / does"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. Where ______ he work? In a hospital.",
+          "answer": ["does"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. ______ you go to work by car? No, I ______.",
+          "answer": ["Do / don't"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. ______ she go to bed early? No, she ______.",
+          "answer": ["Does / doesn't"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. ______ they have a dog? Yes, they ______.",
+          "answer": ["Do / do"]
+        },
+        {
+          "type": "short-answer",
+          "question": "7. ______ he speak Spanish? No, he ______.",
+          "answer": ["Does / doesn't"]
+        },
+        {
+          "type": "short-answer",
+          "question": "8. ______ they live in Scotland? No, they ______.",
+          "answer": ["Do / don't"]
+        }
+      ]
+    }
+  ]
+}
