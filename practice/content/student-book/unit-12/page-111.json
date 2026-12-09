@@ -1,0 +1,21 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Supermarket vocabulary",
+      "instructions": "What can you buy in a supermarket? Make a list and compare it with a partner.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Write five things you can buy in a supermarket.",
+          "answer": ["milk, bread, eggs, fruit, vegetables"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Write three more things you can buy in a supermarket.",
+          "answer": ["meat, fish, rice"]
+        }
+      ]
+    }
+  ]
+}
