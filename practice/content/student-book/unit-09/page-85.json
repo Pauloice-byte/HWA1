@@ -1,0 +1,78 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Correct the information",
+      "instructions": "Complete the corrections using wasn't, weren't and the correct information.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. Zaha Hadid was a princess. No, she ______. She was an architect.",
+          "answer": ["wasn't", "was not"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. Marie Curie was born in 1919. No, she ______. She was born in 1867.",
+          "answer": ["wasn't", "was not"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. Diana Spencer and Amy Winehouse were born in the US. No, they ______.",
+          "answer": ["weren't", "were not"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. Nelson Mandela and Neil Armstrong were both politicians. No, they ______.",
+          "answer": ["weren't", "were not"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. Leo Tolstoy was an Italian actor. No, he ______. He was a Russian writer.",
+          "answer": ["wasn't", "was not"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Was or were?",
+      "instructions": "Complete the questions and answers with was, wasn't, were or weren't.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. Where ______ your mother born?",
+          "answer": ["was"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. When ______ your parents born?",
+          "answer": ["were"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. My parents ______ born in 1965.",
+          "answer": ["were"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. No, I ______ on holiday in Barcelona in 2015.",
+          "answer": ["wasn't", "was not"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. ______ he at home yesterday? No, he ______.",
+          "answer": ["Was / wasn't"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. ______ you at work yesterday? Yes, we ______.",
+          "answer": ["Were / were"]
+        },
+        {
+          "type": "short-answer",
+          "question": "7. ______ they at school yesterday morning? No, they ______.",
+          "answer": ["Were / weren't"]
+        }
+      ]
+    }
+  ]
+}
