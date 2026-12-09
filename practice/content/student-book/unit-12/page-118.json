@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "In a café",
+      "instructions": "Complete the café menu using the words and expressions provided.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Starters:\n{{blank}}\nPâté with toast\n\nMains:\nSalmon salad\nHamburger and chips\n{{blank}}\nPizza – margherita/pepperoni\nSpaghetti Bolognese\n\nSandwiches:\n{{blank}}\nChicken and salad\nEgg and tomato\n\nDesserts:\n{{blank}}\nApple pie and ice cream\n\nDrinks:\nCoke\n{{blank}}\nTea\nCoffee\nStill or sparkling water",
+          "answer": [
+            "Soup of the day",
+            "Fish and chips",
+            "Cheese and ham",
+            "Chocolate cake",
+            "Fresh fruit juice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Ordering a meal",
+      "instructions": "Listen to the conversation between Paul, Iris and the waiter. Identify who says each line.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Who asks, 'Are you ready to order?'",
+          "options": ["Paul", "Iris", "The waiter"],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Who orders vegetable soup?",
+          "options": ["Paul", "Iris", "The waiter"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Who orders salmon salad?",
+          "options": ["Paul", "Iris", "The waiter"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Who asks for a large bottle of sparkling water?",
+          "options": ["Paul", "Iris", "The waiter"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Who says, 'Of course. I'll bring your drinks immediately'?",
+          "options": ["Paul", "Iris", "The waiter"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Role-play: At a café",
+      "instructions": "Work in groups of three. Take turns being customers and a waiter. Use the menu to order food and drinks.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Write a polite way to ask for the menu.",
+          "answer": ["Could I see the menu, please?"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Write a polite way to order a meal.",
+          "answer": ["I'd like the salmon salad, please."]
+        },
+        {
+          "type": "short-answer",
+          "question": "Write a question a waiter can ask a customer.",
+          "answer": ["Would you like anything to drink?"]
+        }
+      ]
+    }
+  ]
+}
