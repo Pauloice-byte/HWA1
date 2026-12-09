@@ -1,0 +1,135 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Grammar Reference – Possessive adjectives",
+      "instructions": "Complete the sentences using the correct possessive adjectives.",
+      "text": "Examples:\nMy name's Serena. What's your name?\nHis name's Antonio. What's her name?\nHis = possessive adjective\nhis name, his bike, his watch\nhe's = he is\nHe's Bruno. He's from Brazil. He's fine.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. {{blank}} name's Serena.",
+          "answer": ["My"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. What's {{blank}} name?",
+          "answer": ["your"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. {{blank}} name's Antonio.",
+          "answer": ["His"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. What's {{blank}} name?",
+          "answer": ["her"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Grammar Reference – Questions with question words",
+      "instructions": "Complete the questions using the correct question words and forms of be.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "{{blank}} are you from?",
+          "answer": ["Where"]
+        },
+        {
+          "type": "cloze",
+          "text": "{{blank}} is she from?",
+          "answer": ["Where"]
+        },
+        {
+          "type": "cloze",
+          "text": "{{blank}} is he from?",
+          "answer": ["Where"]
+        },
+        {
+          "type": "cloze",
+          "text": "{{blank}}'s this in English?",
+          "answer": ["What"]
+        },
+        {
+          "type": "cloze",
+          "text": "{{blank}} old are you?",
+          "answer": ["How"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Grammar Reference – am/are/is",
+      "instructions": "Complete the sentences with am, are or is.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "I'm {{blank}} from England.",
+          "answer": ["am"]
+        },
+        {
+          "type": "cloze",
+          "text": "You're {{blank}} a student.",
+          "answer": ["are"]
+        },
+        {
+          "type": "cloze",
+          "text": "He's {{blank}} a student.",
+          "answer": ["is"]
+        },
+        {
+          "type": "cloze",
+          "text": "She's {{blank}} a student.",
+          "answer": ["is"]
+        },
+        {
+          "type": "cloze",
+          "text": "It's {{blank}} a laptop.",
+          "answer": ["is"]
+        },
+        {
+          "type": "cloze",
+          "text": "They're {{blank}} in New York.",
+          "answer": ["are"]
+        }
+      ]
+    },
+    {
+      "type": "table-cloze",
+      "title": "Wordlist – Vocabulary",
+      "instructions": "Complete the three columns by writing the Portuguese translation of each English word. The vocabulary is grouped into three columns.",
+      "questions": [
+        {
+          "type": "table-cloze",
+          "columns": [
+            "English word",
+            "Portuguese translation",
+            "English word"
+          ],
+          "rows": [
+            {
+              "label": "Column 1",
+              "text": "amazing – {{blank}}\narchitect – {{blank}}\nawful – {{blank}}\nbeautiful – {{blank}}\nbuilding – {{blank}}\ncentre – {{blank}}\ncity – {{blank}}\ncountry – {{blank}}\ndate – {{blank}}\ndoctor – {{blank}}"
+            },
+            {
+              "label": "Column 2",
+              "text": "fantastic – {{blank}}\nfavourite – {{blank}}\ngreat – {{blank}}\nhamburger – {{blank}}\nhospital – {{blank}}\nmap – {{blank}}\nmarried – {{blank}}\noffice – {{blank}}\non holiday – {{blank}}\nreally good – {{blank}}"
+            },
+            {
+              "label": "Column 3",
+              "text": "too – {{blank}}\nview – {{blank}}\nweather – {{blank}}\nWhere? – {{blank}}\nworld – {{blank}}\nYou're right. – {{blank}}\nArgentina – {{blank}}\nAustralia – {{blank}}\nBrazil – {{blank}}\nCanada – {{blank}}"
+            }
+          ],
+          "answer": [
+            "", "", "", "", "", "", "", "", "", "",
+            "", "", "", "", "", "", "", "", "", "",
+            "", "", "", "", "", "", "", "", "", ""
+          ]
+        }
+      ]
+    }
+  ]
+}
