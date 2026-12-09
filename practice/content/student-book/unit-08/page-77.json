@@ -1,0 +1,31 @@
+{
+  "activities": [
+    {
+      "type": "reading",
+      "title": "Cape Town — Paragraph headings",
+      "instructions": "Choose the correct heading for each paragraph.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each heading with its paragraph topic.",
+          "pairs": [
+            {"left": "Paragraph 1", "right": "Where is it?"},
+            {"left": "Paragraph 2", "right": "When to go"},
+            {"left": "Paragraph 3", "right": "What to do"},
+            {"left": "Paragraph 4", "right": "Where to eat"},
+            {"left": "Paragraph 5", "right": "Where to stay"},
+            {"left": "Paragraph 6", "right": "How to travel"}
+          ],
+          "answer": [
+            "Where is it?",
+            "When to go",
+            "What to do",
+            "Where to eat",
+            "Where to stay",
+            "How to travel"
+          ]
+        }
+      ]
+    }
+  ]
+}
