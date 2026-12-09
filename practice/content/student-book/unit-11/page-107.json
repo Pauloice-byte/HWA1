@@ -1,0 +1,36 @@
+{
+  "activities": [
+    {
+      "type": "reading",
+      "title": "Hundreds of uses",
+      "instructions": "Read the text and choose the correct information.",
+      "text": "Of course, you can text friends, send emails and take photos and videos with your phone, but we use our phones for so much more. Our phones can open and lock our front doors, and a satnav app can give us directions when we're lost. There's an app that tells us how healthy we are and there's even an app that tells us how well we sleep. We can ask our phone what song is on the radio, we can play chess with thousands of miles away and we can Skype our family when we're not at home. The smartphone is a really important part of our lives.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. What can you do with a smartphone?",
+          "options": ["Send emails", "Only make calls", "Only take photographs"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. What can a satnav app do?",
+          "options": ["Cook food", "Give directions", "Make clothes"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. Can an app tell us how well we sleep?",
+          "options": ["Yes", "No"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "What do you do on your smartphone?",
+      "instructions": "Look at the six people and discuss what they might use their phones for. Then talk about your own phone use.",
+      "questions": []
+    }
+  ]
+}
