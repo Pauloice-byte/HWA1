@@ -1,0 +1,67 @@
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "Harry is still shopping",
+      "instructions": "Listen to the conversations and complete the information.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "What two things should you identify in each conversation?",
+          "answer": ["Where Harry is and what he wants"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Offering food and drinks",
+      "instructions": "Complete the conversations using would like, some and any.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "H: What {{blank}} you {{blank}} to drink?\nA: A cold drink, please. {{blank}} you have {{blank}} apple juice?\nH: Er ... I have {{blank}} orange juice, but I don't have {{blank}} apple juice.",
+          "answer": ["would", "like", "Do", "any", "some", "any"]
+        },
+        {
+          "type": "cloze",
+          "text": "H: {{blank}} you {{blank}} something to eat?\nA: Yes, please.\nH: Is a sandwich OK?\nA: A cheese sandwich?\nH: Er ... I don't have {{blank}} cheese. Sorry. I have {{blank}} ham. What about a ham sandwich?\nA: Yes, please.\nH: {{blank}} you like {{blank}} chocolate cake, too?\nA: Yes, please. I'd love some.",
+          "answer": ["Would", "like", "any", "some", "Would", "some"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Role-play: Offering food and drinks",
+      "instructions": "Work with a partner. One person is the host and the other is a visitor. Offer something to eat or drink.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Write one polite question you can use to offer a drink.",
+          "answer": ["Would you like a drink?"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Write one polite way to ask for something to eat.",
+          "answer": ["I'd like a sandwich, please."]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Suggesting activities",
+      "instructions": "Suggest activities to a friend and respond politely.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Suggest watching a film.",
+          "answer": ["Would you like to watch a film?"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Suggest going for a walk.",
+          "answer": ["Would you like to go for a walk?"]
+        }
+      ]
+    }
+  ]
+}
