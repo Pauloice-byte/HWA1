@@ -1,0 +1,64 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Anna's day",
+      "instructions": "Complete the sentences using the times shown in the pictures.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. She gets up at 6.00 and she has a shower.",
+          "answer": ["6.00"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. She has breakfast at",
+          "answer": ["6.30", "6:30"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. She leaves home at",
+          "answer": ["7.00", "7:00"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. She has lunch at",
+          "answer": ["12.30", "12:30"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. She leaves the hospital at",
+          "answer": ["7.45", "7:45"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. She has dinner at",
+          "answer": ["8.15", "8:15"]
+        },
+        {
+          "type": "short-answer",
+          "question": "7. She works until",
+          "answer": ["10.30", "10:30"]
+        },
+        {
+          "type": "short-answer",
+          "question": "8. She goes to bed at",
+          "answer": ["10.45", "10:45"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Adverbs of frequency",
+      "instructions": "Put the adverbs in order from most frequent to least frequent.",
+      "questions": [
+        {
+          "type": "ordering",
+          "question": "Order the adverbs from 100% to 0%.",
+          "items": ["never", "sometimes", "always"],
+          "answer": [3, 2, 1]
+        }
+      ]
+    }
+  ]
+}
