@@ -1,0 +1,72 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Can Bobby do it?",
+      "instructions": "Match Bobby's abilities with the correct descriptions.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the activities with the correct descriptions.",
+          "pairs": [
+            {"left": "Speak Portuguese", "right": "very well"},
+            {"left": "Speak German", "right": "a little bit"},
+            {"left": "Ride a horse", "right": "not at all"},
+            {"left": "Surf", "right": "not at all"},
+            {"left": "Sing Fado", "right": "quite well"},
+            {"left": "Play the guitar", "right": "very well"},
+            {"left": "Cook sardines", "right": "really well"},
+            {"left": "Make Irish coffee", "right": "not at all"}
+          ],
+          "answer": [
+            "very well",
+            "a little bit",
+            "not at all",
+            "not at all",
+            "quite well",
+            "very well",
+            "really well",
+            "not at all"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Adverbs of manner",
+      "instructions": "Choose the correct adverb to complete each sentence.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "She speaks French ______.",
+          "options": ["fluent", "fluently"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "He can run ______.",
+          "options": ["fast", "fastly"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "They play the violin ______.",
+          "options": ["beautiful", "beautifully"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Please speak more ______.",
+          "options": ["slow", "slowly"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Talking about you",
+      "instructions": "Complete the chart about your abilities. Ask another student what they can and can't do.",
+      "questions": []
+    }
+  ]
+}
