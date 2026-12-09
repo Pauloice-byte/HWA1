@@ -1,0 +1,16 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "My home town",
+      "instructions": "Talk about your home town. Describe where it is, the weather, food, places to visit and how to travel around.",
+      "questions": []
+    },
+    {
+      "type": "writing",
+      "title": "Describe a town",
+      "instructions": "Write about a town you know. Use the prompts to organise your description.",
+      "questions": []
+    }
+  ]
+}
