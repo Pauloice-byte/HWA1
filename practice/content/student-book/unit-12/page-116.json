@@ -1,0 +1,86 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "Food vocabulary",
+      "instructions": "Match each food word with the correct picture number.",
+      "questions": [
+        {
+          "type": "matching",
+          "pairs": [
+            { "left": "Chicken", "right": "1" },
+            { "left": "Fish", "right": "2" },
+            { "left": "Eggs", "right": "3" },
+            { "left": "Toast", "right": "4" },
+            { "left": "Rice", "right": "5" },
+            { "left": "Vegetables", "right": "6" },
+            { "left": "Sausages", "right": "7" },
+            { "left": "Bread and butter", "right": "8" },
+            { "left": "Fruit", "right": "9" }
+          ],
+          "answer": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Food we like: Scott Morgan",
+      "text": "Scott Morgan is 35 and lives in Bondi Beach, Australia. He works at the University of Sydney. Australians usually eat a big breakfast. Scott likes sausages, eggs and lots of Vegemite on toast. At lunchtime, he usually has a sandwich because he is busy. In the evening and at the weekend, his family has barbecues. He enjoys cooking outside. His children love hamburgers and kebabs. His wife doesn't like red meat, but she loves chicken and fish. Scott likes having a cold beer with his burger and going for a walk on the beach.",
+      "instructions": "Read the text and answer the questions.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Where does Scott live?",
+          "answer": ["Bondi Beach, Australia", "Bondi Beach"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Where does he work?",
+          "answer": ["At the University of Sydney", "University of Sydney"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What does he like eating for breakfast?",
+          "answer": ["Sausages, eggs and Vegemite on toast"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What does he usually have for lunch?",
+          "answer": ["A sandwich"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What does his family do at weekends?",
+          "answer": ["They have barbecues", "Have barbecues"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What meat does his wife prefer?",
+          "answer": ["Chicken"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Food and healthy eating",
+      "instructions": "Discuss the questions with a group.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "What do you usually eat in a day?",
+          "answer": ["I usually eat bread, rice, vegetables and fruit."]
+        },
+        {
+          "type": "short-answer",
+          "question": "What food would you like to try from another country?",
+          "answer": ["I'd like to try Korean food."]
+        },
+        {
+          "type": "short-answer",
+          "question": "Give one suggestion for a healthy diet.",
+          "answer": ["Eat lots of fruit and vegetables."]
+        }
+      ]
+    }
+  ]
+}
