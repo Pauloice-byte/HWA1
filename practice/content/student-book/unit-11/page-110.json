@@ -1,0 +1,84 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Can and can't",
+      "instructions": "Choose the correct form of can or can't.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "I ______ swim.",
+          "options": ["can", "cans"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "She ______ speak German.",
+          "options": ["can", "cans"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "They ______ play golf.",
+          "options": ["can't", "doesn't can"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ you cook?",
+          "options": ["Can", "Do"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "How many languages ______ he speak?",
+          "options": ["can", "does can"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Adverbs",
+      "instructions": "Choose the correct adverb.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "go",
+          "options": ["fast", "fastly"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "draw",
+          "options": ["well", "good"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "sing",
+          "options": ["beautiful", "beautifully"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "speak",
+          "options": ["fluently", "fluent"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "drive",
+          "options": ["careful", "carefully"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Wordlist",
+      "instructions": "Practise the vocabulary from Unit 11. Write the meanings of the words in your notebook.",
+      "questions": []
+    }
+  ]
+}
