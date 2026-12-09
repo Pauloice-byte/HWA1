@@ -1,52 +1,54 @@
-[
-  {
-    "type": "listening",
-    "title": "What's your name?",
-    "instructions": "Listen to the audio. Look at the three people and repeat their introductions.",
-    "media": {
-      "type": "audio",
-      "src": "audios/student-book-audios/unit_1/page8_Track_1.1.mp3"
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "What's your name?",
+      "instructions": "Listen to the audio. Look at the three people and repeat their introductions.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page8_Track_1.1.mp3"
+      },
+      "text": "Mara: Hello, I'm Mara.\nLeo: Hello, I'm Leo.\nNari: Hello, I'm Nari.",
+      "questions": []
     },
-    "text": "Mara: Hello, I'm Mara.\nLeo: Hello, I'm Leo.\nNari: Hello, I'm Nari.",
-    "questions": []
-  },
-  {
-    "type": "cloze",
-    "title": "Grammar – am/is, my/your",
-    "instructions": "Listen to the dialogue. Complete the missing words.",
-    "media": {
-      "type": "audio",
-      "src": "audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
+    {
+      "type": "cloze",
+      "title": "Grammar – am/is, my/your",
+      "instructions": "Listen to the dialogue. Complete the missing words.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
+      },
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Serena: Hello. {{blank}} Serena. What's {{blank}} name?\nTom: {{blank}} name's Tom.\nSerena: Hello, {{blank}}.",
+          "answer": [
+            "I'm",
+            "your",
+            "My",
+            "Tom"
+          ]
+        }
+      ]
     },
-    "questions": [
-      {
-        "type": "cloze",
-        "text": "Serena: Hello. {{blank}} Serena. What's {{blank}} name?\nTom: {{blank}} name's Tom.\nSerena: Hello, {{blank}}.",
-        "answer": [
-          "I'm",
-          "your",
-          "My",
-          "Tom"
-        ]
-      }
-    ]
-  },
-  {
-    "type": "speaking",
-    "title": "Listen again and repeat",
-    "instructions": "Listen to the dialogue again. Repeat each sentence. Pay attention to the pronunciation of the contracted forms.",
-    "media": {
-      "type": "audio",
-      "src": "audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
+    {
+      "type": "speaking",
+      "title": "Listen again and repeat",
+      "instructions": "Listen to the dialogue again. Repeat each sentence. Pay attention to the pronunciation of the contracted forms.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
+      },
+      "text": "I'm = I am\nWhat's = What is\nname's = name is",
+      "questions": []
     },
-    "text": "I'm = I am\nWhat's = What is\nname's = name is",
-    "questions": []
-  },
-  {
-    "type": "speaking",
-    "title": "Stand up and practise",
-    "instructions": "Stand up and practise introducing yourself with a partner. Take turns asking and answering the question.",
-    "text": "Student A: Hello, I'm __________. What's your name?\n\nStudent B: My name's __________.\n\nNow change roles and practise again.",
-    "questions": []
-  }
-]
+    {
+      "type": "speaking",
+      "title": "Stand up and practise",
+      "instructions": "Stand up and practise introducing yourself with a partner. Take turns asking and answering the question.",
+      "text": "Student A: Hello, I'm __________. What's your name?\n\nStudent B: My name's __________.\n\nNow change roles and practise again.",
+      "questions": []
+    }
+  ]
+}
