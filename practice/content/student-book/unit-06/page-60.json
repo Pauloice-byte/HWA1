@@ -1,0 +1,51 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "Wordlist — Every day",
+      "instructions": "Match the words and expressions with their meanings.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the vocabulary.",
+          "pairs": [
+            {"left": "always", "right": "at all times"},
+            {"left": "at the weekend", "right": "on Saturday and Sunday"},
+            {"left": "busy", "right": "having a lot to do"},
+            {"left": "buy", "right": "get something by paying for it"},
+            {"left": "cello", "right": "a musical instrument"},
+            {"left": "cycle", "right": "ride a bicycle"},
+            {"left": "dinner", "right": "the main evening meal"},
+            {"left": "early", "right": "before the usual time"},
+            {"left": "flat", "right": "an apartment"},
+            {"left": "hungry", "right": "needing food"},
+            {"left": "late", "right": "after the usual time"},
+            {"left": "leave", "right": "go away from a place"},
+            {"left": "never", "right": "not at any time"},
+            {"left": "often", "right": "many times"},
+            {"left": "relax", "right": "rest"},
+            {"left": "usually", "right": "most of the time"}
+          ],
+          "answer": [
+            "at all times",
+            "on Saturday and Sunday",
+            "having a lot to do",
+            "get something by paying for it",
+            "a musical instrument",
+            "ride a bicycle",
+            "the main evening meal",
+            "before the usual time",
+            "an apartment",
+            "needing food",
+            "after the usual time",
+            "go away from a place",
+            "not at any time",
+            "many times",
+            "rest",
+            "most of the time"
+          ]
+        }
+      ]
+    }
+  ]
+}
