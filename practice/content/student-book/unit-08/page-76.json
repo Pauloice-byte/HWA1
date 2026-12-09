@@ -1,0 +1,54 @@
+{
+  "activities": [
+    {
+      "type": "reading",
+      "title": "Cape Town — BEST place in the world!",
+      "instructions": "Read the text and answer the questions.",
+      "text": "Cape Town is on the south-west coast of South Africa, below the famous and spectacular Table Mountain. It is always a good time to visit Cape Town. The weather is warm and sunny most of the year. The best time for a beach holiday is at Christmas! Walk up the amazing Table Mountain, sunbathe on the fabulous sandy beaches and swim with the friendly penguins. Visit the excellent vineyards and drink some of the best wine in the world. Go shopping at the Victoria and Albert Waterfront. For exciting nightlife, the city also has bars, clubs, cinemas and theatres. Cape Town is a cosmopolitan city. There are Italian, Turkish, Japanese, Indian and French restaurants. There is a lot of delicious fresh seafood. There are cheap hotels near the airport, but for a really cheap holiday, stay at one of Cape Town's excellent campsites. The weather is warm, so a night in a tent is fun! You don't need a car in Cape Town. The MyCiTi buses are new and fast and go everywhere. There is also the Metrorail train. Take the ferry to the famous Robben Island.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. Where in South Africa is Cape Town?",
+          "options": ["On the south-west coast", "In the north", "On the east coast"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. When is the best time for a beach holiday?",
+          "options": ["At Christmas", "In winter", "In September"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. What can you do at the vineyards?",
+          "options": ["Swim", "Drink wine", "Visit museums"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. Why is the seafood delicious?",
+          "options": ["Because it is fresh", "Because it is cheap", "Because it is imported"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. Are all the hotels expensive?",
+          "options": ["Yes", "No"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6. Why is Cape Town a nice place to go camping?",
+          "options": ["The weather is warm", "It is always cold", "There are no beaches"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "7. What is a good way to see the city?",
+          "options": ["By car", "By bus", "By bicycle only"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
