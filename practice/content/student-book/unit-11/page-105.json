@@ -1,0 +1,111 @@
+{
+  "activities": [
+    {
+      "type": "ordering",
+      "title": "Requests and offers",
+      "instructions": "Put the words in the correct order to make questions with Can.",
+      "questions": [
+        {
+          "question": "1. help / Can / you / I",
+          "items": ["help", "Can", "you", "I"],
+          "answer": [2, 4, 3, 1]
+        },
+        {
+          "question": "2. time / me / tell / Can / you / the",
+          "items": ["time", "me", "tell", "Can", "you", "the"],
+          "answer": [4, 5, 3, 2, 6, 1]
+        },
+        {
+          "question": "3. lift / a / Can / you / give / I",
+          "items": ["lift", "a", "Can", "you", "give", "I"],
+          "answer": [3, 4, 5, 2, 6, 1]
+        },
+        {
+          "question": "4. have / Can / the / I / bill / please",
+          "items": ["have", "Can", "the", "I", "bill", "please"],
+          "answer": [2, 4, 1, 3, 5, 6]
+        },
+        {
+          "question": "5. slowly / more / you / Can / speak / please",
+          "items": ["slowly", "more", "you", "Can", "speak", "please"],
+          "answer": [4, 3, 5, 2, 1, 6]
+        },
+        {
+          "question": "6. for me / open / Can / the / you / door / please",
+          "items": ["for me", "open", "Can", "the", "you", "door", "please"],
+          "answer": [3, 5, 2, 1, 4, 6, 7]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Requests and responses",
+      "instructions": "Match the questions with the correct responses.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the requests and answers.",
+          "pairs": [
+            {"left": "Can I help you?", "right": "Yes, please! That's so kind of you!"},
+            {"left": "Can you tell me the time?", "right": "It's four o'clock."},
+            {"left": "Can I have the bill, please?", "right": "Of course I can. Careful!"},
+            {"left": "Can you speak more slowly, please?", "right": "I'm sorry. Is this better?"},
+            {"left": "Can you tell us about this TV, please?", "right": "Yes. Can you tell us about this TV, please?"},
+            {"left": "Can I have a lift?", "right": "Yes, of course. Here you are."}
+          ],
+          "answer": [
+            "Yes, please! That's so kind of you!",
+            "It's four o'clock.",
+            "Yes. Can you tell us about this TV, please?",
+            "I'm sorry. Is this better?",
+            "Yes, of course. Here you are.",
+            "Of course I can. Careful!"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Check it",
+      "instructions": "Choose the grammatically correct sentence.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1.",
+          "options": ["I no can understand.", "I can't understand."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2.",
+          "options": ["He can drive fast cars.", "He cans drive fast cars."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3.",
+          "options": ["Can you swim fast?", "Do you can swim fast?"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4.",
+          "options": ["We can to play tennis quite well.", "We can play tennis quite well."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5.",
+          "options": ["You speak Spanish very good.", "You speak Spanish very well."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6.",
+          "options": ["He plays very well the piano.", "He plays the piano very well."],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
