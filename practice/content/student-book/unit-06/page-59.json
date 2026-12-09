@@ -1,0 +1,41 @@
+{
+  "activities": [
+    {
+      "type": "ordering",
+      "title": "Days of the week",
+      "instructions": "Put the days of the week in the correct order.",
+      "questions": [
+        {
+          "question": "Order the days, starting with Monday.",
+          "items": ["Wednesday", "Monday", "Friday", "Tuesday", "Thursday", "Sunday", "Saturday"],
+          "answer": [3, 1, 5, 2, 4, 7, 6]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Prepositions of time",
+      "instructions": "Match each expression with the correct preposition: in, on or at.",
+      "questions": [
+        {
+          "question": "Choose the correct preposition.",
+          "pairs": [
+            {"left": "nine o'clock", "right": "at"},
+            {"left": "ten thirty", "right": "at"},
+            {"left": "twelve fifteen", "right": "at"},
+            {"left": "the weekend", "right": "at"},
+            {"left": "Sunday", "right": "on"},
+            {"left": "Monday", "right": "on"},
+            {"left": "Saturday evening", "right": "on"},
+            {"left": "Thursday morning", "right": "on"},
+            {"left": "Friday afternoon", "right": "on"},
+            {"left": "the morning", "right": "in"},
+            {"left": "the afternoon", "right": "in"},
+            {"left": "the evening", "right": "in"}
+          ],
+          "answer": ["at", "at", "at", "at", "on", "on", "on", "on", "on", "in", "in", "in"]
+        }
+      ]
+    }
+  ]
+}
