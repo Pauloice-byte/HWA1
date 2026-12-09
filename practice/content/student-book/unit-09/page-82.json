@@ -1,0 +1,60 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "Years",
+      "instructions": "Choose the correct way to say each year.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1840",
+          "options": ["Eighteen forty", "One thousand eight hundred and fourteen"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2005",
+          "options": ["Twenty oh five", "Two thousand and five"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "1996",
+          "options": ["Nineteen ninety-six", "Nineteen sixteen"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2017",
+          "options": ["Twenty seventeen", "Two thousand and seventy"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Was/were born",
+      "instructions": "Complete the sentences using was or were.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Steve Jobs ______ born in San Francisco.",
+          "options": ["was", "were"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Amy Winehouse ______ born in London.",
+          "options": ["was", "were"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "When were you born?",
+      "instructions": "Ask and answer questions about when you and other people were born.",
+      "questions": []
+    }
+  ]
+}
