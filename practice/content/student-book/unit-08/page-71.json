@@ -1,0 +1,10 @@
+{
+  "activities": [
+    {
+      "type": "speaking",
+      "title": "Home sweet home",
+      "instructions": "Answer the questions about your home. Do you live in a house or a flat? Do you have a garden?",
+      "questions": []
+    }
+  ]
+}
