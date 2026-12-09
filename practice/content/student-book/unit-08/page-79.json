@@ -1,0 +1,59 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "Directions",
+      "instructions": "Choose the correct meaning of each road sign.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Sign A",
+          "options": ["Turn right", "Go straight on", "Turn left"],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Sign B",
+          "options": ["Turn right", "Go straight on", "Turn left"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Sign C",
+          "options": ["Turn right", "Go straight on", "Turn left"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Places in town",
+      "instructions": "Match each place with its meaning.",
+      "questions": [
+        {
+          "question": "Match the places with their descriptions.",
+          "pairs": [
+            {"left": "Hotel", "right": "A place to stay"},
+            {"left": "Bank", "right": "A place to manage money"},
+            {"left": "Chemist's", "right": "A place to buy medicine"},
+            {"left": "Railway station", "right": "A place to catch a train"},
+            {"left": "Cinema", "right": "A place to watch films"},
+            {"left": "Restaurant", "right": "A place to eat"},
+            {"left": "Church", "right": "A place of worship"},
+            {"left": "Supermarket", "right": "A place to buy food"}
+          ],
+          "answer": [
+            "A place to stay",
+            "A place to manage money",
+            "A place to buy medicine",
+            "A place to catch a train",
+            "A place to watch films",
+            "A place to eat",
+            "A place of worship",
+            "A place to buy food"
+          ]
+        }
+      ]
+    }
+  ]
+}
