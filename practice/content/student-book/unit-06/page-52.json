@@ -1,0 +1,42 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "What time is it?",
+      "instructions": "Write the times shown on the digital clocks.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "2:00",
+          "answer": ["It's two o'clock", "It is two o'clock", "Two o'clock"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2:30",
+          "answer": ["It's two thirty", "It is two thirty", "Half past two"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2:45",
+          "answer": ["It's two forty-five", "It is two forty-five", "Quarter to three"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3:00",
+          "answer": ["It's three o'clock", "It is three o'clock", "Three o'clock"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3:15",
+          "answer": ["It's three fifteen", "It is three fifteen", "Quarter past three"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Ask about the time",
+      "instructions": "Look at the clocks and practise asking and answering questions about the time.",
+      "questions": []
+    }
+  ]
+}
