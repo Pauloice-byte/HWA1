@@ -1,0 +1,72 @@
+{
+  "activities": [
+    {
+      "type": "reading",
+      "title": "Toby's day",
+      "instructions": "Complete the text about Toby using the words in the box.",
+      "text": "Toby McMann is 31 and he's a dog walker and a student of music. He shares a small flat in the centre of London with his sister. He usually gets up at ten thirty in the morning. He has a big breakfast — tea, sausages, eggs and lots of toast — then he goes to work. He walks lots of dogs in the parks in London. He loves his job, it's fun! Toby is a part-time student at the London College of Music. He has classes at two fifteen in the afternoon. He gets home at six o'clock in the evening and has a big dinner. He sometimes shares a Chinese takeaway with Anna when she gets home. He is always hungry in the evening because he never eats lunch. He always plays his cello after dinner but sometimes he meets his friends. He usually goes to bed very late at one o'clock in the morning.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. He usually ______ at ten thirty.",
+          "answer": ["gets up"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. He ______ a big breakfast.",
+          "answer": ["eats"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. Then he ______ to work.",
+          "answer": ["goes"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. He ______ lots of dogs.",
+          "answer": ["walks"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. He ______ his job.",
+          "answer": ["loves"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. He ______ classes at two fifteen.",
+          "answer": ["starts"]
+        },
+        {
+          "type": "short-answer",
+          "question": "7. He ______ home at six o'clock.",
+          "answer": ["gets"]
+        },
+        {
+          "type": "short-answer",
+          "question": "8. Anna ______ home.",
+          "answer": ["gets"]
+        },
+        {
+          "type": "short-answer",
+          "question": "9. He never ______ lunch.",
+          "answer": ["eats"]
+        },
+        {
+          "type": "short-answer",
+          "question": "10. He always ______ his cello after dinner.",
+          "answer": ["plays"]
+        },
+        {
+          "type": "short-answer",
+          "question": "11. Sometimes he ______ his friends.",
+          "answer": ["meets"]
+        },
+        {
+          "type": "short-answer",
+          "question": "12. He usually ______ to bed very late.",
+          "answer": ["goes"]
+        }
+      ]
+    }
+  ]
+}
