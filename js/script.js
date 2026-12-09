@@ -892,19 +892,47 @@ const unitVideos = {
     },
     2: {
         15: ["Headway-Openers---Beginner---Unit-2"],
-        25: ["br2_004_v1_3"]
+        25: ["Hw5e-Beginner-U02---About-Me"]
+    },
+    3: {
+        44: ["Headway-Openers---Beginner---Unit-3"],
+        45: ["Hw5e-Beginner-U03---A-Profile-Paula-Harrid"]
+    },
+    4: {
+        64: ["Headway-Openers---Beginner---Unit-4"],
+        65: ["Hw5e-Beginner-U04---Ethans-Life"]
+    },
+    5: {
+        84: ["Headway-Openers---Beginner---Unit-5"],
+        85: ["Hw5e-Beginner-U05---International-Food"]
     },
     6: {
-        44: ["br2_004_v2_1"],
-        45: ["br2_004_v2_2", "br2_004_v2_3"]
+        84: ["Headway-Openers---Beginner---Unit-6"],
+        85: ["Hw5e-Beginner-U06---Saras-Day"]
+    },
+    7: {
+        84: ["Headway-Openers---Beginner---Unit-7"],
+        85: ["Hw5e-Beginner-U07---I-Love-To-Shop!"]
+    },
+    8: {
+        84: ["Headway-Openers---Beginner---Unit-8"],
+        85: ["Hw5e-Beginner-U08---A-Houseboat-In-Sausalito"]
     },
     9: {
-        64: ["br2_004_v3_1", "br2_004_v3_2"],
-        65: ["br2_004_v3_3", "br2_004_v3_4", "br2_004_v3_5", "br2_004_v3_6"]
+        84: ["Headway-Openers---Beginner---Unit-9"],
+        85: ["Hw5e-Beginner-U09---Steve-Jobs-A-Life"]
+    },
+    10: {
+        84: ["Headway-Openers---Beginner---Unit-10"],
+        85: ["Hw5e-Beginner-U10---What-Did-You-Do-Last-Weekend"]
+    },
+    11: {
+        84: ["Headway-Openers---Beginner---Unit-11"],
+        85: ["Hw5e-Beginner-U11---The-Living-Craft-Show"]
     },
     12: {
-        84: ["br2_004_v4_1"],
-        85: ["br2_004_v4_2", "br2_004_v4_3", "br2_004_v4_4"]
+        84: ["Headway-Openers---Beginner---Unit-12"],
+        85: ["Hw5e-Beginner-U12---The-Los-Angeles-Food-Trucks"]
     }
 };
 
