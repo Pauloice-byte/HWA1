@@ -1,0 +1,51 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Past time expressions",
+      "instructions": "Match the sentences with the correct time expressions.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match each sentence.",
+          "pairs": [
+            {"left": "We're at home.", "right": "now"},
+            {"left": "I went to Australia.", "right": "in 2015"},
+            {"left": "I bought a nice dress.", "right": "yesterday"},
+            {"left": "They weren't at school.", "right": "at 5 p.m."}
+          ],
+          "answer": ["now", "in 2015", "yesterday", "at 5 p.m."]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Irregular verbs",
+      "instructions": "Match the verbs with their Past Simple forms.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the verbs.",
+          "pairs": [
+            {"left": "buy", "right": "bought"},
+            {"left": "get", "right": "got"},
+            {"left": "go", "right": "went"},
+            {"left": "have", "right": "had"},
+            {"left": "meet", "right": "met"},
+            {"left": "see", "right": "saw"},
+            {"left": "do", "right": "did"},
+            {"left": "leave", "right": "left"},
+            {"left": "take", "right": "took"}
+          ],
+          "answer": ["bought", "got", "went", "had", "met", "saw", "did", "left", "took"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Yesterday",
+      "instructions": "Talk about the things you did yesterday.",
+      "questions": []
+    }
+  ]
+}
