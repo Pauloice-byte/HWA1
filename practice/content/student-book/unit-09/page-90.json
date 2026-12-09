@@ -1,0 +1,64 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Was and were",
+      "instructions": "Choose the correct past form of be.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "I ______ at home yesterday.",
+          "options": ["was", "were"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "You ______ at school yesterday.",
+          "options": ["was", "were"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "He ______ at work last weekend.",
+          "options": ["was", "were"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "They ______ at home yesterday.",
+          "options": ["was", "were"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Irregular verbs",
+      "instructions": "Match the present forms with the past forms.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the verbs.",
+          "pairs": [
+            {"left": "buy", "right": "bought"},
+            {"left": "do", "right": "did"},
+            {"left": "go", "right": "went"},
+            {"left": "have", "right": "had"},
+            {"left": "make", "right": "made"},
+            {"left": "put", "right": "put"},
+            {"left": "run", "right": "ran"},
+            {"left": "see", "right": "saw"},
+            {"left": "sit", "right": "sat"}
+          ],
+          "answer": ["bought", "did", "went", "had", "made", "put", "ran", "saw", "sat"]
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "Wordlist",
+      "instructions": "Practise the vocabulary from Unit 9. Write the meaning of each word in your notebook.",
+      "questions": []
+    }
+  ]
+}
