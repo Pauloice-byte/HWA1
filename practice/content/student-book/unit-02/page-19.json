@@ -1,0 +1,265 @@
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "Complete the conversation",
+      "instructions": "Listen and complete the conversation. Practise it with a partner.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page19_Track_2.7.mp3"
+      },
+      "text": "Blanca: Hello, I'm Blanca. What's 1 __________ name?\nRafael: 2 __________ name's Rafael.\nBlanca: Hello, Rafael. Where are you 3 __________?\nRafael: 4 __________ from Spain. Where are you from?\nBlanca: Oh, I'm from Spain, too. 5 __________ Barcelona.\nRafael: Really? I'm from Barcelona, too!\nBlanca: Oh, nice to meet you, Rafael.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Blanca: What's {{blank}} name?",
+          "answer": ["your"]
+        },
+        {
+          "type": "cloze",
+          "text": "Rafael: {{blank}} name's Rafael.",
+          "answer": ["My"]
+        },
+        {
+          "type": "cloze",
+          "text": "Blanca: Where are you {{blank}}?",
+          "answer": ["from"]
+        },
+        {
+          "type": "cloze",
+          "text": "Rafael: {{blank}} from Spain.",
+          "answer": ["I'm"]
+        },
+        {
+          "type": "cloze",
+          "text": "Blanca: {{blank}} Barcelona.",
+          "answer": ["From"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and write the countries",
+      "instructions": "Listen and write the countries.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page19_Track_2.8.mp3"
+      },
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. Mateo: Argentina. Akemi: ",
+          "answer": ["Japan"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. Loretta and Jason:",
+          "answer": ["Australia"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. Charles: Bud:",
+          "answer": ["England"]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Match the questions and answers",
+      "instructions": "Match each question with the correct answer.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. Where are you from?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 7
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. What's her name?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 6
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. What's his name?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. Where's he from?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 5
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. What's this in English?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6. How are you?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "7. Where's Liverpool?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "multiple-choice",
+          "question": "8. What's your name?",
+          "options": [
+            "His name's Edvin.",
+            "It's a laptop.",
+            "Fine, thanks. And you?",
+            "It's in England.",
+            "My name's Rachna.",
+            "He's from France.",
+            "Her name's Sophie.",
+            "I'm from China."
+          ],
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and check",
+      "instructions": "Listen and check your answers. Then work with a partner and take turns asking and answering the questions.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_2/page19_Track_2.9.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Check it – Choose the correct sentence",
+      "instructions": "Tick the correct sentence in each pair.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1.",
+          "options": [
+            "My name Goran.",
+            "My name's Goran."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2.",
+          "options": [
+            "What's he's name?",
+            "What's his name?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3.",
+          "options": [
+            "What's his name? Rosa.",
+            "What's her name? Rosa."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4.",
+          "options": [
+            "He's from Japan.",
+            "His from Japan."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5.",
+          "options": [
+            "Where she from?",
+            "Where's she from?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6.",
+          "options": [
+            "What's her name?",
+            "What's she name?"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
