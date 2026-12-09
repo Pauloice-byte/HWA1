@@ -1,0 +1,88 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Question words",
+      "instructions": "Complete the questions about Alfio Arcadi.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "1. ______ does he live?",
+          "answer": ["Where"]
+        },
+        {
+          "type": "short-answer",
+          "question": "2. ______ is he married to?",
+          "answer": ["Who"]
+        },
+        {
+          "type": "short-answer",
+          "question": "3. ______ old is their son?",
+          "answer": ["How"]
+        },
+        {
+          "type": "short-answer",
+          "question": "4. ______ does his wife do?",
+          "answer": ["What"]
+        },
+        {
+          "type": "short-answer",
+          "question": "5. ______ is his favourite chef?",
+          "answer": ["Who"]
+        },
+        {
+          "type": "short-answer",
+          "question": "6. ______ does he like cooking?",
+          "answer": ["Why"]
+        },
+        {
+          "type": "short-answer",
+          "question": "7. ______ restaurants do they have?",
+          "answer": ["How many"]
+        },
+        {
+          "type": "short-answer",
+          "question": "8. ______ do they relax?",
+          "answer": ["When"]
+        },
+        {
+          "type": "short-answer",
+          "question": "9. ______ do they do in their free time?",
+          "answer": ["What"]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "The Chefs' Forum",
+      "instructions": "Read the interviews and identify the information about Alfio.",
+      "text": "Alfio lives in Tivoli near Rome with his wife and son, Enzo. He is a chef and owns the restaurant Buon Cibo. His wife Maria is a pastry chef. His favourite olive oil is Bramasole from Tuscany. His friend Pedro delivers the oil to the restaurant every month. Alfio's favourite chefs include Massimo Bottura, Locatelli and Giada De Laurentiis. His mother is an excellent cook. He likes cooking because he loves fresh food and growing food on his farm. Sunday is his favourite day. He relaxes at home and sometimes visits his brother and his family.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Where does Alfio live?",
+          "options": ["Tivoli", "London", "New York"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "What is his wife's job?",
+          "options": ["Waitress", "Pastry chef", "Doctor"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "What is his favourite olive oil?",
+          "options": ["Italian olive oil", "Bramasole", "French olive oil"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Who delivers the oil?",
+          "options": ["Pedro", "Enzo", "George"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
