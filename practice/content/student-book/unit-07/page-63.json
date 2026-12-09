@@ -1,0 +1,78 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Pronouns",
+      "instructions": "Complete the sentences with the correct object pronoun.",
+      "questions": [
+        {
+          "question": "1. I love ______ there. (our country home)",
+          "answer": ["it"]
+        },
+        {
+          "question": "2. I love ______ very much. (Maria)",
+          "answer": ["her"]
+        },
+        {
+          "question": "3. Pedro delivers oil to ______ every month. (Alfio)",
+          "answer": ["him"]
+        },
+        {
+          "question": "4. I adore ______ all. (the chefs)",
+          "answer": ["them"]
+        },
+        {
+          "question": "5. My brother's farm is near ______. (Tivoli)",
+          "answer": ["here"]
+        },
+        {
+          "question": "6. We visit my brother and his family on ______ farm.",
+          "answer": ["their"]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Correct the profile",
+      "instructions": "Choose the correct information about Alfio.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "Alfio is a ______ chef.",
+          "options": ["French", "Italian"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "He lives in ______.",
+          "options": ["Tivoli", "New York"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "His wife is a ______.",
+          "options": ["waitress", "pastry chef"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "His favourite olive oil is from ______.",
+          "options": ["Tuscany", "London"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "His favourite city is ______.",
+          "options": ["Rome", "New York"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "Sunday is his ______.",
+          "options": ["free day", "working day"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
