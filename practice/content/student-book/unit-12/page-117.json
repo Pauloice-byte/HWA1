@@ -1,0 +1,79 @@
+{
+  "activities": [
+    {
+      "type": "reading",
+      "title": "Food around the world",
+      "instructions": "Read the profiles of Min-Jun Gang and Hanna Varga. Answer the questions using information from the texts.",
+      "text": "Min-Jun Gang is 26 and lives in Seoul, South Korea. He works at Samsung Electronics. He gets up early and usually drinks a cup of tisane. He likes herbal tea. He takes the subway to work and eats an apple on the train. He has an early lunch, usually around 11:30. He likes kimbap, which contains egg, ham or fish and vegetables in rice and seaweed. In the evening, he visits his mother, who cooks for him. She makes jjigae and kimchi.\n\nHanna Varga is 42 and lives in Budapest, Hungary. She works as a receptionist at a busy hotel. Her family usually has bread, sausage, cheese and peppers or tomatoes for breakfast. She likes bread and butter with jam and drinks tea or cocoa. She cycles to work. She usually has a cheese and salami sandwich and coffee for lunch. In the evening, her family has dinner at 8:00. They enjoy goulash or chicken paprikash with potatoes.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Where does Min-Jun live?",
+          "answer": ["Seoul, South Korea", "Seoul"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What does Min-Jun usually drink in the morning?",
+          "answer": ["A cup of tisane", "Herbal tea"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What does Min-Jun eat for lunch?",
+          "answer": ["Kimbap"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What does Min-Jun's mother cook?",
+          "answer": ["Jjigae and kimchi"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Where does Hanna work?",
+          "answer": ["At a busy hotel", "A hotel"]
+        },
+        {
+          "type": "short-answer",
+          "question": "How does Hanna travel to work?",
+          "answer": ["By bike", "She rides her bike"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What does Hanna usually eat for lunch?",
+          "answer": ["A cheese and salami sandwich"]
+        },
+        {
+          "type": "short-answer",
+          "question": "What time does Hanna have dinner?",
+          "answer": ["At 8:00", "Eight o'clock"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Compare eating habits",
+      "instructions": "Compare the eating habits of Scott, Min-Jun and Hanna. Discuss their meals, favourite foods and daily routines.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Which person has a big breakfast?",
+          "answer": ["Scott and Hanna"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Which person eats kimbap?",
+          "answer": ["Min-Jun"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Which person enjoys barbecues?",
+          "answer": ["Scott"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Which person's dinner is usually at 8:00?",
+          "answer": ["Hanna"]
+        }
+      ]
+    }
+  ]
+}
