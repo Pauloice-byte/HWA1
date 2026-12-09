@@ -1,0 +1,34 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Can I ...?",
+      "instructions": "Match the places with the activities.",
+      "questions": [
+        {
+          "question": "Match each place with the correct activity.",
+          "pairs": [
+            {"left": "1. A chemist's", "right": "buy some aspirin"},
+            {"left": "2. A railway station", "right": "catch a train"},
+            {"left": "3. A post office", "right": "post letters"},
+            {"left": "4. A clothes shop", "right": "try on a jumper"},
+            {"left": "5. A café", "right": "have a coffee"}
+          ],
+          "answer": [
+            "buy some aspirin",
+            "catch a train",
+            "post letters",
+            "try on a jumper",
+            "have a coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Can I ...?",
+      "instructions": "Practise asking for things in different places around town.",
+      "questions": []
+    }
+  ]
+}
