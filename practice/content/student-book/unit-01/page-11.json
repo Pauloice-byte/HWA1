@@ -1,0 +1,78 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Everyday English – Good morning!",
+      "instructions": "Complete the conversations using the correct greetings. Choose from: Goodbye!, Goodnight!, Good morning!, Good afternoon!",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "A: {{blank}}!\nB: Good morning! What a lovely day!",
+          "answer": ["Good morning"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: {{blank}}\nB: Hello. A cup of tea, please.",
+          "answer": ["Good afternoon"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: {{blank}} Have a nice day!\nB: Bye! See you later, Mum!",
+          "answer": ["Goodbye!"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: {{blank}}! Sleep well.\nB: Night night, Daddy.",
+          "answer": ["Goodnight"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Put the words in the correct order",
+      "instructions": "Put the words in the correct order to complete the conversations.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "A: Good morning!\n{{blank}} {{blank}} {{blank}} {{blank}}?\nB: Fine, thanks. And you?",
+          "answer": ["How", "are", "you", "today"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: Good afternoon!\nB: Good afternoon!\n{{blank}} {{blank}} {{blank}}.\nA: Sugar?\nB: Yes, please.",
+          "answer": ["A", "coffee", "please"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: Goodbye!\n{{blank}} {{blank}} {{blank}} {{blank}}.\nB: Thank you. And you?\n{{blank}} {{blank}} {{blank}}.",
+          "answer": ["Have", "a", "nice", "day", "See", "you", "later"]
+        },
+        {
+          "type": "cloze",
+          "text": "A: Goodnight!\n{{blank}} {{blank}}.\nB: Thank you.\n{{blank}} {{blank}}.",
+          "answer": ["Sleep", "well", "And", "you"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and check",
+      "instructions": "Listen to the conversations and check your answers. Practise the conversations with a partner.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page11_Track_1.6.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Listen and practise",
+      "instructions": "Listen to the conversations again. Practise saying them aloud.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_1/page11_Track_1.7.mp3"
+      },
+      "questions": []
+    }
+  ]
+}
