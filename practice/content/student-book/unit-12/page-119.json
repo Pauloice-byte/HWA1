@@ -1,0 +1,68 @@
+{
+  "activities": [
+    {
+      "type": "vocabulary",
+      "title": "Signs all around",
+      "instructions": "Match each sign with its meaning.",
+      "questions": [
+        {
+          "type": "matching",
+          "pairs": [
+            { "left": "Entrance", "right": "You can go in here." },
+            { "left": "Exit", "right": "You can go out here." },
+            { "left": "Private", "right": "You can't sit here." },
+            { "left": "No parking", "right": "You can't park here." },
+            { "left": "Out of order", "right": "This machine doesn't work." },
+            { "left": "Push", "right": "Push this door to open it." },
+            { "left": "Pull", "right": "Pull this door to open it." },
+            { "left": "Gents", "right": "Men can go to the toilet here." },
+            { "left": "Lift", "right": "You can go up or down the floors here." },
+            { "left": "Ladies", "right": "Women can go to the toilet here." },
+            { "left": "Sale", "right": "You can buy something cheap here." },
+            { "left": "Queue here", "right": "Stand and wait here." },
+            { "left": "Closed", "right": "Not open." },
+            { "left": "Reserved", "right": "You can't go in here." }
+          ],
+          "answer": [
+            "You can go in here.",
+            "You can go out here.",
+            "You can't sit here.",
+            "You can't park here.",
+            "This machine doesn't work.",
+            "Push this door to open it.",
+            "Pull this door to open it.",
+            "Men can go to the toilet here.",
+            "You can go up or down the floors here.",
+            "Women can go to the toilet here.",
+            "You can buy something cheap here.",
+            "Stand and wait here.",
+            "Not open.",
+            "You can't go in here."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Signs in everyday life",
+      "instructions": "Work with a partner. Choose a sign and create a short conversation that could happen in that place.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "Where might you see a 'No parking' sign?",
+          "answer": ["In a car park", "On a road", "Outside a building"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Where might you see an 'Out of order' sign?",
+          "answer": ["On a machine", "On a lift", "In a public toilet"]
+        },
+        {
+          "type": "short-answer",
+          "question": "Where might you see a 'Queue here' sign?",
+          "answer": ["In a shop", "At a ticket office", "At a bank"]
+        }
+      ]
+    }
+  ]
+}
