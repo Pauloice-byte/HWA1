@@ -1,0 +1,45 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "It's my birthday!",
+      "instructions": "Complete the conversation using the expressions in the box.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "A: So, what {{blank}} for your birthday?\nB: I don't know. I don't need anything.\nA: But {{blank}} buy you something.\nB: That's kind, but I think {{blank}} forget my birthday this year.\nA: What? You don't want any presents! Why not?\nB: Well, I'm 30 next week, and that feels old.\nA: Thirty isn't old. Come on! {{blank}} take you out for a meal with {{blank}} friends. You can choose the restaurant.\nB: OK, then. Thank you. {{blank}} that.",
+          "answer": [
+            "would you like",
+            "I'd like to",
+            "I'd like to",
+            "I'd like to",
+            "some",
+            "I'd like"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Birthday wishes",
+      "instructions": "Think about your next birthday. Ask and answer questions about what you would like.",
+      "questions": [
+        {
+          "type": "short-answer",
+          "question": "What would you like for your birthday?",
+          "answer": ["I'd like a new smartphone."]
+        },
+        {
+          "type": "short-answer",
+          "question": "What would you like to do on your birthday?",
+          "answer": ["I'd like to go out for a meal with friends."]
+        },
+        {
+          "type": "short-answer",
+          "question": "Write another thing you would like to receive for your birthday.",
+          "answer": ["I'd like some new clothes."]
+        }
+      ]
+    }
+  ]
+}
