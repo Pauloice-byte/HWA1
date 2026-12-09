@@ -1,0 +1,101 @@
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "An Australian family",
+      "instructions": "Listen to Darren Marinos from Sydney. Complete the information about his family.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_4/page34_Track_4.7.mp3"
+      },
+      "text": "Darren's sister: Elina\nDarren's mother: Elizabeth\nDarren's father: Manos",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Complete the sentences",
+      "instructions": "Complete the sentences about Darren's family.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. Elina is {{blank}} sister.",
+          "answer": ["Darren's"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. His {{blank}} name is Elizabeth.",
+          "answer": ["mother's"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. What's {{blank}} job? He's a chef.",
+          "answer": ["Manos's"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. Where's {{blank}} apartment? It's in Sydney.",
+          "answer": ["Darren's"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Talking about your family",
+      "instructions": "Write the names of people in your family. Ask and answer questions with a partner.",
+      "text": "Who's Elvan?\nHe's my brother/father.\n\nWho's Maria?\nShe's my mother/daughter.\n\nHow old is he/she?\nWhat's his/her job?",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "my/your/his/her/our/their",
+      "instructions": "Complete the sentences using the words in the box.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. What's your name? {{blank}} name's Annie.",
+          "answer": ["My"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. What are {{blank}} names? Our names are Emma and Vince.",
+          "answer": ["your"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. Jean-Paul and André are students. {{blank}} school is in Paris.",
+          "answer": ["Their"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. My sister's married. What's {{blank}} husband's name?",
+          "answer": ["her"]
+        },
+        {
+          "type": "cloze",
+          "text": "5. My brother's office is in New York. Really? What's {{blank}} job?",
+          "answer": ["his"]
+        },
+        {
+          "type": "cloze",
+          "text": "6. We're in {{blank}} English class.",
+          "answer": ["our"]
+        },
+        {
+          "type": "cloze",
+          "text": "7. Mum and Dad are in Rome. What's the name of {{blank}} hotel?",
+          "answer": ["their"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and check",
+      "instructions": "Listen and check your answers.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_4/page34_Track_4.8.mp3"
+      },
+      "questions": []
+    }
+  ]
+}

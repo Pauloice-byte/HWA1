@@ -1,0 +1,97 @@
+{
+  "activities": [
+    {
+      "type": "reading",
+      "title": "Scottish Rovers in Paris",
+      "instructions": "Read the newspaper article about the football team, Scottish Rovers.",
+      "text": "Scottish team in football final\n\nThe five-a-side football team, Scottish Rovers, are in the final in Paris. The team from Scotland are in the European final!\n\nThey are all from Glasgow. Two of the girls, Shona and Gillian Robertson, are sisters. Shona is the captain of the team.\n\n'We are so happy we're in Paris,' says Shona. 'Paris is beautiful and the Eiffel Tower is amazing!'\n\nThe final is tomorrow and the girls are very excited. 'We're all fine,' says Gillian. 'We aren't nervous at all! It's great to be in the final and it's fantastic to be in Paris.'\n\nToday it's coffee time in a French café. Tomorrow they play Atletico Bilbao from Spain in the final.",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Answer the questions",
+      "instructions": "Answer the questions using information from the article.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. Where are the girls? They're in {{blank}}.",
+          "answer": ["Paris"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. Is it the world final? No, it's the {{blank}} final.",
+          "answer": ["European"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. When is the final? It's {{blank}}.",
+          "answer": ["tomorrow"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. Are they nervous or excited? They're {{blank}}.",
+          "answer": ["excited"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Correct the information",
+      "instructions": "Read the article again. Correct the incorrect information.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. Scottish Rovers are in Italy. They {{blank}} in Italy. They're in {{blank}}.",
+          "answer": ["aren't", "France"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. Shona is from England. She {{blank}} from England. She's from {{blank}}.",
+          "answer": ["isn't", "Scotland"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. Gillian is the captain. Gillian {{blank}} the captain. {{blank}} is the captain.",
+          "answer": ["isn't", "Shona"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. The final is today. The final {{blank}} today. It's {{blank}}.",
+          "answer": ["isn't", "tomorrow"]
+        },
+        {
+          "type": "cloze",
+          "text": "5. They're in a hotel in Paris now. They're {{blank}} in a hotel. They're in a {{blank}}.",
+          "answer": ["not", "café"]
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Listen and check",
+      "instructions": "Listen and check your answers. Practise the lines.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_3/page28_Track_3.10.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "listening",
+      "title": "Interview with the team",
+      "instructions": "Listen to the interview with the girls and answer the questions.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_3/page28_Track_3.11.mp3"
+      },
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Roleplay – A sports team",
+      "instructions": "Work in groups of four. Imagine you are a sports team. Ask and answer questions.",
+      "text": "What's your sport?\nWhat's the name of the team?\nWhat are your names?\nWhere are you from?\nHow old are you?\nWhat are your jobs?",
+      "questions": []
+    }
+  ]
+}

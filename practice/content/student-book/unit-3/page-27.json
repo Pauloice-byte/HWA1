@@ -1,0 +1,114 @@
+{
+  "activities": [
+    {
+      "type": "listening",
+      "title": "Is he a taxi driver?",
+      "instructions": "Look at the pictures of Diego and Isabella. Listen to the conversations and complete the chart.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_3/page27_Track_3.9.mp3"
+      },
+      "text": "Diego: First name – Diego. Surname – Hernandez. Country – Mexico. Age – 42.\nIsabella: First name – Isabella. Surname – Blanco. Phone number – 08842 666455. Job – waitress.",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Ask and answer",
+      "instructions": "Ask and answer the questions about Diego and Isabella.",
+      "text": "Is Diego from Mexico? Yes, he is.\nIs he a police officer?\nIs he 30?\nIs he married?\n\nIs Isabella from Brazil?\nIs she a receptionist?\nIs she 29?\nIs she married?",
+      "questions": []
+    },
+    {
+      "type": "speaking",
+      "title": "Talk about Diego and Isabella",
+      "instructions": "Use the prompts to talk about Diego and Isabella.",
+      "text": "Diego is a taxi driver. He's from ...\nIsabella is a waitress. Her surname is ...",
+      "questions": []
+    },
+    {
+      "type": "cloze",
+      "title": "Talking about you",
+      "instructions": "Complete the questions using the correct question words.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. {{blank}} {{blank}} your first name?",
+          "answer": ["What's", "your"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. {{blank}} {{blank}} your surname?",
+          "answer": ["What's", "your"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. {{blank}} {{blank}} you from?",
+          "answer": ["Where", "are"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. {{blank}} {{blank}} your phone number?",
+          "answer": ["What's", "your"]
+        },
+        {
+          "type": "cloze",
+          "text": "5. How {{blank}} {{blank}} you?",
+          "answer": ["old", "are"]
+        },
+        {
+          "type": "cloze",
+          "text": "6. {{blank}} {{blank}} your job?",
+          "answer": ["What's", "your"]
+        },
+        {
+          "type": "cloze",
+          "text": "7. {{blank}} {{blank}} you married?",
+          "answer": ["Are", "you"]
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Check it – Choose the correct sentence",
+      "instructions": "Tick the correct sentence in each pair.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1.",
+          "options": ["She's names Maria.", "Her name's Maria."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2.",
+          "options": ["His job is an architect.", "He's an architect."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3.",
+          "options": ["We aren't sisters.", "We're not sisters."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4.",
+          "options": ["I'm not a doctor.", "I aren't a doctor."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5.",
+          "options": ["They isn't from Spain.", "They aren't from Spain."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6.",
+          "options": ["She isn't married.", "She not married."],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

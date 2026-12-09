@@ -1,0 +1,159 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Complete Alek's answers",
+      "instructions": "Listen to the conversation with Alek. Complete his answers.",
+      "media": {
+        "type": "audio",
+        "src": "audios/student-book-audios/unit_5/page45_Track_5.8.mp3"
+      },
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "1. Where do you come from? I {{blank}} from Poland, from Warsaw.",
+          "answer": ["come"]
+        },
+        {
+          "type": "cloze",
+          "text": "2. Do you live in London? No, I don't. I {{blank}} and {{blank}} in Bristol.",
+          "answer": ["live", "work"]
+        },
+        {
+          "type": "cloze",
+          "text": "3. Do you like Bristol? Yes, I {{blank}}. I {{blank}} it a lot. It's an {{blank}} city.",
+          "answer": ["do", "like", "interesting"]
+        },
+        {
+          "type": "cloze",
+          "text": "4. Do you live with friends? No, I {{blank}}. I {{blank}} with my wife and son.",
+          "answer": ["don't", "live"]
+        },
+        {
+          "type": "cloze",
+          "text": "5. What languages do you speak at home? We usually {{blank}} English. I {{blank}} speak Italian very well.",
+          "answer": ["speak", "don't"]
+        },
+        {
+          "type": "cloze",
+          "text": "6. Do you drink English beer? No, I {{blank}}. I {{blank}} like it. But I {{blank}} English tea.",
+          "answer": ["don't", "don't", "like"]
+        },
+        {
+          "type": "cloze",
+          "text": "7. Where do you work? In the city centre. I {{blank}} my own car wash business.",
+          "answer": ["have"]
+        },
+        {
+          "type": "cloze",
+          "text": "8. Do you like your job? Yes, I {{blank}}, but my wife and I want to be professional ballroom {{blank}} one day.",
+          "answer": ["do", "dancers"]
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title": "Ask and answer",
+      "instructions": "Ask and answer the questions with a partner. Give true answers about yourself.",
+      "questions": []
+    },
+    {
+      "type": "matching",
+      "title": "Match the verbs and phrases",
+      "instructions": "Match each verb in column A with a phrase in column B.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. have",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. live",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 3
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. work",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 5
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. come",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 7
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. eat",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6. drink",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "7. play",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 2
+        },
+        {
+          "type": "multiple-choice",
+          "question": "8. speak",
+          "options": ["to have a big house", "Italian food", "tennis", "in an apartment", "English and French", "in an office", "two children", "from Turkey"],
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Check it – Choose the correct sentence",
+      "instructions": "Choose the correct sentence in each pair.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1.",
+          "options": ["Live you in Warsaw?", "Do you live in Warsaw?"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2.",
+          "options": ["Where do you come from?", "Where you come from?"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3.",
+          "options": ["Are you speak Spanish?", "Do you speak Spanish?"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4.",
+          "options": ["I don't speak Turkish.", "I not speak Turkish."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5.",
+          "options": ["'Do you like football?' 'Yes, I like.'", "'Do you like football?' 'Yes, I do.'"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "6.",
+          "options": ["'Do you have a big house?' 'No, I don't.'", "'Do you have a big house?' 'No, I don't have.'"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
