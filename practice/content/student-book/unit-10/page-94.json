@@ -1,0 +1,63 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Last weekend",
+      "instructions": "Match the activities with the correct pictures or situations. Then talk about what you did last weekend.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the activities with their descriptions.",
+          "pairs": [
+            {"left": "go to the cinema", "right": "watch a film"},
+            {"left": "go shopping", "right": "buy things"},
+            {"left": "cook dinner", "right": "prepare a meal"},
+            {"left": "watch TV", "right": "watch a programme"},
+            {"left": "play football", "right": "play a sport"},
+            {"left": "go to a party", "right": "meet people and celebrate"},
+            {"left": "see your friends", "right": "spend time with friends"},
+            {"left": "have coffee in a coffee shop", "right": "drink coffee outside"},
+            {"left": "do a lot of housework", "right": "clean the house"},
+            {"left": "do a lot of homework", "right": "study"}
+          ],
+          "answer": [
+            "watch a film",
+            "buy things",
+            "prepare a meal",
+            "watch a programme",
+            "play a sport",
+            "meet people and celebrate",
+            "spend time with friends",
+            "drink coffee outside",
+            "clean the house",
+            "study"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Time expressions",
+      "instructions": "Match the expressions with the correct prepositions.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the expressions.",
+          "pairs": [
+            {"left": "Wednesday", "right": "on"},
+            {"left": "8 o'clock", "right": "at"},
+            {"left": "the morning", "right": "in"},
+            {"left": "week", "right": "last"},
+            {"left": "2017", "right": "in"},
+            {"left": "month", "right": "last"},
+            {"left": "June 3rd", "right": "on"},
+            {"left": "the weekend", "right": "at"},
+            {"left": "Monday morning", "right": "on"},
+            {"left": "evening", "right": "in"}
+          ],
+          "answer": ["on", "at", "in", "last", "in", "last", "on", "at", "on", "in"]
+        }
+      ]
+    }
+  ]
+}
