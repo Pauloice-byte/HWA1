@@ -1,0 +1,44 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Adjective + noun",
+      "instructions": "Match the adjectives with the nouns they describe.",
+      "questions": [
+        {
+          "type": "matching",
+          "question": "Match the adjective groups with the correct nouns.",
+          "pairs": [
+            {"left": "delicious / fresh", "right": "food"},
+            {"left": "old / young / tall", "right": "people"},
+            {"left": "warm and sunny / cold and wet", "right": "weather"},
+            {"left": "fast / expensive", "right": "car"},
+            {"left": "funny / interesting / boring", "right": "films"},
+            {"left": "big / busy / cosmopolitan", "right": "city"},
+            {"left": "dangerous / exciting", "right": "sport"}
+          ],
+          "answer": [
+            "food",
+            "people",
+            "weather",
+            "car",
+            "films",
+            "city",
+            "sport"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Complete the sentences",
+      "instructions": "Complete the sentences using adjective and noun combinations from the previous exercise.",
+      "questions": [
+        {
+          "text": "1. A Ferrari is an {{blank}}. 2. We can't go for a walk, it's too {{blank}}. 3. 'How {{blank}} is your brother?' 'He's very {{blank}}, 1.9 metres!' 4. I think motor racing is a {{blank}}. 5. Can I have a {{blank}}, orange juice, please? 6. New York is a very {{blank}}. 7. Charlie Chaplin made some very {{blank}}.",
+          "answer": ["expensive car", "cold and wet", "tall", "tall", "dangerous sport", "fresh", "cosmopolitan city", "funny films"]
+        }
+      ]
+    }
+  ]
+}
