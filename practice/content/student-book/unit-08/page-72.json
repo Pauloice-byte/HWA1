@@ -1,0 +1,79 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Rooms and furniture",
+      "instructions": "Match the letters in the house picture with the correct objects.",
+      "questions": [
+        {
+          "question": "Identify the objects in the house.",
+          "pairs": [
+            {"left": "a", "right": "picture"},
+            {"left": "b", "right": "bed"},
+            {"left": "c", "right": "lamp"},
+            {"left": "d", "right": "bedside table"},
+            {"left": "e", "right": "chair"},
+            {"left": "f", "right": "computer"},
+            {"left": "g", "right": "shower"},
+            {"left": "h", "right": "toilet"},
+            {"left": "i", "right": "cooker"},
+            {"left": "j", "right": "table"},
+            {"left": "k", "right": "chair"},
+            {"left": "l", "right": "fridge"},
+            {"left": "m", "right": "sofa"},
+            {"left": "n", "right": "TV"},
+            {"left": "o", "right": "armchair"}
+          ],
+          "answer": [
+            "picture",
+            "bed",
+            "lamp",
+            "bedside table",
+            "chair",
+            "computer",
+            "shower",
+            "toilet",
+            "cooker",
+            "table",
+            "chair",
+            "fridge",
+            "sofa",
+            "TV",
+            "armchair"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "There is / There are",
+      "instructions": "Choose the correct expression.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "______ a cooker.",
+          "options": ["There is", "There are"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ a sofa.",
+          "options": ["There is", "There are"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ two armchairs.",
+          "options": ["There is", "There are"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ two TVs.",
+          "options": ["There is", "There are"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
