@@ -1,0 +1,84 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Questions and answers",
+      "instructions": "Put the words in the correct order to make questions.",
+      "questions": [
+        {
+          "type": "ordering",
+          "question": "1. house / Do / live / or / you / flat / in / a",
+          "items": ["house", "Do", "live", "or", "you", "flat", "in", "a"],
+          "answer": [5, 1, 3, 4, 2, 8, 7, 6]
+        },
+        {
+          "type": "ordering",
+          "question": "2. bedrooms / there / are / How / many",
+          "items": ["bedrooms", "there", "are", "How", "many"],
+          "answer": [4, 5, 3, 2, 1]
+        },
+        {
+          "type": "ordering",
+          "question": "3. bedroom / there / Is / TV / a / the / in",
+          "items": ["bedroom", "there", "Is", "TV", "a", "the", "in"],
+          "answer": [3, 2, 7, 6, 1, 5, 4]
+        },
+        {
+          "type": "ordering",
+          "question": "4. PlayStation / under / TV / the / Is / a / there",
+          "items": ["PlayStation", "under", "TV", "the", "Is", "a", "there"],
+          "answer": [5, 7, 6, 1, 2, 4, 3]
+        },
+        {
+          "type": "ordering",
+          "question": "5. living / books / a lot of / in / Are / there / room / your",
+          "items": ["living", "books", "a lot of", "in", "Are", "there", "room", "your"],
+          "answer": [5, 6, 3, 2, 4, 8, 1, 7]
+        },
+        {
+          "type": "ordering",
+          "question": "6. photos / walls / there / Are / on / the / any",
+          "items": ["photos", "walls", "there", "Are", "on", "the", "any"],
+          "answer": [4, 3, 7, 1, 5, 6, 2]
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Choose the correct sentence",
+      "instructions": "Tick the grammatically correct sentence.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "1. Which sentence is correct?",
+          "options": ["Is a sofa in the living room?", "Is there a sofa in the living room?"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "2. Which sentence is correct?",
+          "options": ["There's PlayStation under the TV.", "There's a PlayStation under the TV."],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "3. Which sentence is correct?",
+          "options": ["Are there a poster on the wall?", "Are there any posters on the wall?"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "4. Which sentence is correct?",
+          "options": ["The table is next to the bed.", "The table is next the bed."],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "5. Which sentence is correct?",
+          "options": ["Is there a cat on the bed?", "Is there any cat on the bed?"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
