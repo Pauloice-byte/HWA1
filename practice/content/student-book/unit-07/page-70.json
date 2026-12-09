@@ -1,0 +1,91 @@
+{
+  "activities": [
+    {
+      "type": "grammar",
+      "title": "Question words",
+      "instructions": "Choose the correct question word.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "______ is a hamburger?",
+          "options": ["What", "Where", "When"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ is the meeting?",
+          "options": ["Who", "When", "Why"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ is the time?",
+          "options": ["What time", "How many", "Where"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ is Peter?",
+          "options": ["Who", "How old", "What"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ is Paris?",
+          "options": ["Why", "Where", "When"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Pronouns",
+      "instructions": "Choose the correct object pronoun.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "She loves ______.",
+          "options": ["him", "he", "his"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "I like ______ car.",
+          "options": ["they", "their", "them"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "This and that",
+      "instructions": "Choose this for things near you and that for things further away.",
+      "questions": [
+        {
+          "type": "multiple-choice",
+          "question": "______ is my son. (near)",
+          "options": ["This", "That"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "I like ______ sandwich. (near)",
+          "options": ["this", "that"],
+          "answer": 0
+        },
+        {
+          "type": "multiple-choice",
+          "question": "______ is my house. (far)",
+          "options": ["This", "That"],
+          "answer": 1
+        },
+        {
+          "type": "multiple-choice",
+          "question": "I don't like ______ car. (far)",
+          "options": ["this", "that"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
