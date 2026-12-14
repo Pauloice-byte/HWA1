@@ -7,7 +7,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 const studentDropdownLinks = document.querySelectorAll("#students-book-dropdown a");
 const activityDropdownLinks = document.querySelectorAll("#activity-book-dropdown a");
-const dropdownBtns = document.querySelectorAll(".dropdown-btn");
+const dropdownBtns = document.querySelectorAll(
+    ".dropdown-btn:not(#interactive-practice-btn)"
+);
 
 const audioBtn = document.getElementById("audio-btn");
 const audioListContainer = document.getElementById("audio-list-container");
@@ -2206,71 +2208,6 @@ hideSpeakingBtn.addEventListener("click", function() {
 });
 
 
-// =====================================================
-// OPEN PRACTICE ENVIRONMENT
-// =====================================================
-
-practiceBtn.addEventListener("click", function(e) {
-
-    e.preventDefault();
-
-    e.stopPropagation();
-
-    const page = getCurrentPracticePage();
-
-    if (!page) return;
-
-    const practiceUrl =
-
-        `practice/index.html?book=${page.book}` +
-        `&unit=${page.unit}` +
-        `&page=${page.page}`;
-
-    practiceFrame.src = practiceUrl;
-    saveEnvironmentState("practice", practiceUrl);
-
-    practicePageLabel.textContent =
-
-        `${page.book.toUpperCase()} BOOK | ` +
-        `UNIT ${String(page.unit).padStart(2, "0")} | ` +
-        `PAGE ${page.page}`;
-
-    practiceEnvironment.classList.add("active");
-
-});
 
 
-// =====================================================
-// CLOSE PRACTICE ENVIRONMENT
-// =====================================================
 
-hidePracticeBtn.addEventListener("click", function() {
-
-    practiceFrame.src = "about:blank";
-        clearEnvironmentState();
-
-    practiceEnvironment.classList.remove("active");
-
-});
-
-
-// =====================================================
-// UPDATE BUTTON WHEN CHANGING PAGES
-// =====================================================
-
-const originalLoadImage = loadImage;
-
-loadImage = function(src) {
-
-    originalLoadImage(src);
-
-    updatePracticeButton();
-
-};
-
-
-// =====================================================
-// INITIAL STATE
-// =====================================================
-
-updatePracticeButton();
