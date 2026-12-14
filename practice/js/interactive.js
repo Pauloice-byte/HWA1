@@ -1,4 +1,3 @@
-
 (() => {
     /* =====================================================
        POLIGLOTA INTERACTIVE PAGE CONTROLLER
