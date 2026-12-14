@@ -1,0 +1,108 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Exercise 6 – Plurals",
+      "instructions": "Write what you see in the pictures. Use the plural form.",
+      "questions": [
+        {
+          "question": "1. Ten taxis (example)",
+          "answer": "taxis"
+        },
+        {
+          "question": "2. Five watches",
+          "answer": "watches"
+        },
+        {
+          "question": "3. Three buses",
+          "answer": "buses"
+        },
+        {
+          "question": "4. Eight laptops",
+          "answer": "laptops"
+        },
+        {
+          "question": "5. Nine hotels",
+          "answer": "hotels"
+        },
+        {
+          "question": "6. Two sandwiches",
+          "answer": "sandwiches"
+        },
+        {
+          "question": "7. Four bags",
+          "answer": "bags"
+        },
+        {
+          "question": "8. One restaurant",
+          "answer": "restaurants"
+        },
+        {
+          "question": "9. Six phones",
+          "answer": "phones"
+        },
+        {
+          "question": "10. Seven books",
+          "answer": "books"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 7 – Plural Pronunciation",
+      "instructions": "Classify the words according to their final sounds.",
+      "questions": [
+        {
+          "question": "books",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 0
+        },
+        {
+          "question": "restaurants",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 0
+        },
+        {
+          "question": "hotels",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 1
+        },
+        {
+          "question": "bags",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 1
+        },
+        {
+          "question": "watches",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 2
+        },
+        {
+          "question": "buses",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 2
+        },
+        {
+          "question": "footballs",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 1
+        },
+        {
+          "question": "phones",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 1
+        },
+        {
+          "question": "sandwiches",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 2
+        },
+        {
+          "question": "laptops",
+          "options": ["/s/", "/z/", "/ɪz/"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
