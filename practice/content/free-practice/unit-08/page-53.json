@@ -1,0 +1,43 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Prepositions of place",
+      "instructions": "Choose the correct preposition.",
+      "questions": [
+        {"text": "The keys are next to / in / on the table.", "options": ["next to", "in", "on"], "answer": 2},
+        {"text": "The trainers are under / on / in the bed.", "options": ["under", "on", "in"], "answer": 0},
+        {"text": "The phone is next to / in / on the lamp.", "options": ["next to", "in", "on"], "answer": 0},
+        {"text": "The money is on / in / next to the drawer.", "options": ["on", "in", "next to"], "answer": 1},
+        {"text": "The magazines are under / in / on the floor.", "options": ["under", "in", "on"], "answer": 2},
+        {"text": "The desk is on / in / under the window.", "options": ["on", "in", "under"], "answer": 2}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Adjective and noun phrases",
+      "instructions": "Match the adjectives with the correct nouns.",
+      "pairs": [
+        {"left": "Friendly", "right": "People"},
+        {"left": "Sandy", "right": "Beaches"},
+        {"left": "Fresh", "right": "Fruit and vegetables"},
+        {"left": "Cosmopolitan", "right": "City"},
+        {"left": "Fast", "right": "Trains"},
+        {"left": "Sunny", "right": "Weather"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Complete the sentences",
+      "instructions": "Use the adjective and noun phrases from the previous activity.",
+      "questions": [
+        {"text": "I eat _____ fruit every day.", "answer": "fresh"},
+        {"text": "In Dubai the weather is warm and _____ all year round.", "answer": "sunny"},
+        {"text": "The people in my class are very _____ and we go out together a lot.", "answer": "friendly"},
+        {"text": "Chinese _____ are very fast.", "answer": "trains"},
+        {"text": "My children's favourite holiday is a _____ beach by the sea.", "answer": "sandy"},
+        {"text": "New York is a very cosmopolitan _____.", "answer": "city"}
+      ]
+    }
+  ]
+}
