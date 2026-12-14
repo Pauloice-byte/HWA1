@@ -1,0 +1,56 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Going sightseeing",
+      "instructions": "Complete the dialogue with phrases from the box.",
+      "questions": [
+        {"text": "Hello. Can I have a _____, please?", "answer": "map of the city centre"},
+        {"text": "Can you _____ where we are on the map?", "answer": "show me"},
+        {"text": "We're here, on Baker Street. Where _____?", "answer": "do you want to go"},
+        {"text": "The Sherlock Holmes Museum. Can you give me _____ about it?", "answer": "some information"},
+        {"text": "_____ from here?", "answer": "Is it far"},
+        {"text": "What _____ and what time _____?", "answer": "does it cost; does it open"},
+        {"text": "And how much _____?", "answer": "does it cost"}
+      ]
+    },
+    {
+      "type": "table-cloze",
+      "title": "Past Simple questions and negatives",
+      "instructions": "Complete the chart.",
+      "columns": ["Positive", "Negative", "Question"],
+      "rows": [
+        ["I played", "I didn't play", "Did I play?"],
+        ["You played", "You didn't play", "Did you play?"],
+        ["He played", "He didn't play", "Did he play?"],
+        ["We played", "We didn't play", "Did we play?"],
+        ["They played", "They didn't play", "Did they play?"]
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Did, was or were",
+      "instructions": "Complete the sentences with did, was or were.",
+      "questions": [
+        {"text": "Where _____ you yesterday at 2.00?", "answer": "were"},
+        {"text": "I _____ with Henry.", "answer": "was"},
+        {"text": "What _____ you do yesterday afternoon?", "answer": "did"},
+        {"text": "_____ you have a good time at the football match?", "answer": "Did"},
+        {"text": "We _____ very happy children.", "answer": "were"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Past Simple review",
+      "instructions": "Choose the correct answer.",
+      "questions": [
+        {"text": "I _____ to Venice for my last holiday.", "options": ["goed", "went"], "answer": 1},
+        {"text": "We _____ in a lovely hotel.", "options": ["stayed", "stay"], "answer": 0},
+        {"text": "I _____ a book from the Acqua Alta bookshop.", "options": ["buyed", "bought"], "answer": 1},
+        {"text": "_____ any more souvenirs?", "options": ["Did you buy", "Did you bought"], "answer": 0},
+        {"text": "What _____ in the evening?", "options": ["did you", "did you do"], "answer": 1},
+        {"text": "When _____ to Venice?", "options": ["did you go", "you go"], "answer": 0}
+      ]
+    }
+  ]
+}
