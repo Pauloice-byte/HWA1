@@ -1,4 +1,3 @@
-```javascript
 /* =====================================================
    POLIGLOTA PRACTICE ZONE
    FREE PRACTICE + INTERACTIVE PAGE NAVIGATION
@@ -966,4 +965,4 @@
     showHome();
 
 })();
-```
+
