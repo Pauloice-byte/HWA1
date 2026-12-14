@@ -1,0 +1,45 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "My favourite TV show",
+      "instructions": "Complete the conversation with the correct question phrases.",
+      "questions": [
+        {"text": "Where does James Corden live?", "answer": "Where does he live"},
+        {"text": "Why is he in Los Angeles when he's from England?", "answer": "Why is he in Los Angeles"},
+        {"text": "He's married, right? _____ family?", "answer": "Does he have a"},
+        {"text": "_____?", "answer": "How old are their children"},
+        {"text": "_____?", "answer": "Does his wife work"},
+        {"text": "Los Angeles is a long way from England and very different. _____?", "answer": "Does he like Los Angeles"},
+        {"text": "The Late Late Show is popular in the United States. _____?", "answer": "Is he rich"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Choose the correct question",
+      "instructions": "Choose the question that matches each answer.",
+      "questions": [
+        {
+          "text": "He lives in Los Angeles.",
+          "options": ["Where does he live?", "Where he lives?", "Where do he live?"],
+          "answer": 0
+        },
+        {
+          "text": "Yes, he does. His wife's name is Julia.",
+          "options": ["Does he have a wife?", "Do he have a wife?", "Is he have a wife?"],
+          "answer": 0
+        },
+        {
+          "text": "Max is five and Carey is two.",
+          "options": ["How many are their children?", "How old are their children?", "How old their children are?"],
+          "answer": 1
+        },
+        {
+          "text": "Yes, she works in TV, too.",
+          "options": ["Does his wife work?", "Do his wife work?", "Is his wife work?"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
