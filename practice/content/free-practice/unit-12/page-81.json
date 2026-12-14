@@ -1,0 +1,91 @@
+{
+  "activities": [
+    {
+      "type": "table-cloze",
+      "title": "Would like",
+      "instructions": "Complete the chart with the correct forms.",
+      "columns": ["Pronoun", "Verb"],
+      "rows": [
+        ["I", "'d like"],
+        ["You", "'d like"],
+        ["He/She", "'d like"],
+        ["We", "'d like"],
+        ["They", "'d like"]
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Would like or like",
+      "instructions": "Choose the correct answer.",
+      "questions": [
+        {"text": "Can I help you? — _____ some bananas, please.", "options": ["I'd like", "I like"], "answer": 0},
+        {"text": "Is your teacher nice? — Yes, _____ her very much.", "options": ["I like", "I'd like"], "answer": 0},
+        {"text": "_____ learning English? — Yes, I do. It's interesting.", "options": ["Would you like", "Do you like"], "answer": 1},
+        {"text": "I'm thirsty! What _____ to drink?", "options": ["do you like", "would you like"], "answer": 1},
+        {"text": "What can I get you? — _____ a ham sandwich, please.", "options": ["I'd like", "I like"], "answer": 0},
+        {"text": "I'd like _____, please.", "options": ["some apples", "apples"], "answer": 0},
+        {"text": "Would you like _____ for your birthday?", "options": ["some book", "a book"], "answer": 1}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Places and things to buy",
+      "instructions": "Match each place with something you can buy there.",
+      "pairs": [
+        {"left": "A chemist's", "right": "Some shampoo"},
+        {"left": "A newsagent's", "right": "A magazine"},
+        {"left": "A post office", "right": "Some stamps"},
+        {"left": "A café", "right": "A cheese sandwich"},
+        {"left": "A market", "right": "A kilo of tomatoes"},
+        {"left": "A railway station", "right": "A return to Manchester"},
+        {"left": "A clothes shop", "right": "A pair of jeans"},
+        {"left": "A bookshop", "right": "A cookery book"},
+        {"left": "The Internet", "right": "Anything!"}
+      ]
+    },
+    {
+      "type": "ordering",
+      "title": "A conversation in a café",
+      "instructions": "Put the sentences in the correct order.",
+      "questions": [
+        {
+          "text": "Order the conversation.",
+          "items": [
+            "Good afternoon. What would you like to eat?",
+            "A vegetable soup and a ham sandwich, please.",
+            "White or brown bread for the sandwich?",
+            "Brown, please.",
+            "Anything to drink?",
+            "A sparkling water, please.",
+            "OK, so that's a vegetable soup and a ham sandwich with a sparkling water. Anything else?",
+            "No, that's it. Thank you."
+          ],
+          "answer": [
+            "Good afternoon. What would you like to eat?",
+            "A vegetable soup and a ham sandwich, please.",
+            "White or brown bread for the sandwich?",
+            "Brown, please.",
+            "Anything to drink?",
+            "A sparkling water, please.",
+            "OK, so that's a vegetable soup and a ham sandwich with a sparkling water. Anything else?",
+            "No, that's it. Thank you."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Word order",
+      "instructions": "Put the word in the correct place in each sentence.",
+      "questions": [
+        {"text": "I like glass of water, please. (a)", "answer": "I'd like a glass of water, please."},
+        {"text": "Would you like cake? (some)", "answer": "Would you like some cake?"},
+        {"text": "We don't have cheese. (any)", "answer": "We don't have any cheese."},
+        {"text": "What would you like drink? (to)", "answer": "What would you like to drink?"},
+        {"text": "Can I have stamps, please? (some)", "answer": "Can I have some stamps, please?"},
+        {"text": "James, you like cooking? (do)", "answer": "James, do you like cooking?"},
+        {"text": "Here are your apples. Do you want else? (anything)", "answer": "Here are your apples. Do you want anything else?"}
+      ]
+    }
+  ]
+}
