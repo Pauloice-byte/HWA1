@@ -1,4 +1,4 @@
-```javascript
+
 (() => {
     /* =====================================================
        POLIGLOTA INTERACTIVE PAGE CONTROLLER
@@ -573,4 +573,4 @@
     loadInteractivePage();
 
 })();
-```
+
