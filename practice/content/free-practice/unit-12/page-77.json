@@ -1,0 +1,32 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "I'd like",
+      "instructions": "Complete the sentences using the requests shown in the pictures.",
+      "questions": [
+        {"text": "I'd like _____, please. (three oranges)", "answer": "three oranges"},
+        {"text": "I'd like _____, please. (try on this jumper)", "answer": "to try on this jumper"},
+        {"text": "I'd like _____, please. (a glass of red wine)", "answer": "a glass of red wine"},
+        {"text": "I'd like _____ shampoo, please. (shampoo for dry hair)", "answer": "some"},
+        {"text": "I'd like _____, please. (send this parcel)", "answer": "to send this parcel"},
+        {"text": "I'd like _____, please. (buy this magazine)", "answer": "to buy this magazine"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Offering things",
+      "instructions": "Complete the questions with Would you like ...? and the missing words.",
+      "questions": [
+        {"text": "What _____ you like to drink?", "answer": "would"},
+        {"text": "_____ a cup of tea?", "answer": "Would you like"},
+        {"text": "Would _____ coffee?", "answer": "you like"},
+        {"text": "_____ a glass of water?", "answer": "Would you like"},
+        {"text": "What _____ you like to do tonight?", "answer": "would"},
+        {"text": "Would you like to _____?", "answer": "go to the cinema"},
+        {"text": "Would you _____ shopping?", "answer": "like to go"},
+        {"text": "Would you like _____ TV?", "answer": "to watch"}
+      ]
+    }
+  ]
+}
