@@ -1,0 +1,95 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Vocabulary – Jobs",
+      "instructions": "Look at the pictures and complete the crossword. Write the correct jobs.",
+      "questions": [
+        {
+          "text": "1. A person who examines and treats sick people: {{blank}}",
+          "answer": ["doctor"]
+        },
+        {
+          "text": "2. A person who drives a taxi: {{blank}}",
+          "answer": ["taxi driver"]
+        },
+        {
+          "text": "3. A person who works at a reception desk: {{blank}}",
+          "answer": ["receptionist"]
+        },
+        {
+          "text": "4. A person who works for the police: {{blank}}",
+          "answer": ["policeman"]
+        },
+        {
+          "text": "5. A person who prepares food: {{blank}}",
+          "answer": ["cook"]
+        },
+        {
+          "text": "6. A person who builds houses: {{blank}}",
+          "answer": ["builder"]
+        },
+        {
+          "text": "7. A person who works in an office and organizes documents: {{blank}}",
+          "answer": ["secretary"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Grammar – Is or Isn't?",
+      "instructions": "Complete the sentences using is or isn't.",
+      "questions": [
+        {
+          "text": "1. He {{blank}} a businessman. He's a student.",
+          "answer": ["isn't"]
+        },
+        {
+          "text": "2. She {{blank}} a police officer. She's a receptionist.",
+          "answer": ["isn't"]
+        },
+        {
+          "text": "3. It {{blank}} a phone. It's a laptop.",
+          "answer": ["isn't"]
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Grammar Practice – Is or Isn't?",
+      "instructions": "Choose the correct form of the verb to be.",
+      "questions": [
+        {
+          "question": "He ___ a businessman. He's a student.",
+          "options": ["is", "isn't"],
+          "answer": 1
+        },
+        {
+          "question": "She ___ a police officer. She's a receptionist.",
+          "options": ["is", "isn't"],
+          "answer": 1
+        },
+        {
+          "question": "It ___ a phone. It's a laptop.",
+          "options": ["is", "isn't"],
+          "answer": 1
+        },
+        {
+          "question": "He's a student.",
+          "options": ["He is a student.", "He isn't a student."],
+          "answer": 0
+        },
+        {
+          "question": "She's a receptionist.",
+          "options": ["She is a receptionist.", "She isn't a receptionist."],
+          "answer": 0
+        },
+        {
+          "question": "It's a laptop.",
+          "options": ["It is a laptop.", "It isn't a laptop."],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
