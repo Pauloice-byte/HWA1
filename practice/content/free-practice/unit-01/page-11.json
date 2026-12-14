@@ -1,61 +1,57 @@
 {
   "activities": [
     {
-      "type": "multiple-choice",
-      "title": "Exercise 1 – Good Morning!",
-      "instructions": "Listen and complete the situations with the correct phrases.",
+      "type": "short-answer",
+      "title": "1. Verb to be",
+      "instructions": "Write the contracted forms.",
       "questions": [
-        {
-          "question": "1. You meet someone in the morning.",
-          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
-          "answer": 1
-        },
-        {
-          "question": "2. You meet someone in the afternoon.",
-          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
-          "answer": 3
-        },
-        {
-          "question": "3. Someone is going to bed.",
-          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
-          "answer": 2
-        },
-        {
-          "question": "4. You say goodbye.",
-          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
-          "answer": 0
-        }
+        {"text": "I am", "answer": "I'm"},
+        {"text": "You are", "answer": "You're"},
+        {"text": "He is", "answer": "He's"},
+        {"text": "She is", "answer": "She's"}
       ]
     },
     {
-      "type": "cloze",
-      "title": "Exercise 2 – Everyday Conversations",
-      "instructions": "Complete the conversations using the phrases from the box.",
+      "type": "short-answer",
+      "title": "2. Complete the sentences",
+      "instructions": "Complete using the correct form of be.",
       "questions": [
-        {
-          "text": "A: Morning, Kate! {{blank}}!\nB: Yes, it is, isn't it?",
-          "answer": ["What a lovely day"]
-        },
-        {
-          "text": "A: {{blank}}\nB: Of course. Medium or large?",
-          "answer": ["A cappuccino, please"]
-        },
-        {
-          "text": "A: Night, Daddy!\nB: Goodnight, honey. {{blank}}!",
-          "answer": ["Sleep well"]
-        },
-        {
-          "text": "A: Bye! {{blank}}!\nB: Bye! Have a nice evening!",
-          "answer": ["See you tomorrow"]
-        },
-        {
-          "text": "A: Bye, honey. {{blank}}!\nB: Bye, yes, see you at 6.",
-          "answer": ["See you later"]
-        },
-        {
-          "text": "A: {{blank}}!\nB: Thank you, and you.",
-          "answer": ["Have a nice day"]
-        }
+        {"text": "_____ Tommy.", "answer": "I'm"},
+        {"text": "What _____ your name?", "answer": "is"},
+        {"text": "How _____ you?", "answer": "are"},
+        {"text": "My name _____ Maria.", "answer": "is"},
+        {"text": "I _____ fine, thanks.", "answer": "'m"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "3. Choose the correct answer",
+      "questions": [
+        {"text": "_____ name's Carlos.", "options": ["My", "I"], "answer": 0},
+        {"text": "How are _____?", "options": ["you", "your"], "answer": 0},
+        {"text": "What's _____ name?", "options": ["your", "you're"], "answer": 0},
+        {"text": "_____ am very well.", "options": ["My", "I"], "answer": 1}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "4. Complete the conversations",
+      "questions": [
+        {"text": "Hello, Jane!", "options": ["I'm very well.", "Hi, Ben!"], "answer": 1},
+        {"text": "How are you?", "options": ["I'm fine, thanks.", "Nice to meet you."], "answer": 0},
+        {"text": "Nice to meet you.", "options": ["I'm fine.", "And you."], "answer": 1},
+        {"text": "Goodbye!", "options": ["See you tomorrow!", "Thank you."], "answer": 0}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "5. Capital letters",
+      "instructions": "Rewrite using correct capitalization.",
+      "questions": [
+        {"text": "i'm peter. what's your name?", "answer": "I'm Peter. What's your name?"},
+        {"text": "my name's anne.", "answer": "My name's Anne."},
+        {"text": "what's this in english?", "answer": "What's this in English?"},
+        {"text": "it's a computer.", "answer": "It's a computer."}
       ]
     }
   ]
