@@ -1,0 +1,77 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Present Simple chart",
+      "instructions": "Complete the chart with positive, question and negative forms.",
+      "questions": [
+        {"text": "I — positive", "answer": "I work"},
+        {"text": "I — question", "answer": "Do I work?"},
+        {"text": "I — negative", "answer": "I don't work"},
+        {"text": "You — positive", "answer": "You work"},
+        {"text": "You — question", "answer": "Do you work?"},
+        {"text": "You — negative", "answer": "You don't work"},
+        {"text": "We — positive", "answer": "We work"},
+        {"text": "We — question", "answer": "Do we work?"},
+        {"text": "We — negative", "answer": "We don't work"},
+        {"text": "They — positive", "answer": "They work"},
+        {"text": "They — question", "answer": "Do they work?"},
+        {"text": "They — negative", "answer": "They don't work"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "2. Choose the correct answer",
+      "questions": [
+        {"text": "I _____ French food.", "options": ["no like", "don't like"], "answer": 1},
+        {"text": "Do you like dancing?", "options": ["I do", "I like"], "answer": 0},
+        {"text": "How many languages _____?", "options": ["do you speak", "you speak"], "answer": 0},
+        {"text": "I don't drink beer because I _____ it.", "options": ["like", "don't like"], "answer": 1},
+        {"text": "In Brazil _____ Portuguese.", "options": ["speak", "they speak"], "answer": 1},
+        {"text": "Do you play baseball? No, _____.", "options": ["I don't", "I don't play"], "answer": 0}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Put the words in order",
+      "questions": [
+        {"text": "like / Spanish / I / oranges", "answer": "I like Spanish oranges."},
+        {"text": "have / small / I / flat / a", "answer": "I have a small flat."},
+        {"text": "people / nice / are / Italian", "answer": "Italian people are nice."},
+        {"text": "food / don't / I / like / Chinese", "answer": "I don't like Chinese food."},
+        {"text": "job / father / important / has / an / My", "answer": "My father has an important job."},
+        {"text": "the / work / centre / We / city / in", "answer": "We work in the city centre."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Write the verb",
+      "instructions": "Complete using the correct verb.",
+      "questions": [
+        {"text": "I _____ in an apartment with my parents.", "answer": "live"},
+        {"text": "I _____ two languages.", "answer": "speak"},
+        {"text": "I _____ to my mother on the phone.", "answer": "talk"},
+        {"text": "I _____ in a bank for an international company.", "answer": "work"},
+        {"text": "I _____ two sisters.", "answer": "have"},
+        {"text": "I _____ a lot of money.", "answer": "earn"},
+        {"text": "I _____ the piano.", "answer": "play"},
+        {"text": "I _____ football.", "answer": "play"},
+        {"text": "I _____ from the United States.", "answer": "come"},
+        {"text": "I _____ to school by bus.", "answer": "go"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "6. Articles a and an",
+      "instructions": "Write a or an in the correct place.",
+      "questions": [
+        {"text": "I have _____ good job.", "answer": "a"},
+        {"text": "We live in _____ big house in London.", "answer": "a"},
+        {"text": "I'm _____ waiter.", "answer": "a"},
+        {"text": "I work in _____ Italian restaurant.", "answer": "an"},
+        {"text": "They have _____ office in the centre of town.", "answer": "an"},
+        {"text": "Jamie is _____ English teacher.", "answer": "an"}
+      ]
+    }
+  ]
+}
