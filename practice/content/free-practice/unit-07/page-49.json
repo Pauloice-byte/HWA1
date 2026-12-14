@@ -1,0 +1,47 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Grammar review",
+      "instructions": "Choose the correct answer.",
+      "questions": [
+        {"text": "_____ money do you have?", "options": ["How much", "How many"], "answer": 0},
+        {"text": "_____ do you live in France? Because my wife is French.", "options": ["When", "Why"], "answer": 1},
+        {"text": "_____ is your favourite actress? Jennifer Lawrence.", "options": ["Who", "How"], "answer": 0},
+        {"text": "Pete is great. I like _____ very much.", "options": ["him", "his"], "answer": 0},
+        {"text": "My sister has a big apartment. I live with _____.", "options": ["she", "her"], "answer": 1},
+        {"text": "They aren't your books! They're my books! Give _____ to me.", "options": ["they", "them"], "answer": 1}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Prepositions",
+      "instructions": "Choose the correct preposition.",
+      "questions": [
+        {"text": "Jane's married _____ John.", "options": ["with", "for", "to"], "answer": 2},
+        {"text": "What do you do _____ your free time?", "options": ["in", "of", "to"], "answer": 0},
+        {"text": "I have a present _____ you.", "options": ["to", "for", "at"], "answer": 1},
+        {"text": "Look _____ that photo! Is that you?", "options": ["of", "at", "in"], "answer": 1},
+        {"text": "In the evening, I listen _____ music.", "options": ["of", "in", "to"], "answer": 2},
+        {"text": "Can I speak _____ you, please?", "options": ["in", "at", "to"], "answer": 2},
+        {"text": "This is a photo _____ me with my brother.", "options": ["at", "with", "of"], "answer": 2},
+        {"text": "Thank you _____ my cappuccino.", "options": ["in", "to", "for"], "answer": 2},
+        {"text": "We go _____ the café for a cup of tea.", "options": ["at", "to", "of"], "answer": 1},
+        {"text": "I live _____ my mother and sisters.", "options": ["at", "in", "with"], "answer": 2}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Vocabulary crossword",
+      "instructions": "Write the words represented by the pictures.",
+      "questions": [
+        {"text": "A place where you can buy things.", "answer": "shop"},
+        {"text": "A place where you can buy food and drinks.", "answer": "cafe"},
+        {"text": "A small card with personal details.", "answer": "ticket"},
+        {"text": "Something you put on your feet.", "answer": "shoes"},
+        {"text": "A present for someone.", "answer": "gift"},
+        {"text": "Food such as apples and carrots.", "answer": "fruit"}
+      ]
+    }
+  ]
+}
