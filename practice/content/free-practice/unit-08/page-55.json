@@ -1,0 +1,65 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Grammar review",
+      "instructions": "Choose the correct answer.",
+      "questions": [
+        {"text": "_____ fifteen students in my class.", "options": ["There are", "Are"], "answer": 0},
+        {"text": "_____ a chemist's near here?", "options": ["Is", "Is there"], "answer": 1},
+        {"text": "Paul! Come on! Your lunch is _____ the table.", "options": ["on", "next to"], "answer": 0},
+        {"text": "Where are my keys? Are they _____ the drawer?", "options": ["under", "in"], "answer": 1},
+        {"text": "There _____ any posters on my bedroom walls.", "options": ["aren't", "isn't"], "answer": 0}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "And and but",
+      "instructions": "Complete the sentences with and or but.",
+      "questions": [
+        {"text": "I have a house in the country _____ an apartment in London.", "answer": "and"},
+        {"text": "I love Ireland, _____ the weather is terrible.", "answer": "but"},
+        {"text": "I have two jobs: I work in a café _____ I'm a taxi driver.", "answer": "and"},
+        {"text": "I want a new car, _____ I don't have any money.", "answer": "but"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "So and because",
+      "instructions": "Complete the sentences with so or because.",
+      "questions": [
+        {"text": "I start work at 5 in the morning, _____ I go to bed early.", "answer": "so"},
+        {"text": "I like my job _____ I have a lot of friends there.", "answer": "because"},
+        {"text": "I want to move _____ my house is too small.", "answer": "because"},
+        {"text": "I want to go to university _____ I study every day.", "answer": "so"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Vocabulary review",
+      "instructions": "Choose the correct answer.",
+      "questions": [
+        {"text": "You can get a _____ at a railway station.", "options": ["bus", "train"], "answer": 1},
+        {"text": "My brother's a good _____.", "options": ["cook", "cooker"], "answer": 0},
+        {"text": "You can buy books in a _____.", "options": ["bank", "bookshop"], "answer": 1},
+        {"text": "I can buy aspirin at a _____.", "options": ["bank", "chemist's"], "answer": 1},
+        {"text": "We sit at the _____ when we have dinner.", "options": ["table", "desk"], "answer": 0}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Marvellous Melbourne",
+      "instructions": "Complete the text with the words from the box.",
+      "questions": [
+        {"text": "Melbourne is a busy, _____ city.", "answer": "cosmopolitan"},
+        {"text": "The _____ time to go is from November to February.", "answer": "best"},
+        {"text": "The weather is _____ and sunny then.", "answer": "warm"},
+        {"text": "Visit the _____ Royal Botanic Gardens.", "answer": "beautiful"},
+        {"text": "For _____ nightlife, visit the clubs and bars.", "answer": "exciting"},
+        {"text": "There are excellent _____ restaurants.", "answer": "international"},
+        {"text": "There are _____ restaurants, Italian, French, _____ and more.", "answer": "Spanish; Chinese"},
+        {"text": "There are seafood restaurants that have delicious _____ fish.", "answer": "fresh"}
+      ]
+    }
+  ]
+}
