@@ -1,0 +1,51 @@
+{
+  "activities": [
+    {
+      "type": "multiple-select",
+      "title": "Shopping basket",
+      "instructions": "Tick the things you can see in the shopping basket.",
+      "questions": [
+        {
+          "text": "Which items are in the basket?",
+          "options": [
+            "Bananas",
+            "Milk",
+            "Water",
+            "Chocolate cake",
+            "Cheese",
+            "Apple juice",
+            "Bread",
+            "Magazine"
+          ],
+          "answer": [0, 2, 5, 7]
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Some and any",
+      "instructions": "Complete the sentences about Adam's shop with some or any.",
+      "questions": [
+        {"text": "He has _____ orange juice.", "answer": "some"},
+        {"text": "There isn't _____ apple juice.", "answer": "any"},
+        {"text": "There _____ tea.", "answer": "is some"},
+        {"text": "He _____ coffee.", "answer": "doesn't have any"},
+        {"text": "He _____ milk.", "answer": "has some"},
+        {"text": "There _____ bread.", "answer": "isn't any"},
+        {"text": "He _____ fruit.", "answer": "has some"},
+        {"text": "There _____ cake.", "answer": "isn't any"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Questions and answers",
+      "instructions": "Complete the questions and answers about Adam's shop.",
+      "questions": [
+        {"text": "Does Adam have _____ ham? — Yes, he _____.", "answer": "any; does"},
+        {"text": "Is there _____ cheese? — No, there _____.", "answer": "any; isn't"},
+        {"text": "Does he have _____ coffee? — _____, he _____.", "answer": "any; Yes; does"},
+        {"text": "Is _____ fruit? — _____, there _____.", "answer": "there any; Yes; is"}
+      ]
+    }
+  ]
+}
