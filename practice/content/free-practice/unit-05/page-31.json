@@ -1,0 +1,33 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Like and don't like",
+      "instructions": "Write sentences about what the people like and don't like.",
+      "questions": [
+        {"text": "1. Chocolate", "answer": "I like chocolate."},
+        {"text": "2. Tomatoes", "answer": "I don't like tomatoes."},
+        {"text": "3. Tennis", "answer": "We like tennis."},
+        {"text": "4. Pasta", "answer": "You like pasta."},
+        {"text": "5. Milk", "answer": "I don't like milk."},
+        {"text": "6. Food", "answer": "They like food."},
+        {"text": "7. Wine", "answer": "I don't like wine."},
+        {"text": "8. Basketball", "answer": "We like basketball."},
+        {"text": "9. Coffee", "answer": "I like coffee."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Write the questions and answers",
+      "instructions": "Complete the conversations using Do you like and short answers.",
+      "questions": [
+        {"text": "_____ milkshakes? Yes, _____. They're great!", "answer": "Do you like; I do"},
+        {"text": "_____ beer? _____. It's awful!", "answer": "Do you like; No, I don't"},
+        {"text": "_____ tomatoes? _____. They're disgusting!", "answer": "Do you like; No, I don't"},
+        {"text": "_____ skiing? _____. Fantastic!", "answer": "Do you like; Yes, I do"},
+        {"text": "_____ ice cream? Mmm! _____. Delicious!", "answer": "Do you like; Yes, I do"},
+        {"text": "_____ American football? _____. It's boring!", "answer": "Do you like; No, I don't"}
+      ]
+    }
+  ]
+}
