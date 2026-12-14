@@ -1,0 +1,33 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Can and can't",
+      "instructions": "Match each person with the activity they can do.",
+      "pairs": [
+        {"left": "Andy", "right": "Play the cello"},
+        {"left": "Ben", "right": "Speak Russian"},
+        {"left": "Mark", "right": "Run fast"},
+        {"left": "Anna", "right": "Ski"},
+        {"left": "Laura", "right": "Cook"},
+        {"left": "Kirsty", "right": "Ride a horse"},
+        {"left": "Zoe", "right": "Run fast"},
+        {"left": "Marian", "right": "Drive a bus"},
+        {"left": "Dmitri", "right": "Ride a bike"}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Jobs and abilities",
+      "instructions": "Match the jobs with the abilities and objects.",
+      "pairs": [
+        {"left": "An architect", "right": "Can design buildings"},
+        {"left": "A mechanic", "right": "Can mend cars"},
+        {"left": "An interpreter", "right": "Can speak different languages"},
+        {"left": "A pilot", "right": "Can fly a plane"},
+        {"left": "A chef", "right": "Can cook delicious food"},
+        {"left": "A computer programmer", "right": "Can write software"}
+      ]
+    }
+  ]
+}
