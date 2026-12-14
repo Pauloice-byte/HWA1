@@ -1,106 +1,66 @@
 {
   "activities": [
     {
-      "type": "short-answer",
-      "title": "Exercise 6 – Plurals",
-      "instructions": "Write what you see in the pictures. Use the plural form.",
+      "type": "multiple-choice",
+      "title": "1. Everyday greetings",
+      "instructions": "Choose the correct expression.",
       "questions": [
         {
-          "question": "1. Ten taxis (example)",
-          "answer": "taxis"
+          "text": "A woman greets someone in the morning.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 1
         },
         {
-          "question": "2. Five watches",
-          "answer": "watches"
+          "text": "Someone is leaving.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 0
         },
         {
-          "question": "3. Three buses",
-          "answer": "buses"
+          "text": "A parent says goodbye to children going to bed.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 2
         },
         {
-          "question": "4. Eight laptops",
-          "answer": "laptops"
-        },
-        {
-          "question": "5. Nine hotels",
-          "answer": "hotels"
-        },
-        {
-          "question": "6. Two sandwiches",
-          "answer": "sandwiches"
-        },
-        {
-          "question": "7. Four bags",
-          "answer": "bags"
-        },
-        {
-          "question": "8. One restaurant",
-          "answer": "restaurants"
-        },
-        {
-          "question": "9. Six phones",
-          "answer": "phones"
-        },
-        {
-          "question": "10. Seven books",
-          "answer": "books"
+          "text": "Someone greets another person at 15:15.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 3
         }
       ]
     },
     {
       "type": "multiple-choice",
-      "title": "Exercise 7 – Plural Pronunciation",
-      "instructions": "Classify the words according to their final sounds.",
+      "title": "2. Complete the conversations",
+      "instructions": "Choose the missing expression.",
       "questions": [
         {
-          "question": "books",
-          "options": ["/s/", "/z/", "/ɪz/"],
-          "answer": 0
-        },
-        {
-          "question": "restaurants",
-          "options": ["/s/", "/z/", "/ɪz/"],
-          "answer": 0
-        },
-        {
-          "question": "hotels",
-          "options": ["/s/", "/z/", "/ɪz/"],
+          "text": "Morning, Kate! ____! Yes, it is, isn't it?",
+          "options": ["Have a nice day", "What a lovely day", "See you later", "Sleep well"],
           "answer": 1
         },
         {
-          "question": "bags",
-          "options": ["/s/", "/z/", "/ɪz/"],
+          "text": "____. Of course. Medium or large?",
+          "options": ["See you tomorrow", "A cappuccino, please", "Have a nice day", "Sleep well"],
           "answer": 1
         },
         {
-          "question": "watches",
-          "options": ["/s/", "/z/", "/ɪz/"],
+          "text": "Night, Daddy! Goodnight, honey. ____!",
+          "options": ["See you later", "Have a nice day", "Sleep well", "What a lovely day"],
           "answer": 2
         },
         {
-          "question": "buses",
-          "options": ["/s/", "/z/", "/ɪz/"],
-          "answer": 2
-        },
-        {
-          "question": "footballs",
-          "options": ["/s/", "/z/", "/ɪz/"],
-          "answer": 1
-        },
-        {
-          "question": "phones",
-          "options": ["/s/", "/z/", "/ɪz/"],
-          "answer": 1
-        },
-        {
-          "question": "sandwiches",
-          "options": ["/s/", "/z/", "/ɪz/"],
-          "answer": 2
-        },
-        {
-          "question": "laptops",
-          "options": ["/s/", "/z/", "/ɪz/"],
+          "text": "Bye! ____! Bye! Have a nice evening!",
+          "options": ["See you tomorrow", "A cappuccino, please", "Sleep well", "What a lovely day"],
           "answer": 0
+        },
+        {
+          "text": "Bye, honey. ____! Bye, yes, see you at 6.",
+          "options": ["Have a nice day", "See you later", "Sleep well", "A cappuccino, please"],
+          "answer": 1
+        },
+        {
+          "text": "____! Thank you, and you.",
+          "options": ["See you tomorrow", "Sleep well", "Have a nice day", "What a lovely day"],
+          "answer": 2
         }
       ]
     }
