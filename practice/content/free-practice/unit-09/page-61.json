@@ -1,0 +1,85 @@
+{
+  "activities": [
+    {
+      "type": "table-cloze",
+      "title": "Past Simple of to be",
+      "instructions": "Complete the chart with the Past Simple forms of to be.",
+      "columns": ["Positive", "Negative"],
+      "rows": [
+        ["I was", "I wasn't"],
+        ["You were", "You weren't"],
+        ["He/She was", "He/She wasn't"],
+        ["We were", "We weren't"],
+        ["They were", "They weren't"]
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Was and were review",
+      "instructions": "Choose the correct answer.",
+      "questions": [
+        {"text": "Steve Jobs _____ an inventor.", "options": ["be", "was"], "answer": 1},
+        {"text": "I _____ born in Milan in 1996.", "options": ["was", "am"], "answer": 0},
+        {"text": "Where _____ you yesterday?", "options": ["was", "were"], "answer": 1},
+        {"text": "You _____ at college yesterday. Were you ill?", "options": ["weren't", "wasn't"], "answer": 0},
+        {"text": "My sister and I _____ happy as children.", "options": ["were", "was"], "answer": 0},
+        {"text": "My parents _____ English. They were Irish.", "options": ["wasn't", "weren't"], "answer": 1}
+      ]
+    },
+    {
+      "type": "table-cloze",
+      "title": "Present and Past Simple verbs",
+      "instructions": "Complete the past forms of the verbs.",
+      "columns": ["Present", "Past"],
+      "rows": [
+        ["go", "went"],
+        ["have", "had"],
+        ["do", "did"],
+        ["see", "saw"],
+        ["buy", "bought"],
+        ["say", "said"],
+        ["drive", "drove"],
+        ["come", "came"],
+        ["make", "made"]
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Write the years in words",
+      "instructions": "Write each year in words.",
+      "questions": [
+        {"text": "1996", "answer": "nineteen ninety-six"},
+        {"text": "1985", "answer": "nineteen eighty-five"},
+        {"text": "2006", "answer": "two thousand and six"},
+        {"text": "2020", "answer": "twenty twenty"},
+        {"text": "1945", "answer": "nineteen forty-five"},
+        {"text": "2019", "answer": "twenty nineteen"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Did or made",
+      "instructions": "Complete the sentences with did or made.",
+      "questions": [
+        {"text": "Exercise 1 was easy, so I _____ exercises 2 and 3.", "answer": "did"},
+        {"text": "Leonard Nimoy _____ a lot of films.", "answer": "made"},
+        {"text": "I _____ dinner last night. It was delicious.", "answer": "made"},
+        {"text": "You _____ a lot of mistakes in your homework.", "answer": "made"},
+        {"text": "I _____ a lot of work yesterday. I'm very tired.", "answer": "did"},
+        {"text": "Do you like this cake? I _____ it.", "answer": "made"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Put the word in the correct place",
+      "instructions": "Rewrite each sentence with the word in the correct position.",
+      "questions": [
+        {"text": "I born in Scotland. (was)", "answer": "I was born in Scotland."},
+        {"text": "I my homework before I go to bed. (do)", "answer": "I usually do my homework before I go to bed."},
+        {"text": "I have shower, then I have breakfast. (a)", "answer": "I have a shower, then I have breakfast."},
+        {"text": "What you do? I'm teacher. (do/a)", "answer": "What do you do? I'm a teacher."},
+        {"text": "I have tea for breakfast. (usually)", "answer": "I usually have tea for breakfast."}
+      ]
+    }
+  ]
+}
