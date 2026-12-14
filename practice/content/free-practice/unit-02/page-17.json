@@ -1,0 +1,91 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Exercise 1 – Numbers 11–30",
+      "instructions": "Write the numbers as words.",
+      "questions": [
+        { "question": "1. 23", "answer": "twenty-three" },
+        { "question": "2. 11", "answer": "eleven" },
+        { "question": "3. 18", "answer": "eighteen" },
+        { "question": "4. 14", "answer": "fourteen" },
+        { "question": "5. 17", "answer": "seventeen" },
+        { "question": "6. 29", "answer": "twenty-nine" },
+        { "question": "7. 24", "answer": "twenty-four" },
+        { "question": "8. 27", "answer": "twenty-seven" }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Exercise 2 – Addition",
+      "instructions": "Write the answers to the sums as words.",
+      "questions": [
+        { "question": "1. 6 + 7", "answer": "thirteen" },
+        { "question": "2. 8 + 6", "answer": "fourteen" },
+        { "question": "3. 9 + 3", "answer": "twelve" },
+        { "question": "4. 4 + 12", "answer": "sixteen" },
+        { "question": "5. 11 + 4", "answer": "fifteen" },
+        { "question": "6. 18 + 5", "answer": "twenty-three" },
+        { "question": "7. 21 + 8", "answer": "twenty-nine" },
+        { "question": "8. 20 + 7", "answer": "twenty-seven" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 3 – Listening: Numbers",
+      "instructions": "Listen and choose the number you hear.",
+      "questions": [
+        {
+          "question": "1.",
+          "options": ["12", "15"],
+          "answer": 1
+        },
+        {
+          "question": "2.",
+          "options": ["10", "13"],
+          "answer": 0
+        },
+        {
+          "question": "3.",
+          "options": ["11", "14"],
+          "answer": 1
+        },
+        {
+          "question": "4.",
+          "options": ["7", "17"],
+          "answer": 1
+        },
+        {
+          "question": "5.",
+          "options": ["23", "21"],
+          "answer": 0
+        },
+        {
+          "question": "6.",
+          "options": ["12", "19"],
+          "answer": 1
+        },
+        {
+          "question": "7.",
+          "options": ["25", "27"],
+          "answer": 1
+        },
+        {
+          "question": "8.",
+          "options": ["11", "16"],
+          "answer": 1
+        },
+        {
+          "question": "9.",
+          "options": ["10", "20"],
+          "answer": 0
+        },
+        {
+          "question": "10.",
+          "options": ["20", "30"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
