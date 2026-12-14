@@ -1,52 +1,62 @@
 {
   "activities": [
     {
-      "type": "cloze",
-      "title": "Exercise 3 – This Is...",
-      "instructions": "Listen and complete the conversations.",
+      "type": "short-answer",
+      "title": "1. Vocabulary crossword",
+      "instructions": "Complete the crossword.",
       "questions": [
-        {
-          "text": "A: Peter, this is Bianca Banderas.\nP: Hello, Bianca, my name's Peter Johnson.\nB: Hello, Peter, nice to {{blank}} you.",
-          "answer": ["meet"]
-        },
-        {
-          "text": "B: Tara, {{blank}} Mack Bayer.\nT: Hello, Mack, {{blank}} to meet you.\nM: {{blank}} you.",
-          "answer": ["this is", "nice", "Nice to meet"]
-        },
-        {
-          "text": "B: Hello, Maisie. {{blank}} Bianca Banderas.\nM: Hello, {{blank}}. Maisie Kappas.\nB: {{blank}} you.\nM: And {{blank}}.",
-          "answer": ["this is", "Bianca", "Nice to meet", "you"]
-        }
+        {"text": "Across 1", "answer": "sandwich"},
+        {"text": "Across 7", "answer": "house"},
+        {"text": "Across 8", "answer": "photo"},
+        {"text": "Across 9", "answer": "umbrella"},
+        {"text": "Across 11", "answer": "laptop"},
+        {"text": "Down 2", "answer": "apple"},
+        {"text": "Down 3", "answer": "watch"},
+        {"text": "Down 4", "answer": "bicycle"},
+        {"text": "Down 5", "answer": "phone"},
+        {"text": "Down 6", "answer": "bus"},
+        {"text": "Down 10", "answer": "book"}
       ]
     },
     {
-      "type": "ordering",
-      "title": "Exercise 4 – How Are You?",
-      "instructions": "Put the words in the correct order to make conversations.",
+      "type": "multiple-choice",
+      "title": "2. Syllables",
+      "instructions": "Choose the correct number of syllables.",
       "questions": [
-        {
-          "items": [
-            "Hi, Ben. How are you?",
-            "Fine, thanks, Ella. And you?",
-            "OK, I'm fine, thank you."
-          ],
-          "answer": [1, 2, 3]
-        },
-        {
-          "items": [
-            "Hello, Michael. How are you?",
-            "I'm very well, thanks. And you?"
-          ],
-          "answer": [1, 2]
-        },
-        {
-          "items": [
-            "Hi, Alice. How are you?",
-            "I'm fine, thank you, Robert. How are you?",
-            "Very well, thank you."
-          ],
-          "answer": [1, 2, 3]
-        }
+        {"text": "Book", "options": ["1", "2", "3"], "answer": 0},
+        {"text": "Apple", "options": ["1", "2", "3"], "answer": 1},
+        {"text": "Umbrella", "options": ["1", "2", "3"], "answer": 2},
+        {"text": "Laptop", "options": ["1", "2", "3"], "answer": 1},
+        {"text": "House", "options": ["1", "2", "3"], "answer": 0}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "3. A or An",
+      "instructions": "Choose the correct article.",
+      "questions": [
+        {"text": "_____ watch", "options": ["a", "an"], "answer": 0},
+        {"text": "_____ umbrella", "options": ["a", "an"], "answer": 1},
+        {"text": "_____ sandwich", "options": ["a", "an"], "answer": 0},
+        {"text": "_____ phone", "options": ["a", "an"], "answer": 0},
+        {"text": "_____ apple", "options": ["a", "an"], "answer": 1}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Numbers",
+      "instructions": "Write the numbers in words.",
+      "questions": [
+        {"text": "4", "answer": "four"},
+        {"text": "8", "answer": "eight"},
+        {"text": "1", "answer": "one"},
+        {"text": "9", "answer": "nine"},
+        {"text": "3", "answer": "three"},
+        {"text": "5", "answer": "five"},
+        {"text": "10", "answer": "ten"},
+        {"text": "2", "answer": "two"},
+        {"text": "7", "answer": "seven"},
+        {"text": "6", "answer": "six"}
       ]
     }
   ]
