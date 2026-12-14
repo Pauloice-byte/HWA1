@@ -1,0 +1,29 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "1. Social expressions",
+      "instructions": "Choose the correct expression.",
+      "questions": [
+        {"text": "At a café: _____", "options": ["A croissant, please", "Excuse me", "I don't know"], "answer": 0},
+        {"text": "Can I have the menu, please? _____!", "options": ["Excuse me", "That's all right", "Oops"], "answer": 0},
+        {"text": "I don't understand the homework.", "options": ["I don't understand the homework", "A croissant, please", "Good night"], "answer": 0},
+        {"text": "Oops! _____!", "options": ["Sorry", "Thank you", "Goodbye"], "answer": 0},
+        {"text": "Thank you very much.", "options": ["That's all right", "I don't know", "Excuse me"], "answer": 0},
+        {"text": "Where's Hill Road? I'm sorry, _____.", "options": ["I don't know", "Thank you", "Good morning"], "answer": 0}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "2. Match the questions and answers",
+      "questions": [
+        {"text": "Where are you from?", "options": ["Australia", "23", "Fine, thanks"], "answer": 0},
+        {"text": "What's your phone number?", "options": ["07743 666233", "Australia", "Three o'clock"], "answer": 0},
+        {"text": "How are you?", "options": ["Fine, thanks", "23", "Australia"], "answer": 0},
+        {"text": "What's the time?", "options": ["Three o'clock", "Australia", "23"], "answer": 0},
+        {"text": "How old are you?", "options": ["23", "Australia", "Fine, thanks"], "answer": 0},
+        {"text": "Are you married?", "options": ["No, I'm not", "Australia", "Three o'clock"], "answer": 0}
+      ]
+    }
+  ]
+}
