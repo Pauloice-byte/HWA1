@@ -1,0 +1,76 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "7. Gracie and her parents",
+      "instructions": "Complete the sentences about Gracie and her family.",
+      "questions": [
+        {"text": "Your parents _____ in Spain, don't they?", "answer": "live"},
+        {"text": "That's right. _____ a house in Seville.", "answer": "They have"},
+        {"text": "They _____ a little Spanish, yes.", "answer": "speak"},
+        {"text": "_____ a lot of tennis.", "answer": "They play"},
+        {"text": "_____ in England, don't you?", "answer": "You live"},
+        {"text": "_____ a house in Scotland.", "answer": "We have"},
+        {"text": "My _____ to our house in summer.", "answer": "parents come"},
+        {"text": "_____ all _____ golf together.", "answer": "We play"},
+        {"text": "_____ golf?", "answer": "Do you like"},
+        {"text": "We _____ at home. I love cooking.", "answer": "eat"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "8. Complete the interview questions",
+      "questions": [
+        {"text": "_____ they _____ Spanish?", "answer": "Do; speak"},
+        {"text": "What _____ they _____ in Spain?", "answer": "do; do"},
+        {"text": "_____ they _____ golf?", "answer": "Do; play"},
+        {"text": "Where _____ you and your husband _____?", "answer": "do; live"},
+        {"text": "And _____ you _____ out to restaurants?", "answer": "do; go"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "9. Negative sentences",
+      "instructions": "Complete the negative sentences from the interview.",
+      "questions": [
+        {"text": "They _____ in England anymore.", "answer": "don't live"},
+        {"text": "They're both quite old now, so they _____ a lot.", "answer": "don't travel"},
+        {"text": "_____ work at all now.", "answer": "They don't"},
+        {"text": "We _____ in England. We have a house in Scotland.", "answer": "don't live"},
+        {"text": "So _____ in restaurants.", "answer": "we don't eat"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Vocabulary — Languages and nationalities",
+      "instructions": "Write the countries.",
+      "questions": [
+        {"text": "English", "answer": "England"},
+        {"text": "Brazilian", "answer": "Brazil"},
+        {"text": "Chinese", "answer": "China"},
+        {"text": "German", "answer": "Germany"},
+        {"text": "Canadian", "answer": "Canada"},
+        {"text": "Irish", "answer": "Ireland"},
+        {"text": "Italian", "answer": "Italy"},
+        {"text": "Japanese", "answer": "Japan"},
+        {"text": "Mexican", "answer": "Mexico"},
+        {"text": "Polish", "answer": "Poland"},
+        {"text": "Portuguese", "answer": "Portugal"},
+        {"text": "Turkish", "answer": "Turkey"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Languages and nationalities",
+      "instructions": "Complete the sentences.",
+      "questions": [
+        {"text": "A Toyota is a _____ car.", "answer": "Japanese"},
+        {"text": "Spaghetti is _____ food.", "answer": "Italian"},
+        {"text": "_____ is the official language of New Zealand, the United States and Australia.", "answer": "English"},
+        {"text": "Rio de Janeiro is a _____ city.", "answer": "Brazilian"},
+        {"text": "The _____ city, Vancouver, is a great place to live!", "answer": "Canadian"},
+        {"text": "My brother's wife is from Berlin but my brother can't speak _____.", "answer": "German"}
+      ]
+    }
+  ]
+}
