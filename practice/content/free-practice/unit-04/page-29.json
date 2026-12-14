@@ -1,0 +1,73 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Pronouns and possessive adjectives",
+      "instructions": "Complete the chart.",
+      "questions": [
+        {"text": "I", "answer": "my"},
+        {"text": "You", "answer": "your"},
+        {"text": "He", "answer": "his"},
+        {"text": "She", "answer": "her"},
+        {"text": "We", "answer": "our"},
+        {"text": "They", "answer": "their"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Common verbs",
+      "instructions": "Complete the table with have, like, love and work.",
+      "questions": [
+        {"text": "I _____", "answer": "have; like; love; work"},
+        {"text": "You _____", "answer": "have; like; love; work"},
+        {"text": "He _____", "answer": "has; likes; loves; works"},
+        {"text": "She _____", "answer": "has; likes; loves; works"},
+        {"text": "We _____", "answer": "have; like; love; work"},
+        {"text": "They _____", "answer": "have; like; love; work"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "3. Choose the correct answer",
+      "questions": [
+        {"text": "I'm a student. _____ school is very good.", "options": ["His", "My"], "answer": 1},
+        {"text": "The school _____ 15 classrooms.", "options": ["has", "have"], "answer": 0},
+        {"text": "_____ teacher's name is Helena.", "options": ["She's", "Our"], "answer": 1},
+        {"text": "_____ from Brazil.", "options": ["She's", "Her"], "answer": 0},
+        {"text": "She _____ 23.", "options": ["has", "is"], "answer": 1},
+        {"text": "She's French. _____ name's Odette.", "options": ["His", "Her"], "answer": 1}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Vocabulary categories",
+      "instructions": "Put the words into Places, People or Things.",
+      "questions": [
+        {"text": "Places", "answer": "city, town, country, office, school, house"},
+        {"text": "People", "answer": "son, architect, teacher, waiter, sister"},
+        {"text": "Things", "answer": "laptop, bag, car, bus, dictionary"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "5. Singular and plural nouns",
+      "instructions": "Write the plural forms.",
+      "questions": [
+        {"text": "job", "answer": "jobs"},
+        {"text": "school", "answer": "schools"},
+        {"text": "car", "answer": "cars"},
+        {"text": "country", "answer": "countries"},
+        {"text": "family", "answer": "families"},
+        {"text": "city", "answer": "cities"},
+        {"text": "baby", "answer": "babies"},
+        {"text": "address", "answer": "addresses"},
+        {"text": "sandwich", "answer": "sandwiches"},
+        {"text": "bus", "answer": "buses"},
+        {"text": "man", "answer": "men"},
+        {"text": "woman", "answer": "women"},
+        {"text": "child", "answer": "children"},
+        {"text": "person", "answer": "people"}
+      ]
+    }
+  ]
+}
