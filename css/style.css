@@ -5213,7 +5213,7 @@ body.sidebar-hidden #prev-btn {
 /* Labels */
 
 #interactive-practice-sidebar::after {
-    content: "Interactive Practice";
+    content: none;
 }
 
 #speaking-btn::after {
