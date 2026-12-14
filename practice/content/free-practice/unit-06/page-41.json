@@ -1,0 +1,52 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "9. An interesting woman",
+      "instructions": "Read the article about Kate Middleton. Tick the topics mentioned in the text.",
+      "questions": [
+        {"text": "Kate's early family life", "options": ["Mentioned", "Not mentioned"], "answer": 1},
+        {"text": "Kate's family life now", "options": ["Mentioned", "Not mentioned"], "answer": 0},
+        {"text": "What she studied at university", "options": ["Mentioned", "Not mentioned"], "answer": 1},
+        {"text": "What she likes doing in her free time", "options": ["Mentioned", "Not mentioned"], "answer": 0},
+        {"text": "Where she lives", "options": ["Mentioned", "Not mentioned"], "answer": 0},
+        {"text": "What countries she plans to visit this year", "options": ["Mentioned", "Not mentioned"], "answer": 1}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "10. Complete the questions",
+      "instructions": "Complete the questions about Kate Middleton.",
+      "questions": [
+        {"text": "Who _____ Kate's husband?", "answer": "is"},
+        {"text": "How many children _____ they _____?", "answer": "do; have"},
+        {"text": "Where _____ the nanny _____?", "answer": "does; come from"},
+        {"text": "What _____ Kate _____?", "answer": "does; do"},
+        {"text": "What TV programme _____ she _____?", "answer": "does; like"},
+        {"text": "How _____ homes _____ she and William have?", "answer": "many; do"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "11. Questions and short answers",
+      "instructions": "Complete the questions and answers.",
+      "questions": [
+        {"text": "Do the children have a nanny? Yes, _____.", "answer": "they do"},
+        {"text": "Does Kate cook every evening? No, _____.", "answer": "she doesn't"},
+        {"text": "Does she take photos? Yes, _____.", "answer": "she does"},
+        {"text": "_____ they go to restaurants? Yes, _____.", "answer": "Do; they do"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "12. Make negative sentences",
+      "instructions": "Complete the sentences using the negative form.",
+      "questions": [
+        {"text": "She _____ three nannies for the children. She has just one.", "answer": "doesn't have"},
+        {"text": "They _____ in Buckingham Palace. They live in Norfolk and in an apartment in London.", "answer": "don't live"},
+        {"text": "Kate _____ for her family every day. They sometimes eat in restaurants.", "answer": "doesn't cook"},
+        {"text": "She _____ in an office. She travels a lot.", "answer": "doesn't work"}
+      ]
+    }
+  ]
+}
