@@ -2431,3 +2431,65 @@ body {
     }
 
 }
+/* =========================================
+   INTERACTIVE EXERCISE NAVIGATION
+========================================= */
+
+.interactive-exercise-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 35px 10px;
+    padding: 18px 0;
+    border-top: 1px solid var(--premium-border);
+}
+
+.interactive-exercise-navigation button {
+    min-width: 125px;
+    padding: 12px 18px;
+    border: 1px solid #dce8e9;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #165b74;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.interactive-exercise-navigation button:hover:not(:disabled) {
+    background: #e8f4f2;
+    border-color: #23877e;
+    transform: translateY(-2px);
+}
+
+.interactive-exercise-navigation button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+#interactive-exercise-position {
+    color: #668183;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .interactive-exercise-navigation {
+        margin: 15px 12px;
+        gap: 8px;
+    }
+
+    .interactive-exercise-navigation button {
+        min-width: 0;
+        padding: 11px 12px;
+        flex: 1;
+    }
+
+    #interactive-exercise-position {
+        font-size: 9px;
+    }
+}
