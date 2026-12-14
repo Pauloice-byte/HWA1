@@ -1,0 +1,71 @@
+{
+  "activities": [
+    {
+      "type": "table-cloze",
+      "title": "Regular verbs",
+      "instructions": "Complete the table with the Past Simple forms.",
+      "columns": ["Present", "Past"],
+      "rows": [
+        ["play", "played"],
+        ["watch", "watched"],
+        ["want", "wanted"],
+        ["listen", "listened"],
+        ["start", "started"],
+        ["work", "worked"],
+        ["like", "liked"],
+        ["live", "lived"],
+        ["phone", "phoned"],
+        ["visit", "visited"],
+        ["love", "loved"],
+        ["stay", "stayed"]
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Pronunciation of -ed",
+      "instructions": "Put the Past Simple verbs in the correct pronunciation group.",
+      "pairs": [
+        {"left": "watched", "right": "/t/"},
+        {"left": "played", "right": "/d/"},
+        {"left": "wanted", "right": "/ɪd/"},
+        {"left": "listened", "right": "/d/"},
+        {"left": "started", "right": "/ɪd/"},
+        {"left": "worked", "right": "/t/"},
+        {"left": "visited", "right": "/ɪd/"},
+        {"left": "lived", "right": "/d/"}
+      ]
+    },
+    {
+      "type": "table-cloze",
+      "title": "Irregular verbs",
+      "instructions": "Write the Past Simple forms.",
+      "columns": ["Present", "Past"],
+      "rows": [
+        ["get", "got"],
+        ["buy", "bought"],
+        ["have", "had"],
+        ["meet", "met"],
+        ["do", "did"],
+        ["go", "went"],
+        ["see", "saw"],
+        ["leave", "left"]
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Complete the stories",
+      "instructions": "Complete the texts with the Past Simple forms of the verbs.",
+      "questions": [
+        {"text": "Yesterday I _____ tennis with Estella. (play)", "answer": "played"},
+        {"text": "After tennis, we _____ for a coffee in town. (stop)", "answer": "stopped"},
+        {"text": "In the coffee shop, we both _____ a delicious chocolate cake. (have)", "answer": "had"},
+        {"text": "Then it _____ to rain! (start)", "answer": "started"},
+        {"text": "I _____ a new umbrella. (buy)", "answer": "bought"},
+        {"text": "When Pablo was young, he _____ in a house near his grandmother. (live)", "answer": "lived"},
+        {"text": "Every Sunday he _____ his grandmother and _____ dinner with her. (visit/have)", "answer": "visited; had"},
+        {"text": "They _____ to music or _____ TV. (listen/watch)", "answer": "listened; watched"},
+        {"text": "Pablo _____ his grandmother very much. (love)", "answer": "loved"}
+      ]
+    }
+  ]
+}
