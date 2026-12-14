@@ -2,149 +2,29 @@
   "activities": [
     {
       "type": "short-answer",
-      "title": "Exercise 1 – What's This in English?",
-      "instructions": "Look at the pictures and complete the crossword. Write the correct words.",
+      "title": "6. Write what you see in the pictures",
+      "instructions": "Count the objects and write the plural noun phrase.",
       "questions": [
-        {
-          "question": "Across 1 – A sandwich.",
-          "answer": "sandwich"
-        },
-        {
-          "question": "Down 2 – A fruit.",
-          "answer": "apple"
-        },
-        {
-          "question": "Down 3 – You wear it on your wrist to tell the time.",
-          "answer": "watch"
-        },
-        {
-          "question": "Down 4 – A vehicle with two wheels.",
-          "answer": "bicycle"
-        },
-        {
-          "question": "Down 5 – You use it to make telephone calls.",
-          "answer": "phone"
-        },
-        {
-          "question": "Down 6 – A large vehicle for carrying passengers.",
-          "answer": "bus"
-        },
-        {
-          "question": "Across 7 – A place where people live.",
-          "answer": "house"
-        },
-        {
-          "question": "Across 8 – A picture taken with a camera.",
-          "answer": "photo"
-        },
-        {
-          "question": "Down 9 – You use it when it rains.",
-          "answer": "umbrella"
-        },
-        {
-          "question": "Across 10 – You read it.",
-          "answer": "book"
-        },
-        {
-          "question": "Across 11 – A portable computer.",
-          "answer": "laptop"
-        }
-      ]
-    },
-    {
-      "type": "multiple-choice",
-      "title": "Exercise 2 – Syllables",
-      "instructions": "Complete the table by identifying how many syllables each word has.",
-      "questions": [
-        {
-          "question": "apple",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 1
-        },
-        {
-          "question": "watch",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 0
-        },
-        {
-          "question": "sandwich",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 1
-        },
-        {
-          "question": "umbrella",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 2
-        },
-        {
-          "question": "photo",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 1
-        },
-        {
-          "question": "house",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 0
-        },
-        {
-          "question": "laptop",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 1
-        },
-        {
-          "question": "book",
-          "options": ["1 syllable", "2 syllables", "3 syllables"],
-          "answer": 0
-        }
-      ]
-    },
-    {
-      "type": "multiple-choice",
-      "title": "Exercise 3 – A or An?",
-      "instructions": "Underline the correct answer. Choose a or an.",
-      "questions": [
-        {
-          "question": "___ watch",
-          "options": ["a", "an"],
-          "answer": 0
-        },
-        {
-          "question": "___ umbrella",
-          "options": ["a", "an"],
-          "answer": 1
-        },
-        {
-          "question": "___ sandwich",
-          "options": ["a", "an"],
-          "answer": 0
-        },
-        {
-          "question": "___ phone",
-          "options": ["a", "an"],
-          "answer": 0
-        },
-        {
-          "question": "___ apple",
-          "options": ["a", "an"],
-          "answer": 1
-        }
+        {"text": "10 taxis", "answer": "ten taxis"},
+        {"text": "5 watches", "answer": "five watches"},
+        {"text": "3 buses", "answer": "three buses"},
+        {"text": "8 laptops", "answer": "eight laptops"},
+        {"text": "9 restaurants", "answer": "nine restaurants"},
+        {"text": "2 sandwiches", "answer": "two sandwiches"},
+        {"text": "4 bags", "answer": "four bags"},
+        {"text": "1 hotel", "answer": "one hotel"},
+        {"text": "6 phones", "answer": "six phones"},
+        {"text": "7 books", "answer": "seven books"}
       ]
     },
     {
       "type": "short-answer",
-      "title": "Exercise 4 – Numbers 1–10",
-      "instructions": "Write the numbers as words.",
+      "title": "7. Plural pronunciation",
+      "instructions": "Classify the words according to their final sound.",
       "questions": [
-        { "question": "1. 4", "answer": "four" },
-        { "question": "2. 8", "answer": "eight" },
-        { "question": "3. 1", "answer": "one" },
-        { "question": "4. 9", "answer": "nine" },
-        { "question": "5. 3", "answer": "three" },
-        { "question": "6. 5", "answer": "five" },
-        { "question": "7. 10", "answer": "ten" },
-        { "question": "8. 2", "answer": "two" },
-        { "question": "9. 7", "answer": "seven" },
-        { "question": "10. 6", "answer": "six" }
+        {"text": "/s/", "answer": "books, restaurants, footballs, laptops"},
+        {"text": "/z/", "answer": "hotels, bags, phones"},
+        {"text": "/ɪz/", "answer": "watches, buses, sandwiches"}
       ]
     }
   ]
