@@ -1,0 +1,37 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Sport and leisure crossword",
+      "instructions": "Write the sport or leisure activity shown in each picture.",
+      "questions": [
+        {"text": "Across 1 — A sport using a sail and a board.", "answer": "windsurfing"},
+        {"text": "Across 4 — A sport involving a fishing rod.", "answer": "fishing"},
+        {"text": "Across 7 — Travelling in a small boat using a paddle.", "answer": "canoeing"},
+        {"text": "Across 10 — Travelling in a boat with sails.", "answer": "sailing"},
+        {"text": "Down 2 — Moving on snow using skis.", "answer": "skiing"},
+        {"text": "Down 3 — A sport played with a stick and a puck.", "answer": "hockey"},
+        {"text": "Down 5 — Moving through water.", "answer": "swimming"},
+        {"text": "Down 6 — A sport played with a racket and a ball.", "answer": "tennis"},
+        {"text": "Down 7 — Riding a two-wheeled vehicle.", "answer": "cycling"},
+        {"text": "Down 8 — Moving quickly on foot.", "answer": "running"},
+        {"text": "Down 9 — Moving on foot for pleasure.", "answer": "walking"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Go or play",
+      "instructions": "Complete the sentences with go or play in the Past Simple and an activity.",
+      "questions": [
+        {"text": "On my summer holiday, I _____ in the sea.", "answer": "went swimming"},
+        {"text": "On Sunday, I _____ with my friends.", "answer": "played golf"},
+        {"text": "Last week, I _____ in the countryside.", "answer": "went cycling"},
+        {"text": "Last weekend, I _____ for my club.", "answer": "played tennis"},
+        {"text": "Last Christmas, we _____ in the Alps.", "answer": "went skiing"},
+        {"text": "I _____ when I was at school.", "answer": "played football"},
+        {"text": "We _____ a lot on holiday last summer. It was good fun.", "answer": "played cards"},
+        {"text": "I _____ with my grandad when I was a small boy.", "answer": "went fishing"}
+      ]
+    }
+  ]
+}
