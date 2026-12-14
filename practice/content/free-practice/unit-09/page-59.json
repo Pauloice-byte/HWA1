@@ -1,0 +1,41 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Two famous lives",
+      "instructions": "Complete the sentences with Leonard or Jackie.",
+      "questions": [
+        {"text": "_____ had a famous sister.", "answer": "Jackie"},
+        {"text": "_____ was 83 when he died.", "answer": "Leonard"},
+        {"text": "_____'s grandfather told him to become an actor.", "answer": "Leonard"},
+        {"text": "_____ was the UK's fifth richest writer in 2011.", "answer": "Jackie"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Leonard Nimoy",
+      "instructions": "Answer the questions using the text.",
+      "questions": [
+        {"text": "What role was he famous for?", "answer": "Spock in Star Trek"},
+        {"text": "Where were his parents born?", "answer": "Ukraine"},
+        {"text": "How old was he when he started acting?", "answer": "Eight"},
+        {"text": "Who was his brother?", "answer": "Melvin"},
+        {"text": "How many Star Trek films was he in?", "answer": "Six"},
+        {"text": "What were his last words on Twitter?", "answer": "Live long and prosper"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Jackie Collins",
+      "instructions": "Answer the questions using the text.",
+      "questions": [
+        {"text": "When and where was she born?", "answer": "She was born in 1937 in London."},
+        {"text": "How old was she when she left school?", "answer": "Fifteen"},
+        {"text": "Was she a good actress?", "answer": "No, she wasn't."},
+        {"text": "Who was her sister?", "answer": "Joan Collins"},
+        {"text": "Which of her books was a TV series?", "answer": "Hollywood Wives"},
+        {"text": "How old was she when she died?", "answer": "77"}
+      ]
+    }
+  ]
+}
