@@ -31,7 +31,79 @@ hideAudioBtn.addEventListener("click", () => {
 let currentImages = [];
 let currentIndex = 0;
 let currentScale = 1;
+/* =========================================
+   INTERACTIVE PRACTICE PAGE SYNCHRONIZATION
+========================================= */
 
+window.addEventListener("message", function(event) {
+
+    if (event.origin !== window.location.origin) return;
+
+    const practiceFrame = document.getElementById("practice-frame");
+
+    if (
+        !practiceFrame ||
+        event.source !== practiceFrame.contentWindow
+    ) {
+        return;
+    }
+
+    const data = event.data;
+
+    if (!data || data.type !== "poliglota:book-page-change") {
+        return;
+    }
+
+    const bookType = data.bookType;
+    const unit = Number(data.unit);
+    const pageNum = Number(data.pageNum);
+
+    if (
+        !["student", "activity"].includes(bookType) ||
+        !Number.isInteger(unit) ||
+        !Number.isInteger(pageNum)
+    ) {
+        return;
+    }
+
+    const expectedFolder = bookType === "student"
+        ? "student-book-pages"
+        : "activity-book-pages";
+
+    const targetPattern = new RegExp(
+        `${expectedFolder}/unit_${unit}/page${pageNum}\\.jpg$`,
+        "i"
+    );
+
+    let targetIndex = currentImages.findIndex(imagePath =>
+        targetPattern.test(imagePath)
+    );
+
+    // Load the requested unit if it is not currently displayed.
+    if (targetIndex === -1) {
+        if (bookType === "student") {
+            loadStudentUnit(unit);
+        } else {
+            loadActivityUnit(unit);
+        }
+
+        targetIndex = currentImages.findIndex(imagePath =>
+            targetPattern.test(imagePath)
+        );
+    }
+
+    if (targetIndex === -1) {
+        console.warn("Could not find requested book page:", data);
+        return;
+    }
+
+    currentIndex = targetIndex;
+
+    loadImage(currentImages[currentIndex]);
+
+    saveCurrentState(bookType, unit, pageNum);
+
+});
 // ==========================
 // SAVE CURRENT PAGE STATE
 // ==========================
