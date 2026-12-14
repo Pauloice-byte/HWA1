@@ -1,0 +1,43 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Possessive 's",
+      "instructions": "Look at the picture. Complete the sentences with the names of the people + 's.",
+      "questions": [
+        {
+          "text": "_____ car is a Mercedes.",
+          "answer": "Mike's"
+        },
+        {
+          "text": "_____ mobile is on the table.",
+          "answer": "Helen's"
+        },
+        {
+          "text": "_____ laptop is an Apple Mac.",
+          "answer": "Harry's"
+        },
+        {
+          "text": "_____ dictionary is in her bag.",
+          "answer": "Rita's"
+        },
+        {
+          "text": "_____ office is in the centre of town.",
+          "answer": "Mike's"
+        },
+        {
+          "text": "_____ pizza looks fantastic.",
+          "answer": "Tom's"
+        },
+        {
+          "text": "_____ husband is a police officer.",
+          "answer": "Jill's"
+        },
+        {
+          "text": "Rufus is _____ dog.",
+          "answer": "Julie's"
+        }
+      ]
+    }
+  ]
+}
