@@ -1,0 +1,37 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "9. An interview with Ella",
+      "instructions": "Complete the interview.",
+      "questions": [
+        {"text": "You're _____ Ella, right?", "answer": "are"},
+        {"text": "What's your _____ name?", "answer": "first"},
+        {"text": "My surname _____ Smith.", "answer": "is"},
+        {"text": "_____ old are you?", "answer": "How"},
+        {"text": "_____ 23.", "answer": "I'm"},
+        {"text": "What's your _____?", "answer": "address"},
+        {"text": "What's your phone _____?", "answer": "number"},
+        {"text": "What's your _____?", "answer": "job"},
+        {"text": "I'm a _____.", "answer": "journalist"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "10. Prepositions",
+      "instructions": "Complete using in, at, from, with, of and on.",
+      "questions": [
+        {"text": "We're _____ school now.", "answer": "at"},
+        {"text": "Emrah is _____ Turkey.", "answer": "from"},
+        {"text": "Big Ben is _____ London.", "answer": "in"},
+        {"text": "Buenos Aires is the capital _____ Argentina.", "answer": "of"},
+        {"text": "Can I have a cup _____ tea?", "answer": "of"},
+        {"text": "My brother is _____ holiday.", "answer": "on"},
+        {"text": "This is a photo _____ me.", "answer": "of"},
+        {"text": "My office is _____ the centre _____ town.", "answer": "in; of"},
+        {"text": "Read the interview _____ the football team.", "answer": "with"},
+        {"text": "Look _____ the view!", "answer": "at"}
+      ]
+    }
+  ]
+}
