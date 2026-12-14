@@ -1,0 +1,20 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Sports, food and drinks",
+      "instructions": "Complete the crossword using the pictures.",
+      "questions": [
+        {"text": "1. A hot drink", "answer": "coffee"},
+        {"text": "2. A meat dish", "answer": "chicken"},
+        {"text": "3. Red vegetables", "answer": "tomatoes"},
+        {"text": "4. A snack", "answer": "crisps"},
+        {"text": "5. A sport played with clubs", "answer": "golf"},
+        {"text": "6. A cold drink", "answer": "milkshake"},
+        {"text": "7. A sport played with a bat", "answer": "baseball"},
+        {"text": "8. A racket sport", "answer": "tennis"},
+        {"text": "9. A drink", "answer": "beer"}
+      ]
+    }
+  ]
+}
