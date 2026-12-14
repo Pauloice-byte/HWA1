@@ -1,0 +1,54 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Was and were",
+      "instructions": "Complete the sentences with was or were.",
+      "questions": [
+        {"text": "My mother _____ born in Seattle in 1967.", "answer": "was"},
+        {"text": "My father _____ born in Washington, D.C. in 1965.", "answer": "was"},
+        {"text": "I _____ born in 1996.", "answer": "was"},
+        {"text": "My grandparents _____ in the US.", "answer": "were"},
+        {"text": "My mother's parents _____ born in Norway.", "answer": "were"},
+        {"text": "My father's parents _____ born in Portugal.", "answer": "were"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Choose was or were",
+      "instructions": "Choose the correct form.",
+      "questions": [
+        {"text": "My mother is / was an engineer.", "options": ["is", "was"], "answer": 1},
+        {"text": "My father was / is a history teacher.", "options": ["was", "is"], "answer": 0},
+        {"text": "They were / are at college together.", "options": ["were", "are"], "answer": 0},
+        {"text": "My father's parents was / were very poor.", "options": ["was", "were"], "answer": 1},
+        {"text": "My father's parents aren't / weren't married in Portugal.", "options": ["aren't", "weren't"], "answer": 1},
+        {"text": "Grandpa Bruno was / were a chef.", "options": ["was", "were"], "answer": 0},
+        {"text": "Grandma Anita is / was a waitress.", "options": ["is", "was"], "answer": 1},
+        {"text": "Jon and Inger weren't / aren't happy at first.", "options": ["weren't", "aren't"], "answer": 0}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Correct the questions",
+      "instructions": "Rewrite each question correctly.",
+      "questions": [
+        {"text": "Where were Jarne's mother born?", "answer": "Where was Jarne's mother born?"},
+        {"text": "When is her father born?", "answer": "When was her father born?"},
+        {"text": "Where was her mother's parents born?", "answer": "Where were her mother's parents born?"},
+        {"text": "What were Bruno's job?", "answer": "What was Bruno's job?"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Negative sentences",
+      "instructions": "Complete the negative sentences with wasn't or weren't.",
+      "questions": [
+        {"text": "Jarne's mother _____ born in Norway.", "answer": "wasn't"},
+        {"text": "Her father _____ born in Portugal.", "answer": "wasn't"},
+        {"text": "Her grandparents _____ born in the US.", "answer": "weren't"},
+        {"text": "Were Jon and Inger happy at first? No, they _____.", "answer": "weren't"}
+      ]
+    }
+  ]
+}
