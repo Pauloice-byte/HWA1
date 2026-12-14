@@ -1,0 +1,48 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Saying years",
+      "instructions": "Match each year with the way we say it.",
+      "pairs": [
+        {"left": "2006", "right": "Two thousand and six"},
+        {"left": "2000", "right": "Two thousand"},
+        {"left": "1894", "right": "Eighteen ninety-four"},
+        {"left": "2012", "right": "Twenty twelve"},
+        {"left": "2020", "right": "Twenty twenty"},
+        {"left": "1995", "right": "Nineteen ninety-five"},
+        {"left": "1990", "right": "Nineteen ninety"},
+        {"left": "1882", "right": "Eighteen eighty-two"},
+        {"left": "1967", "right": "Nineteen sixty-seven"},
+        {"left": "1916", "right": "Nineteen sixteen"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Write the years in words",
+      "instructions": "Write each year in words.",
+      "questions": [
+        {"text": "1985", "answer": "nineteen eighty-five"},
+        {"text": "1940", "answer": "nineteen forty"},
+        {"text": "1999", "answer": "nineteen ninety-nine"},
+        {"text": "1973", "answer": "nineteen seventy-three"},
+        {"text": "2001", "answer": "two thousand and one"},
+        {"text": "2007", "answer": "two thousand and seven"},
+        {"text": "2010", "answer": "twenty ten"},
+        {"text": "2019", "answer": "twenty nineteen"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Dates quiz",
+      "instructions": "Answer the questions with a year from the box: 1961, 1928, 1989, 1912, 2012.",
+      "questions": [
+        {"text": "When were the Olympic Games in London?", "answer": "2012"},
+        {"text": "When was the fall of the Berlin Wall?", "answer": "1989"},
+        {"text": "When was the sinking of the Titanic?", "answer": "1912"},
+        {"text": "When was the first man in space?", "answer": "1961"},
+        {"text": "When was the first TV transmission?", "answer": "1928"}
+      ]
+    }
+  ]
+}
