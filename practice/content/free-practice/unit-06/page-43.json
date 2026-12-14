@@ -1,0 +1,238 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Present Simple",
+      "instructions": "Complete the chart with the positive, question and negative forms.",
+      "questions": [
+        {
+          "text": "I work — Question",
+          "answer": "Do I work?"
+        },
+        {
+          "text": "I work — Negative",
+          "answer": "I don't work."
+        },
+        {
+          "text": "You work — Question",
+          "answer": "Do you work?"
+        },
+        {
+          "text": "You work — Negative",
+          "answer": "You don't work."
+        },
+        {
+          "text": "He works — Question",
+          "answer": "Does he work?"
+        },
+        {
+          "text": "He works — Negative",
+          "answer": "He doesn't work."
+        },
+        {
+          "text": "She works — Question",
+          "answer": "Does she work?"
+        },
+        {
+          "text": "She works — Negative",
+          "answer": "She doesn't work."
+        },
+        {
+          "text": "It works — Question",
+          "answer": "Does it work?"
+        },
+        {
+          "text": "It works — Negative",
+          "answer": "It doesn't work."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "2. Add -s, -es or nothing",
+      "instructions": "Choose the correct verb form.",
+      "questions": [
+        {
+          "text": "My brother ______ football.",
+          "options": ["love", "loves"],
+          "answer": 1
+        },
+        {
+          "text": "Yuto and Akira often ______ shopping.",
+          "options": ["go", "goes"],
+          "answer": 0
+        },
+        {
+          "text": "Francesca ______ TV every evening.",
+          "options": ["watch", "watches"],
+          "answer": 1
+        },
+        {
+          "text": "Carlos ______ dinner in the evening.",
+          "options": ["cook", "cooks"],
+          "answer": 1
+        },
+        {
+          "text": "We ______ late on Tuesday evening.",
+          "options": ["work", "works"],
+          "answer": 0
+        },
+        {
+          "text": "Ellie ______ English at my school.",
+          "options": ["teach", "teaches"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "3. Choose the correct word",
+      "instructions": "Underline the correct word.",
+      "questions": [
+        {
+          "text": "______ you like Chinese food?",
+          "options": ["Do", "Does"],
+          "answer": 0
+        },
+        {
+          "text": "Where ______ your sister live?",
+          "options": ["do", "does"],
+          "answer": 1
+        },
+        {
+          "text": "What languages ______ your teacher speak?",
+          "options": ["do", "does"],
+          "answer": 1
+        },
+        {
+          "text": "______ you have a computer at home?",
+          "options": ["Do", "Does"],
+          "answer": 0
+        },
+        {
+          "text": "I ______ get up early at the weekend.",
+          "options": ["don't", "doesn't"],
+          "answer": 0
+        },
+        {
+          "text": "My parents ______ like my boyfriend.",
+          "options": ["don't", "doesn't"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Question words",
+      "instructions": "Complete the questions with a question word from the box: What, When, How, How much, How many, Where, Who.",
+      "questions": [
+        {
+          "text": "______ do you do in the evening? — I watch TV.",
+          "answer": "What"
+        },
+        {
+          "text": "______ do you come to school? — By bus.",
+          "answer": "How"
+        },
+        {
+          "text": "______ is a cappuccino? — £2.35.",
+          "answer": "How much"
+        },
+        {
+          "text": "______ are you from? — I'm from Spain.",
+          "answer": "Where"
+        },
+        {
+          "text": "______ is your teacher? — Sally.",
+          "answer": "Who"
+        },
+        {
+          "text": "______ do you go on holiday? — In summer.",
+          "answer": "When"
+        },
+        {
+          "text": "______ languages do you speak? — Two.",
+          "answer": "How many"
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "5. Write the times",
+      "instructions": "Look at the clocks and write the times in words.",
+      "questions": [
+        {
+          "text": "Clock 1",
+          "answer": "It's twelve forty-five."
+        },
+        {
+          "text": "Clock 2",
+          "answer": "It's six twenty."
+        },
+        {
+          "text": "Clock 3",
+          "answer": "It's ten fifty-five."
+        },
+        {
+          "text": "Clock 4",
+          "answer": "It's five forty-five."
+        },
+        {
+          "text": "Clock 5",
+          "answer": "It's eight fifteen."
+        },
+        {
+          "text": "Clock 6",
+          "answer": "It's seven thirty."
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "6. Articles — the or no article",
+      "instructions": "Complete the sentences with the or leave the space empty.",
+      "questions": [
+        {
+          "text": "The Empire State Building is in ______ New York.",
+          "answer": ""
+        },
+        {
+          "text": "New York is in ______ United States.",
+          "answer": "the"
+        },
+        {
+          "text": "______ Paris is ______ capital of ______ France.",
+          "answer": "—; the; —"
+        },
+        {
+          "text": "Excuse me! What's ______ time?",
+          "answer": "the"
+        },
+        {
+          "text": "I have ______ lunch at 1.00 every day.",
+          "answer": ""
+        },
+        {
+          "text": "I go to ______ work by ______ bus.",
+          "answer": "—; —"
+        },
+        {
+          "text": "I go to ______ bed at 11.30.",
+          "answer": ""
+        },
+        {
+          "text": "What's ______ name of your school?",
+          "answer": "the"
+        },
+        {
+          "text": "In ______ evening, I watch ______ TV.",
+          "answer": "the; —"
+        },
+        {
+          "text": "At ______ weekend, I play ______ football.",
+          "answer": "the; —"
+        }
+      ]
+    }
+  ]
+}
