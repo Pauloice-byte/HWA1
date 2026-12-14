@@ -2052,88 +2052,158 @@ sidebarToggle.addEventListener("click", function() {
 
 });
 /* =====================================================
-   PRACTICE ENVIRONMENT
+   INTERACTIVE PRACTICE — SB / WB
 ===================================================== */
 
-const practiceBtn = document.getElementById("practice-btn");
+const practiceEnvironment = document.getElementById("practice-environment");
+const practiceFrame = document.getElementById("practice-frame");
+const practicePageLabel = document.getElementById("practice-page-label");
+const hidePracticeBtn = document.getElementById("hide-practice-btn");
 
-const practiceEnvironment =
-    document.getElementById("practice-environment");
+const interactivePracticeBtn = document.getElementById("interactive-practice-btn");
+const interactivePracticeMenu = document.getElementById("interactive-practice-menu");
 
-const practiceFrame =
-    document.getElementById("practice-frame");
-
-const practicePageLabel =
-    document.getElementById("practice-page-label");
-
-const hidePracticeBtn =
-    document.getElementById("hide-practice-btn");
+const sbPracticeBtn = document.getElementById("sb-practice-btn");
+const wbPracticeBtn = document.getElementById("wb-practice-btn");
 
 
-// =====================================================
-// IDENTIFY CURRENT PRESENTATION PAGE
-// =====================================================
+/* Identify the currently displayed book, unit and page */
 
 function getCurrentPracticePage() {
 
-    if (!currentImages || currentImages.length === 0) {
+    if (!currentImages || !currentImages[currentIndex]) {
         return null;
     }
 
-    const pageSrc = currentImages[currentIndex];
+    const imagePath = currentImages[currentIndex];
 
-    if (!pageSrc) {
-        return null;
-    }
+    let book;
 
-    let bookType;
-
-    if (pageSrc.includes("student-book-pages")) {
-
-        bookType = "student";
-
-    } else if (pageSrc.includes("activity-book-pages")) {
-
-        bookType = "activity";
-
+    if (imagePath.includes("student-book-pages")) {
+        book = "student";
+    } else if (imagePath.includes("activity-book-pages")) {
+        book = "activity";
     } else {
-
         return null;
-
     }
 
-    const unitMatch = pageSrc.match(/unit_(\d+)/i);
-
-    const pageMatch = pageSrc.match(/page(\d+)/i);
+    const unitMatch = imagePath.match(/unit_(\d+)/);
+    const pageMatch = imagePath.match(/page(\d+)/i);
 
     if (!unitMatch || !pageMatch) {
         return null;
     }
 
     return {
-
-        book: bookType,
-
+        book: book,
         unit: Number(unitMatch[1]),
-
         page: Number(pageMatch[1])
-
     };
-
 }
 
 
-// =====================================================
-// UPDATE PRACTICE BUTTON
-// =====================================================
+/* Open the interactive version of the current page */
 
-function updatePracticeButton() {
+function openInteractivePractice(expectedBook) {
 
     const page = getCurrentPracticePage();
 
-    practiceBtn.style.display = page ? "flex" : "none";
+    if (!page) {
+        alert("Please open a book page first.");
+        return;
+    }
 
+    if (page.book !== expectedBook) {
+        alert(
+            expectedBook === "student"
+                ? "Please select a Student Book page first."
+                : "Please select an Activity Book page first."
+        );
+        return;
+    }
+
+    const practiceUrl =
+        `practice/index.html?book=${page.book}&unit=${page.unit}&page=${page.page}`;
+
+    practiceFrame.src = practiceUrl;
+
+    saveEnvironmentState("practice", practiceUrl);
+
+    practicePageLabel.textContent =
+        `${expectedBook === "student" ? "STUDENT BOOK" : "ACTIVITY BOOK"} | UNIT ${String(page.unit).padStart(2, "0")} | PAGE ${page.page}`;
+
+    practiceEnvironment.classList.add("active");
+
+    interactivePracticeMenu.classList.remove("open");
 }
+
+
+/* Expand and collapse the Interactive Practice menu */
+
+interactivePracticeBtn.addEventListener("click", function(event) {
+
+    event.preventDefault();
+    event.stopPropagation();
+
+    interactivePracticeMenu.classList.toggle("open");
+
+});
+
+
+/* SB — Student Book */
+
+sbPracticeBtn.addEventListener("click", function() {
+
+    openInteractivePractice("student");
+
+});
+
+
+/* WB — Activity Book / Workbook */
+
+wbPracticeBtn.addEventListener("click", function() {
+
+    openInteractivePractice("activity");
+
+});
+
+
+/* Close Interactive Practice */
+
+hidePracticeBtn.addEventListener("click", function() {
+
+    practiceFrame.src = "about:blank";
+
+    clearEnvironmentState();
+
+    practiceEnvironment.classList.remove("active");
+
+});
+
+
+/* =====================================================
+   SPEAKING ENVIRONMENT
+===================================================== */
+
+const speakingBtn = document.getElementById("speaking-btn");
+const speakingEnvironment = document.getElementById("speaking-environment");
+const hideSpeakingBtn = document.getElementById("hide-speaking-btn");
+
+
+speakingBtn.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    speakingEnvironment.classList.add("active");
+
+});
+
+
+hideSpeakingBtn.addEventListener("click", function() {
+
+    speakingEnvironment.classList.remove("active");
+
+});
 
 
 // =====================================================
