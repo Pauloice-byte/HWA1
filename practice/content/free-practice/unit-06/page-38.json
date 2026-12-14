@@ -1,0 +1,31 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "1. The time",
+      "instructions": "Choose the correct time.",
+      "questions": [
+        {"text": "Clock 1", "options": ["Ten thirty", "Ten fifteen"], "answer": 1},
+        {"text": "Clock 2", "options": ["Three o'clock", "Five o'clock"], "answer": 0},
+        {"text": "Clock 3", "options": ["Eight thirty", "Nine thirty"], "answer": 0},
+        {"text": "Clock 4", "options": ["Six twenty-five", "Six forty-five"], "answer": 0},
+        {"text": "Clock 5", "options": ["Two forty-five", "Ten forty-five"], "answer": 1},
+        {"text": "Clock 6", "options": ["Eleven o'clock", "Twelve o'clock"], "answer": 1}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Complete the conversations",
+      "instructions": "Complete the conversations using expressions for asking and telling the time.",
+      "questions": [
+        {"text": "Excuse me! What _____ is it?", "answer": "time"},
+        {"text": "It's _____.", "answer": "two o'clock"},
+        {"text": "Thank _____ very much.", "answer": "you"},
+        {"text": "_____ me! Do you _____ the time, _____?", "answer": "Excuse; have; please"},
+        {"text": "Sure. It's exactly _____.", "answer": "four o'clock"},
+        {"text": "_____ a lot.", "answer": "Thanks"},
+        {"text": "That's _____ all right.", "answer": "quite"}
+      ]
+    }
+  ]
+}
