@@ -2,76 +2,48 @@
   "activities": [
     {
       "type": "short-answer",
-      "title": "Exercise 1 – Countries",
-      "instructions": "Complete the country names on the map.",
+      "title": "1. Personal pronouns and possessives",
+      "instructions": "Complete the chart.",
       "questions": [
-        { "question": "1. C _ _ _ _ _", "answer": "Canada" },
-        { "question": "2. R _ _ _ _ _", "answer": "Russia" },
-        { "question": "3. T _ _ _ _ _", "answer": "Turkey" },
-        { "question": "4. Ch _ _ _", "answer": "China" },
-        { "question": "5. _ t _ _ y", "answer": "Italy" },
-        { "question": "6. _ gypt", "answer": "Egypt" },
-        { "question": "7. J _ p _ n", "answer": "Japan" },
-        { "question": "8. Br _ z _ l", "answer": "Brazil" },
-        { "question": "9. A _ str _ l _ _", "answer": "Australia" },
-        { "question": "10. _ rg _ nt _ n _", "answer": "Argentina" }
+        {"text": "Female pronoun", "answer": "she"},
+        {"text": "Male pronoun", "answer": "he"},
+        {"text": "Possessive adjective for she", "answer": "her"},
+        {"text": "Possessive adjective for he", "answer": "his"}
       ]
     },
     {
-      "type": "multiple-choice",
-      "title": "Exercise 2 – Country Syllables",
-      "instructions": "Choose the number of syllables in each country name.",
+      "type": "short-answer",
+      "title": "2. His or Her",
+      "instructions": "Complete the sentences.",
       "questions": [
-        {
-          "question": "China",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 1
-        },
-        {
-          "question": "Canada",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 2
-        },
-        {
-          "question": "Russia",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 1
-        },
-        {
-          "question": "Turkey",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 1
-        },
-        {
-          "question": "Italy",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 2
-        },
-        {
-          "question": "Japan",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 1
-        },
-        {
-          "question": "Egypt",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 1
-        },
-        {
-          "question": "Brazil",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 1
-        },
-        {
-          "question": "Australia",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 3
-        },
-        {
-          "question": "Argentina",
-          "options": ["1", "2", "3", "4", "5"],
-          "answer": 3
-        }
+        {"text": "Raimundo — _____ name's Raimundo.", "answer": "His"},
+        {"text": "Mia — _____ name's Mia.", "answer": "Her"},
+        {"text": "Noa — _____ name's Noa.", "answer": "Her"},
+        {"text": "Chang — _____ name's Chang.", "answer": "His"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. She's or He's",
+      "questions": [
+        {"text": "Julie — _____ Julie.", "answer": "She's"},
+        {"text": "Ivan — _____ Ivan.", "answer": "He's"},
+        {"text": "Chiara — _____ Chiara.", "answer": "She's"},
+        {"text": "Omar — _____ Omar.", "answer": "He's"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Complete the sentences",
+      "questions": [
+        {"text": "_____ name's Raimundo. _____ from Brazil.", "answer": "His; He's"},
+        {"text": "_____ name's Mia. _____ from Australia.", "answer": "Her; She's"},
+        {"text": "_____ name's Noa. _____ from Spain.", "answer": "Her; She's"},
+        {"text": "_____ name's Chang. _____ from China.", "answer": "His; He's"},
+        {"text": "_____ name's Julie. _____ from France.", "answer": "Her; She's"},
+        {"text": "_____ name's Ivan. _____ from Russia.", "answer": "His; He's"},
+        {"text": "_____ name's Chiara. _____ from Italy.", "answer": "Her; She's"},
+        {"text": "_____ name's Omar. _____ from Egypt.", "answer": "His; He's"}
       ]
     }
   ]
