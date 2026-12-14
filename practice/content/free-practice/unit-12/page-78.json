@@ -1,0 +1,31 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Like and would like",
+      "instructions": "Tick the correct sentence according to each picture.",
+      "questions": [
+        {"text": "A woman is eating cake.", "options": ["She loves cake.", "She'd love some cake."], "answer": 0},
+        {"text": "A man is offering someone a dance.", "options": ["Do you like dancing?", "Would you like to dance?"], "answer": 1},
+        {"text": "People are drinking wine.", "options": ["Do you like wine?", "Would you like some wine?"], "answer": 1},
+        {"text": "A person is skiing.", "options": ["I love skiing.", "I'd love to go skiing."], "answer": 0},
+        {"text": "Two people are looking at a cat.", "options": ["They like having a cat.", "They'd like to have a cat."], "answer": 0},
+        {"text": "A man is playing tennis.", "options": ["He likes playing tennis.", "Would he like to play tennis?"], "answer": 0}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Like or would like",
+      "instructions": "Choose the correct words to complete the dialogue.",
+      "questions": [
+        {"text": "What _____ you like for your birthday?", "options": ["would", "do"], "answer": 0},
+        {"text": "I'd like to _____ you a present!", "options": ["buy", "buying"], "answer": 0},
+        {"text": "What sort of things are you interested in? What _____ you like doing?", "options": ["do", "would"], "answer": 0},
+        {"text": "I _____ reading.", "options": ["love", "would love"], "answer": 0},
+        {"text": "You _____ cooking, don't you?", "options": ["like", "would like"], "answer": 0},
+        {"text": "I _____ cooking.", "options": ["love", "would love"], "answer": 0},
+        {"text": "I really _____ making cakes.", "options": ["love", "would love"], "answer": 0}
+      ]
+    }
+  ]
+}
