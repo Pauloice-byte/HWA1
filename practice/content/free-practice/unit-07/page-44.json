@@ -1,0 +1,60 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Question words",
+      "instructions": "Match each question word with the correct answer.",
+      "pairs": [
+        {"left": "What?", "right": "An architect."},
+        {"left": "Where?", "right": "In Paris."},
+        {"left": "Who?", "right": "My wife and daughter."},
+        {"left": "When?", "right": "In the summer."},
+        {"left": "How?", "right": "By plane."},
+        {"left": "Why?", "right": "Because my wife is French."},
+        {"left": "How old?", "right": "I'm thirty-five."},
+        {"left": "How many?", "right": "One."},
+        {"left": "What time?", "right": "At 6.30 in the morning."},
+        {"left": "How much?", "right": "£5.50."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Complete the questions",
+      "instructions": "Complete each question with the correct question word.",
+      "questions": [
+        {"text": "_____ is your job?", "answer": "What"},
+        {"text": "_____ is your next holiday?", "answer": "When"},
+        {"text": "_____ are you?", "answer": "How old"},
+        {"text": "_____ do you live?", "answer": "Where"},
+        {"text": "_____ do you live in Barcelona?", "answer": "Why"},
+        {"text": "_____ do you get up?", "answer": "What time"},
+        {"text": "_____ brothers and sisters do you have?", "answer": "How many"},
+        {"text": "_____ is a coffee and a sandwich in Barcelona?", "answer": "How much"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Write the questions",
+      "instructions": "Write a question for each answer.",
+      "questions": [
+        {"text": "_____? — My email address is jharman@btinternet.com.", "answer": "What's your email address?"},
+        {"text": "_____ surname? — H-A-R-M-A-N.", "answer": "What's your surname?"},
+        {"text": "_____? — 07700900560.", "answer": "What's your phone number?"},
+        {"text": "_____? — I'm 23.", "answer": "How old are you?"},
+        {"text": "_____ favourite _____? — Pizza. I love it.", "answer": "What's your favourite food?"},
+        {"text": "_____ live? — In an apartment in south London.", "answer": "Where do you live?"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Questions with why",
+      "instructions": "Write questions with Why and complete the answers.",
+      "questions": [
+        {"text": "Mike lives in Milan. Why _____? — Because he has a job there.", "answer": "does he live in Milan"},
+        {"text": "He drives an old car. Why _____? — Because he doesn't have a lot of money.", "answer": "does he drive an old car"},
+        {"text": "Joanna speaks Spanish and English at work. Why _____? — Because she's an interpreter.", "answer": "does she speak Spanish and English at work"},
+        {"text": "She meets lots of important people. Why _____? — Because she works for the United Nations.", "answer": "does she meet lots of important people"}
+      ]
+    }
+  ]
+}
