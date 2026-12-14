@@ -2262,18 +2262,29 @@ const speakingEnvironment = document.getElementById("speaking-environment");
 const hideSpeakingBtn = document.getElementById("hide-speaking-btn");
 
 
+/* OPEN SPEAKING */
+
 speakingBtn.addEventListener("click", function(event) {
 
     event.preventDefault();
+    event.stopPropagation();
+
+    closeDropdowns();
+
+    saveEnvironmentState("speaking", "");
 
     speakingEnvironment.classList.add("active");
 
 });
 
 
+/* CLOSE SPEAKING */
+
 hideSpeakingBtn.addEventListener("click", function() {
 
     speakingEnvironment.classList.remove("active");
+
+    clearEnvironmentState();
 
 });
 
