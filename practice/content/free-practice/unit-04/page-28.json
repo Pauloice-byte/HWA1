@@ -1,0 +1,60 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "1. Vocabulary revision",
+      "instructions": "Match the beginnings and endings of the sentences.",
+      "pairs": [
+        {"left": "My brother is a big Real Madrid", "right": "fan."},
+        {"left": "My dad's a head teacher", "right": "at a large school in the centre of town."},
+        {"left": "André is my best", "right": "friend."},
+        {"left": "Juan likes hip hop", "right": "music."},
+        {"left": "I have a", "right": "job in a hotel."},
+        {"left": "Their house is in south", "right": "London."},
+        {"left": "Susie has a lot of", "right": "books."},
+        {"left": "When I'm with my friends, we", "right": "have fun."},
+        {"left": "I work from", "right": "nine in the morning to five in the evening."},
+        {"left": "Ian loves eating", "right": "Italian pasta."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Write the words",
+      "questions": [
+        {"text": "The capital city of Spain is _____.", "answer": "Madrid"},
+        {"text": "Neymar is a very famous _____.", "answer": "footballer"},
+        {"text": "Cairo is the capital city of _____.", "answer": "Egypt"},
+        {"text": "Mr Taylor is the head teacher of a big _____.", "answer": "school"},
+        {"text": "William and Harry are Prince Charles's _____.", "answer": "sons"},
+        {"text": "£4 billion is a lot of _____.", "answer": "money"},
+        {"text": "A waiter works in a _____.", "answer": "restaurant"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Pronunciation",
+      "instructions": "Complete the sentences with they're, their, you're or your.",
+      "questions": [
+        {"text": "_____ at school now with their teacher.", "answer": "They're"},
+        {"text": "_____ a very nice teacher.", "answer": "You're"},
+        {"text": "All _____ students like you.", "answer": "your"},
+        {"text": "Fiona and Jon have two children. _____ children are ten and eight years old.", "answer": "Their"},
+        {"text": "Is this _____ pen?", "answer": "your"},
+        {"text": "_____ a good boy. All your spellings are right!", "answer": "You're"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. On the phone",
+      "instructions": "Complete the telephone conversation.",
+      "questions": [
+        {"text": "Can I _____ some information about hotels in London, _____?", "answer": "have; please"},
+        {"text": "_____ name is ...?", "answer": "Your"},
+        {"text": "Thank you. And what's _____ email address?", "answer": "your"},
+        {"text": "I'll email you some _____ today.", "answer": "information"},
+        {"text": "That's _____ kind.", "answer": "very"},
+        {"text": "Thank you very _____. Goodbye.", "answer": "much"}
+      ]
+    }
+  ]
+}
