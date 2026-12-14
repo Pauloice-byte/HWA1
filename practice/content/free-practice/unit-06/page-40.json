@@ -1,0 +1,55 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "5. Liesel's apartment",
+      "instructions": "Complete the sentences using the verbs in the box.",
+      "questions": [
+        {"text": "Liesel _____ exercises in her living room.", "answer": "does"},
+        {"text": "She _____ flowers.", "answer": "has"},
+        {"text": "She _____ a lot of shoes.", "answer": "has"},
+        {"text": "She _____ tennis.", "answer": "plays"},
+        {"text": "She _____ house magazines.", "answer": "reads"},
+        {"text": "She _____ at her laptop.", "answer": "works"},
+        {"text": "She _____ a lot of pictures of New York.", "answer": "has"},
+        {"text": "She _____ New York.", "answer": "loves"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "6. Make the sentences negative",
+      "instructions": "Rewrite the sentences in the negative.",
+      "questions": [
+        {"text": "She plays football.", "answer": "She doesn't play football."},
+        {"text": "She reads car magazines.", "answer": "She doesn't read car magazines."},
+        {"text": "She drives to work.", "answer": "She doesn't drive to work."},
+        {"text": "She likes tomatoes.", "answer": "She doesn't like tomatoes."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "7. Complete the conversation",
+      "instructions": "Complete the conversation between Liesel and George.",
+      "questions": [
+        {"text": "G: Hi! _____ your new neighbour!", "answer": "I'm"},
+        {"text": "L: Hi! _____ your name George?", "answer": "Is"},
+        {"text": "G: Yes, it _____. How _____ you know my name?", "answer": "is; do"},
+        {"text": "L: I work with your brother. My name _____ Liesel. How _____ you?", "answer": "is; are"},
+        {"text": "G: Very well. Wait a minute! We _____ at the same gym!", "answer": "are"},
+        {"text": "L: Yes, we _____. _____ your brother go to the gym?", "answer": "do; Does"},
+        {"text": "G: Yes, he _____, but he doesn't do a lot.", "answer": "does"},
+        {"text": "G: Thank you. I _____ very hungry!", "answer": "am"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "8. Pronunciation",
+      "instructions": "Classify the verbs according to the final sound.",
+      "questions": [
+        {"text": "/ɪz/", "options": ["goes, watches, teaches"], "answer": 0},
+        {"text": "/s/", "options": ["gets, eats, works, cooks, likes"], "answer": 0},
+        {"text": "/z/", "options": ["lives, plays, reads, listens"], "answer": 0}
+      ]
+    }
+  ]
+}
