@@ -1,0 +1,78 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 1 – Adjectives",
+      "instructions": "Match the adjectives with the emojis by choosing the correct expression.",
+      "questions": [
+        {
+          "question": "1. One smiling face",
+          "options": ["good", "awful", "fantastic", "really good", "OK", "bad"],
+          "answer": 0
+        },
+        {
+          "question": "2. Two smiling faces (example)",
+          "options": ["good", "awful", "fantastic", "really good", "OK", "bad"],
+          "answer": 3
+        },
+        {
+          "question": "3. Three smiling faces",
+          "options": ["good", "awful", "fantastic", "really good", "OK", "bad"],
+          "answer": 2
+        },
+        {
+          "question": "4. Neutral face",
+          "options": ["good", "awful", "fantastic", "really good", "OK", "bad"],
+          "answer": 4
+        },
+        {
+          "question": "5. One sad face (example)",
+          "options": ["good", "awful", "fantastic", "really good", "OK", "bad"],
+          "answer": 5
+        },
+        {
+          "question": "6. Two very sad faces",
+          "options": ["good", "awful", "fantastic", "really good", "OK", "bad"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 2 – Adjectives in Context",
+      "instructions": "Read about the people and choose the correct adjectives.",
+      "questions": [
+        {
+          "question": "1. The weather in Bangkok is very hot and the holiday is really good / bad.",
+          "options": ["good", "bad"],
+          "answer": 0
+        },
+        {
+          "question": "2. The Grand Palace is a fantastic / awful building.",
+          "options": ["fantastic", "awful"],
+          "answer": 0
+        },
+        {
+          "question": "3. The weather in Rio de Janeiro is very good / awful.",
+          "options": ["very good", "awful"],
+          "answer": 0
+        },
+        {
+          "question": "4. The views over Rio de Janeiro are amazing / really bad.",
+          "options": ["amazing", "really bad"],
+          "answer": 0
+        },
+        {
+          "question": "5. The weather in London is bad / good.",
+          "options": ["bad", "good"],
+          "answer": 0
+        },
+        {
+          "question": "6. The food is delicious, really good / bad.",
+          "options": ["really good", "bad"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
