@@ -1,0 +1,35 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Adjective and noun crossword",
+      "instructions": "Complete the crossword using the clues.",
+      "questions": [
+        {"text": "Across 4 — A _____ car (not slow).", "answer": "fast"},
+        {"text": "Across 5 — A _____ street (not quiet).", "answer": "busy"},
+        {"text": "Across 7 — A _____ meal.", "answer": "delicious"},
+        {"text": "Across 8 — _____ weather.", "answer": "warm"},
+        {"text": "Across 10 — A _____ man (not old).", "answer": "young"},
+        {"text": "Across 11 — A _____ sport (like motor racing).", "answer": "dangerous"},
+        {"text": "Down 1 — An _____ book.", "answer": "interesting"},
+        {"text": "Down 2 — A _____ building.", "answer": "tall"},
+        {"text": "Down 3 — An _____ film.", "answer": "exciting"},
+        {"text": "Down 5 — A _____ lesson.", "answer": "boring"},
+        {"text": "Down 6 — A _____ story.", "answer": "funny"},
+        {"text": "Down 9 — A _____ morning.", "answer": "sunny"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Everyday problems",
+      "instructions": "Complete the dialogues with phrases from the box.",
+      "questions": [
+        {"text": "I _____! Use this remote control.", "answer": "can't turn on the TV"},
+        {"text": "I _____! Let me see. I'm really good at maths.", "answer": "don't understand what to do"},
+        {"text": "Argh! _____! I know. It broke yesterday.", "answer": "The washing machine doesn't work"},
+        {"text": "Excuse me! _____? Go straight down here and turn left.", "answer": "I can't find my passport"},
+        {"text": "Oh no! _____! Calm down! It's in your pocket.", "answer": "I'm lost"}
+      ]
+    }
+  ]
+}
