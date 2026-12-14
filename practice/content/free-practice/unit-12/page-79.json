@@ -1,0 +1,63 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Food pronunciation",
+      "instructions": "Match each word with its pronunciation group.",
+      "pairs": [
+        {"left": "Egg", "right": "/e/"},
+        {"left": "Bread", "right": "/e/"},
+        {"left": "Meal", "right": "/iː/"},
+        {"left": "Fruit", "right": "/uː/"},
+        {"left": "Breakfast", "right": "/e/"},
+        {"left": "Tea", "right": "/iː/"},
+        {"left": "Chips", "right": "/ɪ/"},
+        {"left": "Biscuit", "right": "/ɪ/"},
+        {"left": "Pizza", "right": "/iː/"},
+        {"left": "Milk", "right": "/ɪ/"},
+        {"left": "Soup", "right": "/uː/"},
+        {"left": "Cheese", "right": "/iː/"},
+        {"left": "Pepper", "right": "/e/"},
+        {"left": "Chicken", "right": "/ɪ/"},
+        {"left": "Crisps", "right": "/ɪ/"},
+        {"left": "Fish", "right": "/ɪ/"},
+        {"left": "Juice", "right": "/uː/"},
+        {"left": "Food", "right": "/uː/"},
+        {"left": "Meat", "right": "/iː/"}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Words that rhyme",
+      "instructions": "Match the words that rhyme.",
+      "pairs": [
+        {"left": "Chip", "right": "Ship"},
+        {"left": "Cheap", "right": "Sleep"},
+        {"left": "Steak", "right": "Make"},
+        {"left": "Soup", "right": "Group"},
+        {"left": "Food", "right": "Would"},
+        {"left": "Cheese", "right": "Please"},
+        {"left": "Good", "right": "Could"},
+        {"left": "Pie", "right": "My"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Food crossword",
+      "instructions": "Complete the crossword using the pictures.",
+      "questions": [
+        {"text": "Across 5 — A dairy product.", "answer": "steak"},
+        {"text": "Across 6 — A bird often eaten as food.", "answer": "chicken"},
+        {"text": "Across 7 — A sweet baked dessert.", "answer": "cake"},
+        {"text": "Across 8 — A type of bread.", "answer": "toast"},
+        {"text": "Across 10 — A drink.", "answer": "water"},
+        {"text": "Across 11 — Food served with vegetables.", "answer": "sausages"},
+        {"text": "Down 1 — A dish with pasta.", "answer": "spaghetti"},
+        {"text": "Down 2 — Vegetables.", "answer": "vegetables"},
+        {"text": "Down 3 — A bowl of food eaten with chopsticks.", "answer": "noodles"},
+        {"text": "Down 4 — Sliced bread.", "answer": "bread"},
+        {"text": "Down 9 — A dish with rice.", "answer": "rice"}
+      ]
+    }
+  ]
+}
