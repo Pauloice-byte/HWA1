@@ -16,15 +16,16 @@
 
     const params = new URLSearchParams(window.location.search);
 
-    const bookParam = params.get("book");
+  const bookParam = params.get("book");
+const mode = params.get("mode");
 
-    const book = (
-        bookParam === "activity" ||
-        bookParam === "activity-book"
-    ) ? "activity" : "student";
+const book = (
+    bookParam === "activity" ||
+    bookParam === "activity-book"
+) ? "activity" : "student";
 
-    const unit = Number(params.get("unit")) || 1;
-    const page = Number(params.get("page")) || 1;
+const unit = Number(params.get("unit")) || 1;
+const page = Number(params.get("page")) || 1;
 
 
     /* =========================================
@@ -960,9 +961,21 @@
        INITIALIZATION
     ========================================= */
 
-    updateLabels();
+  updateLabels();
+
+if (mode === "free") {
+
+    showFreePractice();
+
+} else if (mode === "interactive") {
+
+    showInteractivePage();
+
+} else {
 
     showHome();
+
+}
 
 })();
 
