@@ -1,0 +1,163 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 6 – She's from Paris",
+      "instructions": "Read the information about Nadine and Hans. Underline the correct answer.",
+      "questions": [
+        {
+          "question": "1. She's from Prague / Paris.",
+          "options": ["Prague", "Paris"],
+          "answer": 1
+        },
+        {
+          "question": "2. Nadine is a teacher / doctor.",
+          "options": ["teacher", "doctor"],
+          "answer": 0
+        },
+        {
+          "question": "3. Her school / hospital is in the centre of town.",
+          "options": ["school", "hospital"],
+          "answer": 0
+        },
+        {
+          "question": "4. Her students are from Germany / the United States.",
+          "options": ["Germany", "the United States"],
+          "answer": 0
+        },
+        {
+          "question": "5. Hans is from Bern / Berlin.",
+          "options": ["Bern", "Berlin"],
+          "answer": 1
+        },
+        {
+          "question": "6. He's a doctor / teacher.",
+          "options": ["doctor", "teacher"],
+          "answer": 1
+        },
+        {
+          "question": "7. His school / hospital is in the centre of town.",
+          "options": ["school", "hospital"],
+          "answer": 0
+        },
+        {
+          "question": "8. The building is awful / fantastic.",
+          "options": ["awful", "fantastic"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 7 – He's or She's",
+      "instructions": "Choose the correct word.",
+      "questions": [
+        {
+          "question": "1. ___ a teacher.",
+          "options": ["He's", "She's"],
+          "answer": 1
+        },
+        {
+          "question": "2. ___ a doctor.",
+          "options": ["She's", "He's"],
+          "answer": 1
+        },
+        {
+          "question": "3. ___ name's Hans.",
+          "options": ["His", "Her"],
+          "answer": 0
+        },
+        {
+          "question": "4. ___ name's Nadine.",
+          "options": ["His", "Her"],
+          "answer": 1
+        },
+        {
+          "question": "5. ___ from France.",
+          "options": ["She's", "He's"],
+          "answer": 0
+        },
+        {
+          "question": "6. ___ students are from the US.",
+          "options": ["Her", "His"],
+          "answer": 1
+        },
+        {
+          "question": "7. ___ married.",
+          "options": ["His", "She's"],
+          "answer": 1
+        },
+        {
+          "question": "8. ___ from Berlin.",
+          "options": ["His", "He's"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Exercise 8 – Questions and Answers",
+      "instructions": "Match each question in A with the correct answer in B.",
+      "pairs": [
+        {
+          "left": "1. What's his name?",
+          "right": "His name's Omar."
+        },
+        {
+          "left": "2. Where's she from?",
+          "right": "She's from Brazil."
+        },
+        {
+          "left": "3. How are you?",
+          "right": "I'm fine, thank you."
+        },
+        {
+          "left": "4. Are you from Turkey?",
+          "right": "Yes, I am. I'm from Istanbul."
+        },
+        {
+          "left": "5. What's this in English?",
+          "right": "It's a book."
+        },
+        {
+          "left": "6. Where's Big Ben?",
+          "right": "It's in London."
+        }
+      ],
+      "answer": [
+        "His name's Omar.",
+        "She's from Brazil.",
+        "I'm fine, thank you.",
+        "Yes, I am. I'm from Istanbul.",
+        "It's a book.",
+        "It's in London."
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Exercise 9 – Complete the Conversation",
+      "instructions": "Complete the conversation using the correct expressions.",
+      "questions": [
+        {
+          "text": "C: Hello! What's your name?\nF: {{blank}} name's Felipe.\nC: Hi, Felipe. {{blank}} Chen.\nF: {{blank}}, Chen.\nC: {{blank}} are you?\nF: I'm {{blank}}, thanks.\nC: Where {{blank}} you from?\nF: {{blank}} from Buenos Aires.\nC: Oh! Is that in Brazil?\nF: No! {{blank}} in Argentina, of course!\nC: Oops! Oh, yes! Of course! {{blank}} from Beijing in China.\nC: The girl over there! What's {{blank}} name?\nF: Oh! {{blank}} name's Minso.\nC: {{blank}} she from China, too?\nF: Yes, she's {{blank}} Beijing.\nC: Is she a friend?\nF: {{blank}} my sister.",
+          "answer": [
+            "My",
+            "I'm",
+            "Nice to meet you",
+            "How",
+            "fine",
+            "are",
+            "I'm",
+            "I'm",
+            "She's",
+            "her",
+            "Her",
+            "Is",
+            "from",
+            "She's"
+          ]
+        }
+      ]
+    }
+  ]
+}
