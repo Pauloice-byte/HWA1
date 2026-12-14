@@ -1,4 +1,4 @@
-```javascript
+
 /* =====================================================
    POLIGLOTA UNIVERSAL EXERCISE ENGINE
 
@@ -1846,4 +1846,4 @@ const ExerciseEngine = (() => {
 
 
 })();
-```
+
