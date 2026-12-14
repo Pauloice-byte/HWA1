@@ -1,0 +1,40 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "2. Complete the identity card",
+      "questions": [
+        {"text": "Surname", "answer": "Garcia"},
+        {"text": "First name", "answer": "Manuel"},
+        {"text": "Country", "answer": "Spain"},
+        {"text": "Address", "answer": "Santa Maria 45, 208012 Madrid"},
+        {"text": "Mobile number", "answer": "07775 28826630"},
+        {"text": "Job", "answer": "Businessman"},
+        {"text": "Age", "answer": "30"},
+        {"text": "Married", "answer": "No"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Write the questions",
+      "questions": [
+        {"text": "Answer: Garcia.", "answer": "What's his surname?"},
+        {"text": "Answer: Manuel.", "answer": "What's his first name?"},
+        {"text": "Answer: Spain.", "answer": "Where's he from?"},
+        {"text": "Answer: 30.", "answer": "How old is he?"},
+        {"text": "Answer: No, he isn't.", "answer": "Is he married?"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Correct the information",
+      "questions": [
+        {"text": "His surname is Martinez.", "answer": "His surname isn't Martinez. It's Garcia."},
+        {"text": "He's from England.", "answer": "He isn't from England. He's from Spain."},
+        {"text": "He's 29.", "answer": "He isn't 29. He's 30."},
+        {"text": "He's a teacher.", "answer": "He isn't a teacher. He's a businessman."},
+        {"text": "He's married.", "answer": "He isn't married. He's single."}
+      ]
+    }
+  ]
+}
