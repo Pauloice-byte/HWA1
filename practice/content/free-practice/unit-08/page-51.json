@@ -1,0 +1,57 @@
+{
+  "activities": [
+    {
+      "type": "true-false",
+      "title": "In the garden",
+      "instructions": "Look at the picture and decide if each sentence is true or false.",
+      "questions": [
+        {"text": "There are two boys playing football.", "answer": true},
+        {"text": "There's a PlayStation in the living room.", "answer": false},
+        {"text": "There's a table in the kitchen.", "answer": true},
+        {"text": "There are three lamps in the living room.", "answer": false},
+        {"text": "There's a coffee table in the living room.", "answer": true},
+        {"text": "There's a cooker in the kitchen.", "answer": true}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "There is and There are",
+      "instructions": "Complete the sentences with There's or There are.",
+      "questions": [
+        {"text": "_____ a table in the garden.", "answer": "There's"},
+        {"text": "_____ two women sitting at the table.", "answer": "There are"},
+        {"text": "_____ a cup of tea on the table.", "answer": "There's"},
+        {"text": "_____ a dog in the garden.", "answer": "There's"},
+        {"text": "_____ two people cooking in the kitchen.", "answer": "There are"},
+        {"text": "_____ a sofa in the living room.", "answer": "There's"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Negative sentences",
+      "instructions": "Make negative sentences with There isn't or There aren't.",
+      "questions": [
+        {"text": "_____ any posters on the walls.", "answer": "There aren't"},
+        {"text": "_____ a cat in the house.", "answer": "There isn't"},
+        {"text": "_____ any flowers in the garden.", "answer": "There aren't"},
+        {"text": "_____ a PlayStation in the living room.", "answer": "There isn't"},
+        {"text": "_____ any children in the house.", "answer": "There aren't"},
+        {"text": "_____ a desk in the living room.", "answer": "There isn't"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Complete the conversation",
+      "instructions": "Complete the conversation using There is, There are, Is there or Are there.",
+      "questions": [
+        {"text": "_____ two big bedrooms and a nice living room, too.", "answer": "There are"},
+        {"text": "_____ a garden?", "answer": "Is there"},
+        {"text": "No, _____, but _____ a big balcony.", "answer": "there isn't; there's"},
+        {"text": "_____ two bathrooms?", "answer": "Are there"},
+        {"text": "Yes, _____. There's a big bathroom upstairs and a small bathroom downstairs.", "answer": "there are"},
+        {"text": "_____ a bath in the small one, but _____ a new shower.", "answer": "there isn't; there's"},
+        {"text": "_____ a nice kitchen?", "answer": "Is there"}
+      ]
+    }
+  ]
+}
