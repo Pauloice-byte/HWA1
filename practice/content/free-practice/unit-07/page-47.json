@@ -1,0 +1,45 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Adjectives",
+      "instructions": "Choose the correct adjective.",
+      "questions": [
+        {"text": "Sally is very old / happy. It's Saturday and she's at the park.", "options": ["old", "happy"], "answer": 1},
+        {"text": "The weather is lovely / terrible. It's summer and it's cold / hot.", "options": ["lovely", "terrible"], "answer": 0},
+        {"text": "The park is very big / awful.", "options": ["big", "awful"], "answer": 0},
+        {"text": "A lot of people have awful / delicious picnics.", "options": ["awful", "delicious"], "answer": 1},
+        {"text": "The flowers are beautiful / horrible.", "options": ["beautiful", "horrible"], "answer": 0},
+        {"text": "How much is a chocolate ice cream? It's small / cheap.", "options": ["small", "cheap"], "answer": 1},
+        {"text": "Sally and her friends love the park. It's horrible / wonderful.", "options": ["horrible", "wonderful"], "answer": 1}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Sad Sam",
+      "instructions": "Choose the correct adjective to complete the text.",
+      "questions": [
+        {"text": "It's Monday morning and it's time for work. The weather is big / awful.", "options": ["big", "awful"], "answer": 1},
+        {"text": "It's winter and it's wet / hot outside.", "options": ["wet", "hot"], "answer": 0},
+        {"text": "Sam feels great / horrible. He's tired.", "options": ["great", "horrible"], "answer": 1},
+        {"text": "His apartment is very interesting / new because it is 100 years old.", "options": ["interesting", "new"], "answer": 0},
+        {"text": "The heating isn't very good, so it's very hot / cold in winter.", "options": ["hot", "cold"], "answer": 1},
+        {"text": "The apartment is £2,500 a month, so it's very dirty / expensive.", "options": ["dirty", "expensive"], "answer": 1},
+        {"text": "There is only one bedroom, so the apartment is very big / small.", "options": ["big", "small"], "answer": 1},
+        {"text": "Poor Sam. This is why he isn't happy / beautiful.", "options": ["happy", "beautiful"], "answer": 0}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Complete the sentences",
+      "instructions": "Use adjectives from the page.",
+      "questions": [
+        {"text": "The opposite of happy is _____.", "answer": "sad"},
+        {"text": "The opposite of big is _____.", "answer": "small"},
+        {"text": "The opposite of hot is _____.", "answer": "cold"},
+        {"text": "The opposite of cheap is _____.", "answer": "expensive"},
+        {"text": "The opposite of beautiful is _____.", "answer": "horrible"}
+      ]
+    }
+  ]
+}
