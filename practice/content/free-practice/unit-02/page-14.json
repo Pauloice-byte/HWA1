@@ -1,0 +1,135 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Exercise 1 – He, She, His and Her",
+      "instructions": "Match the words and names with the correct pronouns.",
+      "pairs": [
+        { "left": "Maria", "right": "She" },
+        { "left": "Pedro", "right": "He" },
+        { "left": "Tom", "right": "He" },
+        { "left": "Melinda", "right": "She" },
+        { "left": "A boy's name", "right": "His" },
+        { "left": "A girl's name", "right": "Her" }
+      ],
+      "answer": [
+        "She",
+        "He",
+        "He",
+        "She",
+        "His",
+        "Her"
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Exercise 2 – His or Her",
+      "instructions": "Complete the sentences with His or Her.",
+      "questions": [
+        {
+          "text": "{{blank}} name's Raimundo.",
+          "answer": ["His"]
+        },
+        {
+          "text": "{{blank}} name's Mia.",
+          "answer": ["Her"]
+        },
+        {
+          "text": "{{blank}} name's Noa.",
+          "answer": ["Her"]
+        },
+        {
+          "text": "{{blank}} name's Chang.",
+          "answer": ["His"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Exercise 3 – She's or He's",
+      "instructions": "Complete the sentences with She's or He's.",
+      "questions": [
+        {
+          "text": "She's Julie. (example)\n{{blank}} Ivan.",
+          "answer": ["He's"]
+        },
+        {
+          "text": "{{blank}} Chiara.",
+          "answer": ["She's"]
+        },
+        {
+          "text": "{{blank}} Omar.",
+          "answer": ["He's"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Exercise 4 – Introducing People",
+      "instructions": "Complete the sentences with She's, He's, Her or His.",
+      "questions": [
+        {
+          "text": "{{blank}} name's Raimundo. {{blank}} from Brazil.",
+          "answer": ["His", "He's"]
+        },
+        {
+          "text": "{{blank}} name's Mia. {{blank}} from Australia.",
+          "answer": ["Her", "She's"]
+        },
+        {
+          "text": "{{blank}} name's Noa. {{blank}} from Spain.",
+          "answer": ["Her", "She's"]
+        },
+        {
+          "text": "{{blank}} name's Chang. {{blank}} from China.",
+          "answer": ["His", "He's"]
+        },
+        {
+          "text": "{{blank}} name's Julie. {{blank}} from France.",
+          "answer": ["Her", "She's"]
+        },
+        {
+          "text": "{{blank}} name's Ivan. {{blank}} from Russia.",
+          "answer": ["His", "He's"]
+        },
+        {
+          "text": "{{blank}} name's Chiara. {{blank}} from Italy.",
+          "answer": ["Her", "She's"]
+        },
+        {
+          "text": "{{blank}} name's Omar. {{blank}} from Egypt.",
+          "answer": ["His", "He's"]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Exercise 5 – Questions and Answers",
+      "instructions": "Match each question in A with an answer in B.",
+      "pairs": [
+        {
+          "left": "What's her name?",
+          "right": "Her name's Noa."
+        },
+        {
+          "left": "Where's she from?",
+          "right": "She's from Spain."
+        },
+        {
+          "left": "What's his name?",
+          "right": "His name's Ivan."
+        },
+        {
+          "left": "Where's he from?",
+          "right": "He's from Russia."
+        }
+      ],
+      "answer": [
+        "Her name's Noa.",
+        "She's from Spain.",
+        "His name's Ivan.",
+        "He's from Russia."
+      ]
+    }
+  ]
+}
