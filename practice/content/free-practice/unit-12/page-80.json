@@ -1,0 +1,35 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "The world's best food?",
+      "instructions": "Read the article and choose the correct adjectives.",
+      "questions": [
+        {"text": "French food is delicious / terrible.", "options": ["delicious", "terrible"], "answer": 0},
+        {"text": "Many cities have awful / excellent restaurants.", "options": ["awful", "excellent"], "answer": 1},
+        {"text": "London has a good / bad reputation.", "options": ["good", "bad"], "answer": 0},
+        {"text": "New York is a very cosmopolitan / full city.", "options": ["cosmopolitan", "full"], "answer": 0},
+        {"text": "There are fabulous / terrible restaurants in New York.", "options": ["fabulous", "terrible"], "answer": 0},
+        {"text": "The writer enjoyed a delicious / cosmopolitan Chinese meal.", "options": ["delicious", "cosmopolitan"], "answer": 0},
+        {"text": "Tokyo restaurants serve very fresh / fresh food.", "options": ["very fresh", "fresh"], "answer": 0},
+        {"text": "Tokyo is one of my favourite / wonderful cities.", "options": ["favourite", "wonderful"], "answer": 0},
+        {"text": "Takeaway food is always popular / cheap but delicious.", "options": ["popular", "cheap"], "answer": 0},
+        {"text": "The fish is so amazing / awful!", "options": ["amazing", "awful"], "answer": 0},
+        {"text": "Food is a very clever / important part of life in Japan.", "options": ["clever", "important"], "answer": 1}
+      ]
+    },
+    {
+      "type": "true-false",
+      "title": "Read about food capitals",
+      "instructions": "Decide if the sentences are true or false according to the article.",
+      "questions": [
+        {"text": "London was the world's food capital city twenty years ago.", "answer": false},
+        {"text": "Many top chefs have restaurants in London.", "answer": true},
+        {"text": "The writer really enjoyed a Chinese meal in New York.", "answer": true},
+        {"text": "Tokyo is a great place to eat.", "answer": true},
+        {"text": "London is a boring place to cook.", "answer": false},
+        {"text": "The writer's favourite restaurant city is New York.", "answer": true}
+      ]
+    }
+  ]
+}
