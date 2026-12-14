@@ -1,0 +1,53 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Exercise 3 – This Is...",
+      "instructions": "Listen and complete the conversations.",
+      "questions": [
+        {
+          "text": "A: Peter, this is Bianca Banderas.\nP: Hello, Bianca, my name's Peter Johnson.\nB: Hello, Peter, nice to {{blank}} you.",
+          "answer": ["meet"]
+        },
+        {
+          "text": "B: Tara, {{blank}} Mack Bayer.\nT: Hello, Mack, {{blank}} to meet you.\nM: {{blank}} you.",
+          "answer": ["this is", "nice", "Nice to meet"]
+        },
+        {
+          "text": "B: Hello, Maisie. {{blank}} Bianca Banderas.\nM: Hello, {{blank}}. Maisie Kappas.\nB: {{blank}} you.\nM: And {{blank}}.",
+          "answer": ["this is", "Bianca", "Nice to meet", "you"]
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "title": "Exercise 4 – How Are You?",
+      "instructions": "Put the words in the correct order to make conversations.",
+      "questions": [
+        {
+          "items": [
+            "Hi, Ben. How are you?",
+            "Fine, thanks, Ella. And you?",
+            "OK, I'm fine, thank you."
+          ],
+          "answer": [1, 2, 3]
+        },
+        {
+          "items": [
+            "Hello, Michael. How are you?",
+            "I'm very well, thanks. And you?"
+          ],
+          "answer": [1, 2]
+        },
+        {
+          "items": [
+            "Hi, Alice. How are you?",
+            "I'm fine, thank you, Robert. How are you?",
+            "Very well, thank you."
+          ],
+          "answer": [1, 2, 3]
+        }
+      ]
+    }
+  ]
+}
