@@ -1,0 +1,29 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Adverbs",
+      "instructions": "Complete Holly's sentences with words from the box: very well, really well, quite well, a little bit, at all, fluently.",
+      "questions": [
+        {"text": "I can speak French quite _____.", "answer": "well"},
+        {"text": "My parents can speak Russian _____.", "answer": "fluently"},
+        {"text": "I can play tennis _____. I won a big tournament last weekend!", "answer": "really well"},
+        {"text": "I can't sing _____. I have a terrible voice.", "answer": "at all"},
+        {"text": "My brother can play the guitar _____.", "answer": "very well"},
+        {"text": "But I can only play _____.", "answer": "a little bit"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Requests and offers",
+      "instructions": "Complete the conversations with suitable phrases.",
+      "questions": [
+        {"text": "Can I have a cappuccino, please? — _____?", "answer": "Sure! To have here or take away"},
+        {"text": "Can I _____? — Sure! To have here or take away.", "answer": "have a cappuccino"},
+        {"text": "Can you _____? — Sorry, Mum! We didn't know we were so loud.", "answer": "please be quiet, girls"},
+        {"text": "Can you _____? — Of course! Here we are.", "answer": "open the door for you"},
+        {"text": "Can you _____, please? — Yes, please. That's so kind of you.", "answer": "pass me the salt and pepper"}
+      ]
+    }
+  ]
+}
