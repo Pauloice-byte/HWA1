@@ -1,0 +1,40 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "A guide to Totnes",
+      "instructions": "Choose the correct answer according to the text.",
+      "questions": [
+        {"text": "The text is giving information for ...", "options": ["local people", "tourists", "school children"], "answer": 1}
+      ]
+    },
+    {
+      "type": "true-false",
+      "title": "Read about Totnes",
+      "instructions": "Decide if the sentences are true or false according to the guide.",
+      "questions": [
+        {"text": "The castle is 2,000 years old.", "answer": false},
+        {"text": "Totnes is by the River Dart.", "answer": true},
+        {"text": "There are ten trains a day from London.", "answer": false},
+        {"text": "It takes two hours to get from London to Totnes.", "answer": false},
+        {"text": "Totnes doesn't have a lot of hotels and B&Bs.", "answer": false},
+        {"text": "There are lots of different shops in Totnes.", "answer": true},
+        {"text": "There isn't a supermarket in Totnes.", "answer": false},
+        {"text": "There is one market a week.", "answer": false},
+        {"text": "There are no vegetarian restaurants.", "answer": false},
+        {"text": "There's a large cinema.", "answer": false}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Correct the false sentences",
+      "instructions": "Rewrite the false sentences with the correct information.",
+      "questions": [
+        {"text": "The castle is _____ years old.", "answer": "1,000"},
+        {"text": "There are _____ trains a day from London.", "answer": "24"},
+        {"text": "The journey from London takes _____ hours.", "answer": "three"},
+        {"text": "There is a market on _____ and _____.", "answer": "Friday; Saturday"}
+      ]
+    }
+  ]
+}
