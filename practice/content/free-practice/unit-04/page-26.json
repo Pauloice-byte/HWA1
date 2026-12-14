@@ -1,0 +1,59 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "1. Common verbs",
+      "instructions": "Choose the correct verb in each sentence.",
+      "questions": [
+        {"text": "Simon is married to Karen. They _____ two children, Lexie and Josh.", "options": ["have", "work"], "answer": 0},
+        {"text": "They _____ a nice house in London.", "options": ["like", "have"], "answer": 1},
+        {"text": "They _____ their house and they _____ living in London.", "options": ["love", "work"], "answer": 0},
+        {"text": "Simon _____ cycling.", "options": ["works", "likes"], "answer": 1},
+        {"text": "He _____ a lovely new bike.", "options": ["has", "have"], "answer": 0},
+        {"text": "Karen _____ driving.", "options": ["has", "likes"], "answer": 1},
+        {"text": "She _____ a Mini Cooper.", "options": ["has", "have"], "answer": 0},
+        {"text": "Karen also has a lot of books. She _____ reading.", "options": ["love", "loves"], "answer": 1},
+        {"text": "They _____ a dog called Rex.", "options": ["have", "has"], "answer": 0},
+        {"text": "Simon sometimes _____ at home.", "options": ["works", "work"], "answer": 0},
+        {"text": "Karen _____ a tablet.", "options": ["work", "has"], "answer": 1}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Complete the sentences",
+      "instructions": "Complete the sentences about Simon and his family.",
+      "questions": [
+        {"text": "Simon and Karen _____ in a house in south London.", "answer": "live"},
+        {"text": "Their house _____ big.", "answer": "is"},
+        {"text": "Simon's brother, Robert, _____ a house in the street.", "answer": "has"},
+        {"text": "Simon and Robert's children _____ to the same school.", "answer": "go"},
+        {"text": "Karen _____ four days a week.", "answer": "works"},
+        {"text": "Karen and Simon _____ their jobs.", "answer": "love"},
+        {"text": "They _____ rich but they are happy.", "answer": "aren't"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Questions about Simon",
+      "instructions": "Complete the questions.",
+      "questions": [
+        {"text": "What's _____ name? Karen.", "answer": "his wife's"},
+        {"text": "What's _____ name? Lexie.", "answer": "his daughter's"},
+        {"text": "What's _____ name? Robert.", "answer": "his brother's"},
+        {"text": "What's _____ name? Josh.", "answer": "his son's"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Complete the sentences",
+      "questions": [
+        {"text": "My wife's name is Karen.", "answer": "My wife's name is Karen."},
+        {"text": "My brother, Robert, _____ a house in our street.", "answer": "has"},
+        {"text": "Robert's children and _____ children are at the same school.", "answer": "our"},
+        {"text": "The _____ school is near our house.", "answer": "children's"},
+        {"text": "My _____ office is 20 miles from our house.", "answer": "wife's"},
+        {"text": "_____ both happy in our jobs.", "answer": "We're"}
+      ]
+    }
+  ]
+}
