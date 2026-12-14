@@ -2,89 +2,48 @@
   "activities": [
     {
       "type": "short-answer",
-      "title": "Exercise 1 – Numbers 11–30",
-      "instructions": "Write the numbers as words.",
+      "title": "1. Complete the chart",
       "questions": [
-        { "question": "1. 23", "answer": "twenty-three" },
-        { "question": "2. 11", "answer": "eleven" },
-        { "question": "3. 18", "answer": "eighteen" },
-        { "question": "4. 14", "answer": "fourteen" },
-        { "question": "5. 17", "answer": "seventeen" },
-        { "question": "6. 29", "answer": "twenty-nine" },
-        { "question": "7. 24", "answer": "twenty-four" },
-        { "question": "8. 27", "answer": "twenty-seven" }
+        {"text": "I am", "answer": "I'm"},
+        {"text": "You are", "answer": "You're"},
+        {"text": "He is", "answer": "He's"},
+        {"text": "She is", "answer": "She's"},
+        {"text": "It is", "answer": "It's"},
+        {"text": "They are", "answer": "They're"}
       ]
     },
     {
       "type": "short-answer",
-      "title": "Exercise 2 – Addition",
-      "instructions": "Write the answers to the sums as words.",
+      "title": "2. Complete the sentences",
       "questions": [
-        { "question": "1. 6 + 7", "answer": "thirteen" },
-        { "question": "2. 8 + 6", "answer": "fourteen" },
-        { "question": "3. 9 + 3", "answer": "twelve" },
-        { "question": "4. 4 + 12", "answer": "sixteen" },
-        { "question": "5. 11 + 4", "answer": "fifteen" },
-        { "question": "6. 18 + 5", "answer": "twenty-three" },
-        { "question": "7. 21 + 8", "answer": "twenty-nine" },
-        { "question": "8. 20 + 7", "answer": "twenty-seven" }
+        {"text": "How _____ you today?", "answer": "are"},
+        {"text": "I _____ very well, thanks.", "answer": "'m"},
+        {"text": "Where _____ you from?", "answer": "are"},
+        {"text": "I'm _____ Spain.", "answer": "from"},
+        {"text": "Where _____ Susan and Jack?", "answer": "are"},
+        {"text": "They _____ in Rio de Janeiro.", "answer": "'re"},
+        {"text": "_____ the weather good?", "answer": "Is"},
+        {"text": "Yes, it _____.", "answer": "is"}
       ]
     },
     {
       "type": "multiple-choice",
-      "title": "Exercise 3 – Listening: Numbers",
-      "instructions": "Listen and choose the number you hear.",
+      "title": "3. Choose the correct answer",
       "questions": [
-        {
-          "question": "1.",
-          "options": ["12", "15"],
-          "answer": 1
-        },
-        {
-          "question": "2.",
-          "options": ["10", "13"],
-          "answer": 0
-        },
-        {
-          "question": "3.",
-          "options": ["11", "14"],
-          "answer": 1
-        },
-        {
-          "question": "4.",
-          "options": ["7", "17"],
-          "answer": 1
-        },
-        {
-          "question": "5.",
-          "options": ["23", "21"],
-          "answer": 0
-        },
-        {
-          "question": "6.",
-          "options": ["12", "19"],
-          "answer": 1
-        },
-        {
-          "question": "7.",
-          "options": ["25", "27"],
-          "answer": 1
-        },
-        {
-          "question": "8.",
-          "options": ["11", "16"],
-          "answer": 1
-        },
-        {
-          "question": "9.",
-          "options": ["10", "20"],
-          "answer": 0
-        },
-        {
-          "question": "10.",
-          "options": ["20", "30"],
-          "answer": 0
-        }
+        {"text": "Where's Rosa from?", "options": ["She's from Spain.", "He's from Spain."], "answer": 0},
+        {"text": "Is that man from England?", "options": ["His from Australia.", "He's from Australia."], "answer": 1},
+        {"text": "How are you today?", "options": ["Fine, thanks. And you?", "Thank you. OK."], "answer": 0}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "4. Countries",
+      "instructions": "Choose the correct country.",
+      "questions": [
+        {"text": "Where's Istanbul?", "options": ["Japan", "Turkey", "Russia"], "answer": 1},
+        {"text": "Where's St Petersburg?", "options": ["Russia", "Scotland", "Turkey"], "answer": 0},
+        {"text": "Where's Cambridge?", "options": ["England", "Japan", "Brazil"], "answer": 0},
+        {"text": "Where's Tokyo?", "options": ["Japan", "Turkey", "Germany"], "answer": 0}
       ]
     }
   ]
