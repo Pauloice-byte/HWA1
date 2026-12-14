@@ -1,0 +1,38 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "6. Choose the correct answer",
+      "questions": [
+        {"text": "Shona and Gillian _____ sisters.", "options": ["is", "are"], "answer": 1},
+        {"text": "They _____ from Ireland.", "options": ["aren't", "isn't"], "answer": 0},
+        {"text": "We _____ good footballers.", "options": ["am", "are"], "answer": 1},
+        {"text": "No, _____ a doctor. I'm a nurse.", "options": ["I'm not", "I no"], "answer": 0},
+        {"text": "We _____ nervous.", "options": ["isn't", "aren't"], "answer": 1},
+        {"text": "Fiona _____ from Aberdeen.", "options": ["is no", "isn't"], "answer": 1}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "7. Positive and negative sentences",
+      "questions": [
+        {"text": "I / not / a teacher. I / a student.", "answer": "I'm not a teacher. I'm a student."},
+        {"text": "Shona / not / a doctor. She / a nurse.", "answer": "Shona isn't a doctor. She's a nurse."},
+        {"text": "We / not / from Ireland. We / from Scotland.", "answer": "We aren't from Ireland. We're from Scotland."},
+        {"text": "I / not married. I / single.", "answer": "I'm not married. I'm single."},
+        {"text": "Fiona and Kate / not / nurses. They / students.", "answer": "Fiona and Kate aren't nurses. They're students."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "8. Put the words in order",
+      "questions": [
+        {"text": "A from / Where / sisters / the / are", "answer": "Where are the sisters from?"},
+        {"text": "A from / Is / Ireland / Shona", "answer": "Is Shona from Ireland?"},
+        {"text": "A her / What's / job", "answer": "What's her job?"},
+        {"text": "A is / the / Where / final", "answer": "Where is the final?"},
+        {"text": "A they / Are / nervous", "answer": "Are they nervous?"}
+      ]
+    }
+  ]
+}
