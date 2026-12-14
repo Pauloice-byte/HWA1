@@ -1,0 +1,180 @@
+{
+  "activities": [
+    {
+      "type": "cloze",
+      "title": "Exercise 1 – Verb to Be",
+      "instructions": "Complete the chart with the short forms.",
+      "questions": [
+        {
+          "text": "I am → {{blank}}",
+          "answer": ["I'm"]
+        },
+        {
+          "text": "You are → {{blank}}",
+          "answer": ["You're"]
+        },
+        {
+          "text": "He is → {{blank}}",
+          "answer": ["He's"]
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Exercise 2 – Complete the Sentences",
+      "instructions": "Complete the sentences with the words and contractions from the box.",
+      "questions": [
+        {
+          "text": "{{blank}} Tommy.",
+          "answer": ["I'm"]
+        },
+        {
+          "text": "What {{blank}} your name?",
+          "answer": ["is"]
+        },
+        {
+          "text": "How {{blank}} you?",
+          "answer": ["are"]
+        },
+        {
+          "text": "My name {{blank}} Maria.",
+          "answer": ["is"]
+        },
+        {
+          "text": "I {{blank}} fine, thanks. And you?",
+          "answer": ["'m"]
+        },
+        {
+          "text": "It {{blank}} a book.",
+          "answer": ["'s"]
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 3 – Choose the Correct Answer",
+      "instructions": "Choose the correct word to complete each sentence.",
+      "questions": [
+        {
+          "question": "___ name's Carlos.",
+          "options": ["My", "I"],
+          "answer": 0
+        },
+        {
+          "question": "How are ___?",
+          "options": ["you", "your"],
+          "answer": 0
+        },
+        {
+          "question": "What's ___ name?",
+          "options": ["your", "you're"],
+          "answer": 0
+        },
+        {
+          "question": "___'m very well, thank you.",
+          "options": ["My", "I"],
+          "answer": 1
+        },
+        {
+          "question": "I'm fine, thanks. And ___?",
+          "options": ["you", "your"],
+          "answer": 0
+        },
+        {
+          "question": "What's ___ name?",
+          "options": ["your", "you"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 4 – Everyday Conversations",
+      "instructions": "Underline the correct response.",
+      "questions": [
+        {
+          "question": "A: Hello, Jane! B: ___",
+          "options": ["I'm very well.", "Hi, Ben!"],
+          "answer": 1
+        },
+        {
+          "question": "A: How are you, Jane? B: ___",
+          "options": ["I'm fine, thanks.", "Nice to meet you."],
+          "answer": 0
+        },
+        {
+          "question": "A: Nice to meet you. B: ___",
+          "options": ["I'm fine.", "And you."],
+          "answer": 1
+        },
+        {
+          "question": "A: Goodbye! B: ___",
+          "options": ["See you tomorrow!", "Thank you."],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Exercise 5 – Vocabulary",
+      "instructions": "Write the plural words represented by the pictures.",
+      "questions": [
+        {
+          "question": "1. Two laptops (example)",
+          "answer": "laptops"
+        },
+        {
+          "question": "2. Two apples",
+          "answer": "apples"
+        },
+        {
+          "question": "3. Two sandwiches",
+          "answer": "sandwiches"
+        },
+        {
+          "question": "4. Two watches",
+          "answer": "watches"
+        },
+        {
+          "question": "5. Two books",
+          "answer": "books"
+        },
+        {
+          "question": "6. Two buses",
+          "answer": "buses"
+        },
+        {
+          "question": "7. Two phones",
+          "answer": "phones"
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Exercise 6 – Punctuation",
+      "instructions": "Write capital letters where they are necessary.",
+      "questions": [
+        {
+          "question": "1. i'm peter. what's your name?",
+          "answer": "I'm Peter. What's your name?"
+        },
+        {
+          "question": "2. my name's anne.",
+          "answer": "My name's Anne."
+        },
+        {
+          "question": "3. what's this in english?",
+          "answer": "What's this in English?"
+        },
+        {
+          "question": "4. it's a computer.",
+          "answer": "It's a computer."
+        },
+        {
+          "question": "5. how are you, robert?",
+          "answer": "How are you, Robert?"
+        }
+      ]
+    }
+  ]
+}
