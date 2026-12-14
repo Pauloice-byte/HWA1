@@ -529,22 +529,22 @@ window.addEventListener("load", function() {
 <!-- SIDEBAR TOGGLE -->
 <button id="sidebar-toggle" aria-label="Hide sidebar">‹</button>
 
-<!-- SIDEBAR -->
-<nav class="control-bar">
+<!-- ORIGINAL SIDEBAR -->
+<div class="control-bar">
 
     <!-- HOME -->
-    <a href="#" id="home-btn" class="control-item">
-        <img src="images/control-panel-icons/home-icon.png" alt="Home" class="control-icon">
-        <span class="control-label">HOME</span>
+    <a href="#" id="home-btn">
+        <img src="images/control-panel-icons/home-icon.png"
+             alt="Home"
+             class="control-icon">
     </a>
 
     <!-- STUDENT BOOK -->
-    <div class="dropdown control-item">
+    <div class="dropdown">
+
         <img src="images/control-panel-icons/students-book-icon.png"
              alt="Students Book"
              class="control-icon dropdown-btn">
-
-        <span class="control-label">STUDENT BOOK</span>
 
         <div class="dropdown-content" id="students-book-dropdown">
             <a href="#" data-unit="1">Unit 1</a>
@@ -560,15 +560,15 @@ window.addEventListener("load", function() {
             <a href="#" data-unit="11">Unit 11</a>
             <a href="#" data-unit="12">Unit 12</a>
         </div>
+
     </div>
 
     <!-- ACTIVITY BOOK -->
-    <div class="dropdown control-item">
+    <div class="dropdown">
+
         <img src="images/control-panel-icons/activity-book-icon.png"
              alt="Activity Book"
              class="control-icon dropdown-btn">
-
-        <span class="control-label">ACTIVITY BOOK</span>
 
         <div class="dropdown-content" id="activity-book-dropdown">
             <a href="#" data-unit="1">Unit 1</a>
@@ -584,69 +584,77 @@ window.addEventListener("load", function() {
             <a href="#" data-unit="11">Unit 11</a>
             <a href="#" data-unit="12">Unit 12</a>
         </div>
+
     </div>
 
     <!-- AUDIOS -->
-    <a href="#" id="audio-btn" class="control-item">
-        <img src="images/control-panel-icons/audio-icon.png" alt="Audios" class="control-icon">
-        <span class="control-label">AUDIOS</span>
+    <a href="#" id="audio-btn">
+        <img src="images/control-panel-icons/audio-icon.png"
+             alt="Audios"
+             class="control-icon">
     </a>
 
     <!-- VIDEOS -->
-    <a href="#" id="video-sidebar-btn" class="control-item">
-        <img src="images/control-panel-icons/video-icon.png" alt="Videos" class="control-icon">
-        <span class="control-label">VIDEOS</span>
+    <a href="#" id="video-sidebar-btn">
+        <img src="images/control-panel-icons/video-icon.png"
+             alt="Videos"
+             class="control-icon">
     </a>
 
     <!-- EDIT -->
-    <a href="#" id="edit-btn" class="control-item">
-        <img src="images/control-panel-icons/edit-icon.png" alt="Edit" class="control-icon">
-        <span class="control-label">EDIT</span>
+    <a href="#" id="edit-btn">
+        <img src="images/control-panel-icons/edit-icon.png"
+             alt="Edit"
+             class="control-icon">
     </a>
 
     <!-- WHITEBOARD -->
-    <a href="#" id="whiteboard-btn" class="control-item">
-        <img src="images/control-panel-icons/whiteboard-icon.png" alt="Whiteboard" class="control-icon">
-        <span class="control-label">WHITEBOARD</span>
+    <a href="#" id="whiteboard-btn">
+        <img src="images/control-panel-icons/whiteboard-icon.png"
+             alt="Whiteboard"
+             class="control-icon">
+    </a>
+
+    <!-- CHALLENGES -->
+    <a href="#" id="games-btn">
+        <img src="images/control-panel-icons/games-icon.png"
+             alt="Challenges"
+             class="control-icon">
     </a>
 
     <!-- INTERACTIVE PRACTICE -->
-    <div class="sidebar-practice control-item">
+    <div class="dropdown" id="interactive-practice-sidebar">
 
-        <button type="button" id="interactive-practice-btn" class="sidebar-menu-btn">
-            <span class="practice-sidebar-icon">✎</span>
-            <span class="control-label">INTERACTIVE<br>PRACTICE</span>
-            <span class="sidebar-chevron">⌄</span>
-        </button>
+        <img src="images/control-panel-icons/interactive-practice-icon.png"
+             alt="Interactive Practice"
+             class="control-icon dropdown-btn">
 
-        <div id="interactive-practice-menu" class="sidebar-submenu">
+        <div class="dropdown-content" id="interactive-practice-menu">
 
-            <button type="button" id="sb-practice-btn">
-                <strong>SB</strong>
+            <a href="#" id="sb-practice-btn">
+                <img src="images/control-panel-icons/sb-icon.png"
+                     alt="SB">
                 <span>Student Book</span>
-            </button>
+            </a>
 
-            <button type="button" id="wb-practice-btn">
-                <strong>WB</strong>
+            <a href="#" id="wb-practice-btn">
+                <img src="images/control-panel-icons/wb-icon.png"
+                     alt="WB">
                 <span>Workbook</span>
-            </button>
+            </a>
 
         </div>
+
     </div>
 
-    <!-- CHALLENGES -->
-    <a href="#" id="games-btn" class="control-item">
-        <img src="images/control-panel-icons/games-icon.png" alt="Challenges" class="control-icon">
-        <span class="control-label">CHALLENGES</span>
+    <!-- SPEAKING -->
+    <a href="#" id="speaking-btn">
+        <img src="images/control-panel-icons/speaking-icon.png"
+             alt="Speaking"
+             class="control-icon">
     </a>
 
-    <!-- SPEAKING -->
-    <button type="button" id="speaking-btn" class="control-item speaking-sidebar-btn">
-        <span class="speaking-sidebar-icon">🎙</span>
-        <span class="control-label">SPEAKING</span>
-    </button>
-
-</nav>
+</div>
 <!-- Slide container -->
 <div class="slide-container">
     <div class="slide-wrapper">
