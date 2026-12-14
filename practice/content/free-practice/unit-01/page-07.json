@@ -1,53 +1,25 @@
 {
   "activities": [
     {
-      "type": "cloze",
-      "title": "Exercise 1 – Introductions",
-      "instructions": "Complete the conversations using the words from the box: my, I'm, name's.",
+      "type": "short-answer",
+      "title": "3. Complete the conversations",
+      "instructions": "Complete the conversations.",
       "questions": [
-        {
-          "text": "Hello, {{blank}} Mohamed.",
-          "answer": ["I'm"]
-        },
-        {
-          "text": "Hello, {{blank}} Jia.",
-          "answer": ["my name's"]
-        },
-        {
-          "text": "Hello, my {{blank}} Jim.",
-          "answer": ["name's"]
-        }
+        {"text": "Nice to _____ you.", "answer": "meet"},
+        {"text": "Tara, _____ Mack Bayer.", "answer": "this is"},
+        {"text": "Hello, _____ Bianca Banderas.", "answer": "I'm"},
+        {"text": "_____ to meet you.", "answer": "Nice"}
       ]
     },
     {
-      "type": "ordering",
-      "title": "Exercise 2 – What's Your Name?",
-      "instructions": "Reorder the words to complete the conversations.",
+      "type": "short-answer",
+      "title": "4. Put the words in order",
+      "instructions": "Reorder the words to make conversations.",
       "questions": [
-        {
-          "items": [
-            "I'm Alex.",
-            "What's your name?",
-            "Belle."
-          ],
-          "answer": [1, 2, 3]
-        },
-        {
-          "items": [
-            "My name's Kate.",
-            "What's your name?",
-            "Charlie."
-          ],
-          "answer": [1, 2, 3]
-        },
-        {
-          "items": [
-            "I'm Harry.",
-            "What's your name?",
-            "My name's Alfie."
-          ],
-          "answer": [1, 2, 3]
-        }
+        {"text": "are / How / you", "answer": "How are you?"},
+        {"text": "OK / I'm / you / thank", "answer": "I'm OK, thank you."},
+        {"text": "very / I'm / thanks / well", "answer": "I'm very well, thanks."},
+        {"text": "fine / you / I'm / thank", "answer": "I'm fine, thank you."}
       ]
     }
   ]
