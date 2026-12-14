@@ -1,0 +1,46 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "In a café",
+      "instructions": "Complete the conversation with the phrases from the box.",
+      "questions": [
+        {"text": "Can I have a cup of tea, please?", "answer": "have a cup of tea"},
+        {"text": "Sure. _____?", "answer": "Anything to eat"},
+        {"text": "Yes. Can I have a slice of _____?", "answer": "chocolate cake"},
+        {"text": "_____?", "answer": "How much is that"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "In a clothes shop",
+      "instructions": "Complete the conversation with the phrases from the box.",
+      "questions": [
+        {"text": "Do you have this T-shirt _____ in a small, please?", "answer": "over there"},
+        {"text": "Oh! Thank you. _____, please?", "answer": "Can I try it on"},
+        {"text": "_____ . The changing rooms are _____.", "answer": "Certainly; over there"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "At a railway station",
+      "instructions": "Complete the conversation with the phrases from the box.",
+      "questions": [
+        {"text": "Can I _____ to Manchester, please?", "answer": "have a ticket"},
+        {"text": "Do you want _____ or a return?", "answer": "a single"},
+        {"text": "That's £33.50, please. Can you _____?", "answer": "enter your PIN"},
+        {"text": "Sure. _____ . Thank you.", "answer": "Here you are"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Polite requests",
+      "instructions": "Choose the most appropriate expression.",
+      "questions": [
+        {"text": "You want to order a drink in a café.", "options": ["Can I have a cup of tea, please?", "Give me tea.", "I want tea now."], "answer": 0},
+        {"text": "You want to try on a T-shirt.", "options": ["Can I try it on, please?", "Where is my T-shirt?", "I try it."], "answer": 0},
+        {"text": "You want to buy a train ticket.", "options": ["Can I have a ticket to Manchester, please?", "I go Manchester.", "Give ticket."], "answer": 0}
+      ]
+    }
+  ]
+}
