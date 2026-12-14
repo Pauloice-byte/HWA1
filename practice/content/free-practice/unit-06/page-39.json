@@ -1,0 +1,60 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Questions and answers",
+      "instructions": "Complete the questions and answers about Liesel and George.",
+      "questions": [
+        {"text": "What time _____?", "answer": "do you get up"},
+        {"text": "I get up at _____.", "answer": "seven"},
+        {"text": "What _____ for breakfast?", "answer": "do you have"},
+        {"text": "How _____ to work?", "answer": "do you go"},
+        {"text": "What _____ in the evening?", "answer": "do you do"},
+        {"text": "I _____ TV.", "answer": "watch"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Complete the verbs",
+      "instructions": "Write the third-person singular form.",
+      "questions": [
+        {"text": "I get → He", "answer": "gets"},
+        {"text": "You go → She", "answer": "goes"},
+        {"text": "We have → He", "answer": "has"},
+        {"text": "I leave → She", "answer": "leaves"},
+        {"text": "We do → He", "answer": "does"},
+        {"text": "You watch → She", "answer": "watches"},
+        {"text": "They live → He", "answer": "lives"},
+        {"text": "I work → He", "answer": "works"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Liesel and George",
+      "instructions": "Complete the sentences using the Present Simple.",
+      "questions": [
+        {"text": "Liesel _____ at 7.00 and _____ a shower.", "answer": "gets up; has"},
+        {"text": "She _____ to work by bus.", "answer": "goes"},
+        {"text": "She _____ a sandwich and coffee for lunch.", "answer": "has"},
+        {"text": "She _____ work at 5.30.", "answer": "finishes"},
+        {"text": "In the evening, she _____ dinner at home with her family.", "answer": "has"},
+        {"text": "George _____ in an apartment in north London.", "answer": "lives"},
+        {"text": "He _____ bread and cheese for breakfast.", "answer": "has"},
+        {"text": "In the evening, he _____ TV.", "answer": "watches"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Put the words in order",
+      "instructions": "Make questions about Liesel and George.",
+      "questions": [
+        {"text": "time / Liesel / What / get up / does", "answer": "What time does Liesel get up?"},
+        {"text": "does / she / get / How / to / work", "answer": "How does she get to work?"},
+        {"text": "lunch / have / she / What / does / for", "answer": "What does she have for lunch?"},
+        {"text": "Where / George / live / does", "answer": "Where does George live?"},
+        {"text": "does / he / Where / work", "answer": "Where does he work?"},
+        {"text": "in / What / he / does / the / evening / do", "answer": "What does he do in the evening?"}
+      ]
+    }
+  ]
+}
