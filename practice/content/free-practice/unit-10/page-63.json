@@ -1,0 +1,38 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Bridget's week",
+      "instructions": "Read about Bridget's week and complete the questions.",
+      "questions": [
+        {"text": "What time _____ on Monday? She got up at 9 o'clock.", "answer": "did she get up"},
+        {"text": "What _____ on Monday evening? She stayed at home and watched TV.", "answer": "did she do"},
+        {"text": "What _____ online? She bought a new dress.", "answer": "did she buy"},
+        {"text": "Where _____ on Tuesday evening? She went to the cinema.", "answer": "did she go"},
+        {"text": "Who _____ on Wednesday evening? She saw her sister.", "answer": "did she see"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Past Simple questions and short answers",
+      "instructions": "Write questions and short answers about Bridget.",
+      "questions": [
+        {"text": "like / the / film — No, she didn't.", "answer": "Did she like the film? No, she didn't."},
+        {"text": "have / pizza / on / Wednesday — Yes, she did.", "answer": "Did she have pizza on Wednesday? Yes, she did."},
+        {"text": "go / to / bed / late / on / Thursday — No, she didn't.", "answer": "Did she go to bed late on Thursday? No, she didn't."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Negative sentences",
+      "instructions": "Put the words in the correct order to make negative sentences.",
+      "questions": [
+        {"text": "early / didn't / She / get up", "answer": "She didn't get up early."},
+        {"text": "didn't / any work / all week / do / She", "answer": "She didn't do any work all week."},
+        {"text": "film / the / like / didn't / She", "answer": "She didn't like the film."},
+        {"text": "She / work / didn't / Wednesday / on / go back / to", "answer": "She didn't go back to work on Wednesday."},
+        {"text": "Thursday / She / go / bed / didn't / late / on / to", "answer": "She didn't go to bed late on Thursday."}
+      ]
+    }
+  ]
+}
