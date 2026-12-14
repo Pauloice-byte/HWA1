@@ -1,0 +1,43 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Write the numbers",
+      "instructions": "Write the numbers in figures.",
+      "questions": [
+        {"text": "Twenty-nine", "answer": "29"},
+        {"text": "Fifteen", "answer": "15"},
+        {"text": "Forty-eight", "answer": "48"},
+        {"text": "Seventy-two", "answer": "72"},
+        {"text": "Thirty-five", "answer": "35"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Write the numbers as words",
+      "questions": [
+        {"text": "60", "answer": "sixty"},
+        {"text": "81", "answer": "eighty-one"},
+        {"text": "59", "answer": "fifty-nine"},
+        {"text": "90", "answer": "ninety"},
+        {"text": "100", "answer": "one hundred"}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "3. Match the prices and words",
+      "pairs": [
+        {"left": "£10", "right": "ten pounds"},
+        {"left": "£79", "right": "seventy-nine pounds"},
+        {"left": "£25.99", "right": "twenty-five pounds ninety-nine"},
+        {"left": "95p", "right": "ninety-five pence"},
+        {"left": "£4.50", "right": "four pounds fifty"},
+        {"left": "£32", "right": "thirty-two pounds"},
+        {"left": "£2.15", "right": "two pounds fifteen"},
+        {"left": "$65", "right": "sixty-five dollars"},
+        {"left": "£80", "right": "eighty pounds"},
+        {"left": "£1.20", "right": "one pound twenty"}
+      ]
+    }
+  ]
+}
