@@ -1,0 +1,32 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "5. Three celebrities",
+      "instructions": "Read the information about Jamie Oliver, Penélope Cruz and Calvin Harris.",
+      "questions": [
+        {"text": "Jamie Oliver is a _____ chef.", "answer": "British"},
+        {"text": "His wife's name is _____.", "answer": "Juliette"},
+        {"text": "Jamie has _____ children.", "answer": "five"},
+        {"text": "Penélope Cruz is _____.", "answer": "Spanish"},
+        {"text": "Her husband is _____.", "answer": "Javier Bardem"},
+        {"text": "Penélope has a sister called _____.", "answer": "Mónica"},
+        {"text": "Calvin Harris is a singer and songwriter from _____.", "answer": "Scotland"},
+        {"text": "Calvin has _____ million dollars.", "answer": "110.5"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "6. Read the text again",
+      "instructions": "Make true sentences about the people according to the text.",
+      "questions": [
+        {"text": "Jamie Oliver: He _____ poor.", "answer": "isn't"},
+        {"text": "Jamie Oliver: He _____ British.", "answer": "is"},
+        {"text": "Penélope Cruz: She _____ a musician.", "answer": "isn't"},
+        {"text": "Penélope Cruz: She _____ two children.", "answer": "has"},
+        {"text": "Calvin Harris: He _____ American.", "answer": "isn't"},
+        {"text": "Calvin Harris: He _____ a brother and a sister.", "answer": "has"}
+      ]
+    }
+  ]
+}
