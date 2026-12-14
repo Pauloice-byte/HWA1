@@ -1,0 +1,29 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "A Kenyan safari",
+      "instructions": "Read the text and answer the questions.",
+      "questions": [
+        {"text": "Where did Mark go on holiday?", "answer": "Kenya"},
+        {"text": "Who did he go with?", "answer": "His wife Anita, his brother Paul and Paul's wife Maria."},
+        {"text": "Did they all have a good time?", "answer": "Yes, they did."}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Complete the questions",
+      "instructions": "Complete the Past Simple questions using the information in the text.",
+      "questions": [
+        {"text": "Where _____ Mark and his family _____? — On a luxury campsite.", "answer": "did; stay"},
+        {"text": "What animals _____ they _____? — A lot of different animals.", "answer": "did; see"},
+        {"text": "When _____ they _____ a family of giraffes? — In the evening.", "answer": "did; see"},
+        {"text": "When _____ Paul and Maria _____ married? — One year ago.", "answer": "did; get"},
+        {"text": "Why _____ Paul and Maria _____ up in a hot-air balloon? — Because it was their wedding anniversary.", "answer": "did; go"},
+        {"text": "_____ they _____ the same food every night? — No, they had a lot of different things to eat.", "answer": "Did; have"},
+        {"text": "What _____ they _____ on the last night? — They went to a party.", "answer": "did; do"},
+        {"text": "_____ they _____ a good time in Kenya? — Yes, they did. They want to go back.", "answer": "Did; have"}
+      ]
+    }
+  ]
+}
