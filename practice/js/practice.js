@@ -1,9 +1,12 @@
+```javascript
 /* =====================================================
    POLIGLOTA PRACTICE ZONE
    FREE PRACTICE + INTERACTIVE PAGE NAVIGATION
 
-   Free Practice uses ExerciseEngine.
-   Interactive Page uses interactive.js.
+   Free Practice loads JSON files from:
+   content/free-practice/unit-XX/page-XX.json
+
+   Interactive Page continues using interactive.js.
 ===================================================== */
 
 (() => {
@@ -118,6 +121,8 @@
 
     let exerciseChecked = false;
 
+    let loadingRequest = 0;
+
 
     /* =========================================
        VIEW NAVIGATION
@@ -230,18 +235,16 @@
 
 
     /* =========================================
-       LOAD FREE PRACTICE DATA
+       LOAD FREE PRACTICE JSON
     ========================================= */
 
-    function loadFreePractice() {
+    async function loadFreePractice() {
 
         updateLabels();
 
-        const exerciseKey =
-            `${book}-${unit}-${page}`;
+        const requestId = ++loadingRequest;
 
-        freeActivities =
-            window.practiceData?.[exerciseKey] || [];
+        freeActivities = [];
 
         currentExerciseIndex = 0;
 
@@ -251,16 +254,218 @@
 
         closeResultsModal();
 
-        if (!Array.isArray(freeActivities) ||
-            freeActivities.length === 0) {
+        showLoadingState();
 
-            showEmptyState();
+        const unitFolder =
+            `unit-${String(unit).padStart(2, "0")}`;
 
-            return;
+        const pageFile =
+            `page-${String(page).padStart(2, "0")}.json`;
+
+        const contentPath =
+            `content/free-practice/${unitFolder}/${pageFile}`;
+
+        try {
+
+            const response = await fetch(contentPath, {
+                cache: "no-cache"
+            });
+
+            if (!response.ok) {
+
+                throw new Error(
+                    `Unable to load ${contentPath}. HTTP ${response.status}`
+                );
+
+            }
+
+            const data = await response.json();
+
+            // Ignore an older request if another load has started.
+            if (requestId !== loadingRequest) return;
+
+            if (!data || !Array.isArray(data.activities)) {
+
+                throw new Error(
+                    "Invalid JSON structure. Expected an activities array."
+                );
+
+            }
+
+            freeActivities = data.activities
+                .filter(activity =>
+                    activity &&
+                    typeof activity === "object"
+                )
+                .map(normalizeActivity);
+
+            if (freeActivities.length === 0) {
+
+                showEmptyState();
+
+                return;
+
+            }
+
+            renderCurrentExercise();
+
+        } catch (error) {
+
+            if (requestId !== loadingRequest) return;
+
+            console.error(
+                "POLIGLOTA FREE PRACTICE ERROR:",
+                error
+            );
+
+            showErrorState(error);
 
         }
 
-        renderCurrentExercise();
+    }
+
+
+    /* =========================================
+       NORMALIZE JSON STRUCTURES
+       Keep compatibility with ExerciseEngine.
+    ========================================= */
+
+    function normalizeActivity(activity) {
+
+        const normalized = {
+            ...activity
+        };
+
+        /*
+           Some generated activities store matching pairs
+           directly at activity level.
+        */
+
+        if (
+            normalized.type === "matching" &&
+            !Array.isArray(normalized.questions) &&
+            Array.isArray(normalized.pairs)
+        ) {
+
+            normalized.questions = [{
+                type: "matching",
+                question:
+                    normalized.instructions ||
+                    normalized.title ||
+                    "Match the items.",
+                pairs: normalized.pairs
+            }];
+
+        }
+
+        /*
+           Some generated table-cloze activities store
+           their rows directly at activity level.
+
+           Convert them into individual short-answer
+           questions if the engine cannot use that format.
+        */
+
+        if (
+            normalized.type === "table-cloze" &&
+            !Array.isArray(normalized.questions) &&
+            Array.isArray(normalized.rows)
+        ) {
+
+            normalized.questions = normalized.rows.map(
+                (row, index) => {
+
+                    if (Array.isArray(row)) {
+
+                        return {
+                            question:
+                                `Complete row ${index + 1}: ${row.slice(0, -1).join(" / ")}`,
+                            answer: row[row.length - 1]
+                        };
+
+                    }
+
+                    return {
+                        ...row,
+                        question:
+                            row.question ||
+                            row.text ||
+                            `Complete row ${index + 1}.`
+                    };
+
+                }
+            );
+
+            normalized.type = "short-answer";
+
+        }
+
+        /*
+           Support questions written with "text"
+           instead of "question".
+        */
+
+        if (Array.isArray(normalized.questions)) {
+
+            normalized.questions =
+                normalized.questions.map(question => {
+
+                    const normalizedQuestion = {
+                        ...question
+                    };
+
+                    if (
+                        !normalizedQuestion.question &&
+                        normalizedQuestion.text
+                    ) {
+
+                        normalizedQuestion.question =
+                            normalizedQuestion.text;
+
+                    }
+
+                    return normalizedQuestion;
+
+                });
+
+        }
+
+        return normalized;
+
+    }
+
+
+    /* =========================================
+       LOADING STATE
+    ========================================= */
+
+    function showLoadingState() {
+
+        exerciseContainer.innerHTML = `
+
+            <div class="practice-empty-state">
+
+                <div class="practice-empty-icon">
+                    ⏳
+                </div>
+
+                <h2>Loading Exercises...</h2>
+
+                <p>
+                    Please wait while your activities are loaded.
+                </p>
+
+            </div>
+
+        `;
+
+        updateNavigationDisplay(0, 0);
+
+        if (checkButton) {
+
+            checkButton.disabled = true;
+
+        }
 
     }
 
@@ -289,29 +494,69 @@
 
         `;
 
-        if (exerciseCounter) {
+        updateNavigationDisplay(0, 0);
 
-            exerciseCounter.textContent = "0 / 0";
+        if (checkButton) {
 
-        }
-
-        if (progressBar) {
-
-            progressBar.style.width = "0%";
+            checkButton.disabled = true;
 
         }
 
-        if (exerciseProgress) {
+    }
 
-            exerciseProgress.textContent = "0%";
+
+    /* =========================================
+       ERROR STATE
+    ========================================= */
+
+    function showErrorState(error) {
+
+        exerciseContainer.innerHTML = `
+
+            <div class="practice-empty-state">
+
+                <div class="practice-empty-icon">
+                    ⚠️
+                </div>
+
+                <h2>Unable to Load Exercises</h2>
+
+                <p>
+                    There was a problem loading this page.
+                    Please try again.
+                </p>
+
+                <button
+                    type="button"
+                    id="retry-load-practice"
+                    class="practice-button"
+                >
+                    Try Again
+                </button>
+
+            </div>
+
+        `;
+
+        updateNavigationDisplay(0, 0);
+
+        if (checkButton) {
+
+            checkButton.disabled = true;
 
         }
 
-        previousButton.disabled = true;
+        const retryButton =
+            document.getElementById("retry-load-practice");
 
-        nextButton.disabled = true;
+        if (retryButton) {
 
-        checkButton.disabled = true;
+            retryButton.addEventListener(
+                "click",
+                loadFreePractice
+            );
+
+        }
 
     }
 
@@ -333,13 +578,6 @@
 
         closeResultsModal();
 
-        /*
-           Render only the current activity.
-
-           ExerciseEngine handles all question types,
-           answer collection and feedback.
-        */
-
         ExerciseEngine.render(
             exerciseContainer,
             [activity]
@@ -349,9 +587,53 @@
 
         updateProgress();
 
-        checkButton.disabled = false;
+        if (checkButton) {
 
-        checkButton.textContent = "Check Answers";
+            checkButton.disabled = false;
+
+            checkButton.textContent = "Check Answers";
+
+        }
+
+    }
+
+
+    /* =========================================
+       NAVIGATION DISPLAY
+    ========================================= */
+
+    function updateNavigationDisplay(current, total) {
+
+        if (exerciseCounter) {
+
+            exerciseCounter.textContent =
+                `${current} / ${total}`;
+
+        }
+
+        if (progressBar) {
+
+            progressBar.style.width = "0%";
+
+        }
+
+        if (exerciseProgress) {
+
+            exerciseProgress.textContent = "0%";
+
+        }
+
+        if (previousButton) {
+
+            previousButton.disabled = true;
+
+        }
+
+        if (nextButton) {
+
+            nextButton.disabled = true;
+
+        }
 
     }
 
@@ -373,11 +655,19 @@
 
         }
 
-        previousButton.disabled =
-            currentExerciseIndex === 0;
+        if (previousButton) {
 
-        nextButton.disabled =
-            currentExerciseIndex === total - 1;
+            previousButton.disabled =
+                currentExerciseIndex === 0;
+
+        }
+
+        if (nextButton) {
+
+            nextButton.disabled =
+                currentExerciseIndex === total - 1;
+
+        }
 
     }
 
@@ -408,62 +698,77 @@
     }
 
 
-    previousButton.addEventListener("click", () => {
+    if (previousButton) {
 
-        if (currentExerciseIndex > 0) {
+        previousButton.addEventListener("click", () => {
 
-            currentExerciseIndex--;
+            if (currentExerciseIndex > 0) {
 
-            renderCurrentExercise();
+                currentExerciseIndex--;
 
-        }
+                renderCurrentExercise();
 
-    });
+            }
+
+        });
+
+    }
 
 
-    nextButton.addEventListener("click", () => {
+    if (nextButton) {
 
-        if (
-            currentExerciseIndex <
-            freeActivities.length - 1
-        ) {
+        nextButton.addEventListener("click", () => {
 
-            currentExerciseIndex++;
+            if (
+                currentExerciseIndex <
+                freeActivities.length - 1
+            ) {
 
-            renderCurrentExercise();
+                currentExerciseIndex++;
 
-        }
+                renderCurrentExercise();
 
-    });
+            }
+
+        });
+
+    }
 
 
     /* =========================================
        CHECK ANSWERS
     ========================================= */
 
-    checkButton.addEventListener("click", () => {
+    if (checkButton) {
 
-        if (exerciseChecked) return;
+        checkButton.addEventListener("click", () => {
 
-        const activity =
-            freeActivities[currentExerciseIndex];
+            if (
+                exerciseChecked ||
+                !freeActivities.length
+            ) return;
 
-        const result = ExerciseEngine.checkAll(
-            exerciseContainer,
-            [activity]
-        );
+            const activity =
+                freeActivities[currentExerciseIndex];
 
-        currentResults = result;
+            const result = ExerciseEngine.checkAll(
+                exerciseContainer,
+                [activity]
+            );
 
-        exerciseChecked = true;
+            currentResults = result;
 
-        checkButton.textContent = "Answers Checked";
+            exerciseChecked = true;
 
-        checkButton.disabled = true;
+            checkButton.textContent = "Answers Checked";
 
-        showResults(result);
+            checkButton.disabled = true;
 
-    });
+            showResults(result);
+
+        });
+
+    }
 
 
     /* =========================================
@@ -472,13 +777,13 @@
 
     function showResults(result) {
 
-        if (!resultsModal) return;
+        if (!resultsModal || !result) return;
 
-        const correct = result.correct;
+        const correct = Number(result.correct) || 0;
 
-        const total = result.total;
+        const total = Number(result.total) || 0;
 
-        const incorrect = total - correct;
+        const incorrect = Math.max(0, total - correct);
 
         const percentage = total > 0
             ? Math.round((correct / total) * 100)
@@ -601,9 +906,13 @@
 
         currentResults = null;
 
-        checkButton.disabled = false;
+        if (checkButton) {
 
-        checkButton.textContent = "Check Answers";
+            checkButton.disabled = false;
+
+            checkButton.textContent = "Check Answers";
+
+        }
 
     }
 
@@ -657,3 +966,4 @@
     showHome();
 
 })();
+```
