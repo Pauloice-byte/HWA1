@@ -1,612 +1,659 @@
-/* =================================
-   PRACTICE ZONE NAVIGATION
-================================= */
-
-const practiceHome = document.getElementById("practice-home");
-
-const freePracticeView = document.getElementById("free-practice-view");
-
-const interactivePageView = document.getElementById("interactive-page-view");
-
-const practiceParams = new URLSearchParams(window.location.search);
-
-const currentInteractivePage = Number(practiceParams.get("page") || 0);
-
-
-/* RESTORE INTERACTIVE PAGE AFTER REFRESH */
-
-if (currentInteractivePage === 11) {
-
-    practiceHome.style.display = "none";
-    freePracticeView.style.display = "none";
-    interactivePageView.style.display = "block";
-
-}
-
-
-/* NAVIGATION */
-
-document.getElementById("free-practice-btn").addEventListener("click", () => {
-
-    practiceHome.style.display = "none";
-    interactivePageView.style.display = "none";
-    freePracticeView.style.display = "block";
-
-});
-
-
-document.getElementById("interactive-page-btn").addEventListener("click", () => {
-
-    practiceHome.style.display = "none";
-    freePracticeView.style.display = "none";
-    interactivePageView.style.display = "block";
-
-});
-
-
-document.getElementById("free-practice-back").addEventListener("click", () => {
-
-    freePracticeView.style.display = "none";
-    practiceHome.style.display = "block";
-
-});
-
-
-document.getElementById("interactive-page-back").addEventListener("click", () => {
-
-    interactivePageView.style.display = "none";
-    practiceHome.style.display = "block";
-
-});
 /* =====================================================
-   POLIGLOTA PRACTICE ENGINE
+   POLIGLOTA PRACTICE ZONE
+   FREE PRACTICE + INTERACTIVE PAGE NAVIGATION
+
+   Free Practice uses ExerciseEngine.
+   Interactive Page uses interactive.js.
 ===================================================== */
 
+(() => {
 
-// =====================================================
-// GET CURRENT PAGE INFORMATION
-// =====================================================
+    /* =========================================
+       URL PARAMETERS
+    ========================================= */
 
-const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams(window.location.search);
 
-const book = params.get("book");
+    const bookParam = params.get("book");
 
-const unit = params.get("unit");
+    const book = (
+        bookParam === "activity" ||
+        bookParam === "activity-book"
+    ) ? "activity" : "student";
 
-const page = params.get("page");
+    const unit = Number(params.get("unit")) || 1;
+    const page = Number(params.get("page")) || 1;
 
-const exerciseKey = `${book}-${unit}-${page}`;
 
+    /* =========================================
+       ELEMENTS
+    ========================================= */
 
-// =====================================================
-// ELEMENTS
-// =====================================================
+    const homeView = document.getElementById("practice-home");
 
-const exerciseContainer =
-    document.getElementById("exercise-container");
+    const freePracticeView =
+        document.getElementById("free-practice-view");
 
-const exerciseCounter =
-    document.getElementById("exercise-counter");
+    const interactiveView =
+        document.getElementById("interactive-page-view");
 
-const exerciseProgress =
-    document.getElementById("exercise-progress");
+    const freePracticeButton =
+        document.getElementById("free-practice-btn");
 
-const progressBar =
-    document.getElementById("progress-bar");
+    const interactivePageButton =
+        document.getElementById("interactive-page-btn");
 
-const previousBtn =
-    document.getElementById("previous-exercise");
+    const freePracticeBack =
+        document.getElementById("free-practice-back");
 
-const nextBtn =
-    document.getElementById("next-exercise");
+    const interactivePageBack =
+        document.getElementById("interactive-page-back");
 
-const checkBtn =
-    document.getElementById("check-answer");
+    const exerciseContainer =
+        document.getElementById("exercise-container");
 
+    const exerciseCounter =
+        document.getElementById("exercise-counter");
 
-// Main Practice Zone
-document.getElementById("unit-label").textContent =
-    `UNIT ${String(unit).padStart(2, "0")}`;
+    const progressBar =
+        document.getElementById("progress-bar");
 
-document.getElementById("page-label").textContent =
-    `PAGE ${page}`;
+    const exerciseProgress =
+        document.getElementById("exercise-progress");
 
+    const previousButton =
+        document.getElementById("previous-exercise");
 
-// Free Practice
-document.getElementById("free-unit-label").textContent =
-    `UNIT ${String(unit).padStart(2, "0")}`;
+    const nextButton =
+        document.getElementById("next-exercise");
 
-document.getElementById("free-page-label").textContent =
-    `PAGE ${page}`;
+    const checkButton =
+        document.getElementById("check-answer");
 
 
-// Interactive Page
-document.getElementById("interactive-unit-label").textContent =
-    `UNIT ${String(unit).padStart(2, "0")}`;
+    /* =========================================
+       RESULTS MODAL
+    ========================================= */
 
-document.getElementById("interactive-page-label").textContent =
-    `PAGE ${page}`;
+    const resultsModal =
+        document.getElementById("results-modal");
 
+    const resultsCloseButton =
+        document.getElementById("results-close-btn");
 
-// =====================================================
-// LOAD PAGE EXERCISES
-// =====================================================
+    const resultsRetryButton =
+        document.getElementById("results-retry-btn");
 
-const exercises = practiceData[exerciseKey] || [];
+    const resultsCloseAction =
+        document.getElementById("results-close-action");
 
-let currentExerciseIndex = 0;
+    const resultsIcon =
+        document.getElementById("results-icon");
 
-let selectedAnswer = null;
+    const resultsPercentage =
+        document.getElementById("results-percentage");
 
-let answeredExercises = new Set();
+    const resultsProgressBar =
+        document.getElementById("results-progress-bar");
 
+    const resultsCorrect =
+        document.getElementById("results-correct");
 
-// =====================================================
-// EMPTY STATE
-// =====================================================
+    const resultsIncorrect =
+        document.getElementById("results-incorrect");
 
-if (exercises.length === 0) {
+    const resultsMessage =
+        document.getElementById("results-message");
 
-    exerciseContainer.innerHTML = `
 
-        <div class="empty-state">
+    /* =========================================
+       STATE
+    ========================================= */
 
-            <h2>Practice Coming Soon</h2>
+    let freeActivities = [];
 
-            <p>
-                Interactive activities for this page
-                are currently being prepared.
-            </p>
+    let currentExerciseIndex = 0;
 
-        </div>
+    let currentResults = null;
 
-    `;
+    let exerciseChecked = false;
 
-    previousBtn.style.display = "none";
 
-    nextBtn.style.display = "none";
+    /* =========================================
+       VIEW NAVIGATION
+    ========================================= */
 
-    checkBtn.style.display = "none";
+    function showHome() {
 
-}
+        homeView.style.display = "block";
 
+        freePracticeView.style.display = "none";
 
-// =====================================================
-// LOAD EXERCISE
-// =====================================================
+        interactiveView.style.display = "none";
 
-function loadExercise() {
-
-    if (!exercises.length) return;
-
-    const exercise = exercises[currentExerciseIndex];
-
-    selectedAnswer = null;
-
-    const progress =
-
-        ((currentExerciseIndex + 1) / exercises.length) * 100;
-
-
-    exerciseCounter.textContent =
-
-        `Exercise ${currentExerciseIndex + 1} of ${exercises.length}`;
-
-
-    exerciseProgress.textContent =
-
-        `${Math.round(progress)}%`;
-
-
-    progressBar.style.width = `${progress}%`;
-
-
-    previousBtn.disabled = currentExerciseIndex === 0;
-
-    nextBtn.disabled =
-        currentExerciseIndex === exercises.length - 1;
-
-
-    exerciseContainer.innerHTML = `
-
-        <span class="exercise-type">
-
-            ${exercise.type.toUpperCase().replace("-", " ")}
-
-        </span>
-
-        <h2 class="exercise-title">
-
-            ${exercise.title}
-
-        </h2>
-
-        <p class="exercise-instructions">
-
-            ${exercise.instructions}
-
-        </p>
-
-        <div id="exercise-content"></div>
-
-        <div id="exercise-feedback"></div>
-
-    `;
-
-
-    const content = document.getElementById("exercise-content");
-
-
-    switch (exercise.type) {
-
-        case "audio":
-
-            renderAudio(exercise, content);
-
-            break;
-
-
-        case "cloze":
-
-            renderCloze(exercise, content);
-
-            break;
-
-
-        case "multiple-choice":
-
-            renderMultipleChoice(exercise, content);
-
-            break;
-
-
-        case "listen-choice":
-
-            renderListenChoice(exercise, content);
-
-            break;
-
-
-        default:
-
-            content.textContent =
-                "Unsupported exercise type.";
+        closeResultsModal();
 
     }
 
 
-    checkBtn.disabled = answeredExercises.has(currentExerciseIndex);
+    function showFreePractice() {
 
-}
+        homeView.style.display = "none";
 
+        freePracticeView.style.display = "block";
 
-// =====================================================
-// AUDIO EXERCISE
-// LISTEN AND TYPE
-// =====================================================
+        interactiveView.style.display = "none";
 
-function renderAudio(exercise, container) {
+        loadFreePractice();
 
-    container.innerHTML = `
+    }
 
-        <audio
-            class="exercise-audio"
-            controls
-            controlsList="nodownload"
-            src="${exercise.audio}"
-        ></audio>
 
-        <input
+    function showInteractivePage() {
 
-            type="text"
+        homeView.style.display = "none";
 
-            class="answer-input"
+        freePracticeView.style.display = "none";
 
-            id="audio-answer"
+        interactiveView.style.display = "block";
 
-            placeholder="Type your answer here..."
+    }
 
-            autocomplete="off"
 
-        >
+    if (freePracticeButton) {
 
-    `;
+        freePracticeButton.addEventListener(
+            "click",
+            showFreePractice
+        );
 
-}
+    }
 
 
-// =====================================================
-// CLOZE EXERCISE
-// =====================================================
+    if (interactivePageButton) {
 
-function renderCloze(exercise, container) {
+        interactivePageButton.addEventListener(
+            "click",
+            showInteractivePage
+        );
 
-    container.innerHTML = `
+    }
 
-        <div class="cloze-text">
 
-            ${exercise.sentence.replace(
+    if (freePracticeBack) {
 
-                "{{blank}}",
+        freePracticeBack.addEventListener(
+            "click",
+            showHome
+        );
 
-                `<input
-                    type="text"
-                    class="cloze-input"
-                    id="cloze-answer"
-                    placeholder="..."
-                    autocomplete="off"
-                >`
+    }
 
-            )}
 
-        </div>
+    if (interactivePageBack) {
 
-    `;
+        interactivePageBack.addEventListener(
+            "click",
+            showHome
+        );
 
-}
+    }
 
 
-// =====================================================
-// MULTIPLE CHOICE
-// =====================================================
+    /* =========================================
+       LABELS
+    ========================================= */
 
-function renderMultipleChoice(exercise, container) {
+    function updateLabels() {
 
-    container.innerHTML = `
+        const unitLabel =
+            document.getElementById("free-unit-label");
 
-        <div class="answer-options">
+        const pageLabel =
+            document.getElementById("free-page-label");
 
-            ${exercise.options.map((option, index) => `
+        if (unitLabel) {
 
-                <button
-
-                    class="answer-option"
-
-                    data-answer="${index}"
-
-                >
-
-                    ${option}
-
-                </button>
-
-            `).join("")}
-
-        </div>
-
-    `;
-
-
-    container.querySelectorAll(".answer-option").forEach(button => {
-
-        button.addEventListener("click", function() {
-
-            container.querySelectorAll(".answer-option").forEach(btn => {
-
-                btn.classList.remove("selected");
-
-            });
-
-            this.classList.add("selected");
-
-            selectedAnswer = Number(this.dataset.answer);
-
-        });
-
-    });
-
-}
-
-
-// =====================================================
-// LISTEN AND CHOOSE
-// =====================================================
-
-function renderListenChoice(exercise, container) {
-
-    container.innerHTML = `
-
-        <audio
-
-            class="exercise-audio"
-
-            controls
-
-            controlsList="nodownload"
-
-            src="${exercise.audio}"
-
-        ></audio>
-
-
-        <div class="answer-options">
-
-            ${exercise.options.map((option, index) => `
-
-                <button
-
-                    class="answer-option"
-
-                    data-answer="${index}"
-
-                >
-
-                    ${option}
-
-                </button>
-
-            `).join("")}
-
-        </div>
-
-    `;
-
-
-    container.querySelectorAll(".answer-option").forEach(button => {
-
-        button.addEventListener("click", function() {
-
-            container.querySelectorAll(".answer-option").forEach(btn => {
-
-                btn.classList.remove("selected");
-
-            });
-
-            this.classList.add("selected");
-
-            selectedAnswer = Number(this.dataset.answer);
-
-        });
-
-    });
-
-}
-
-
-// =====================================================
-// CHECK ANSWER
-// =====================================================
-
-checkBtn.addEventListener("click", function() {
-
-    if (!exercises.length) return;
-
-    if (answeredExercises.has(currentExerciseIndex)) return;
-
-    const exercise = exercises[currentExerciseIndex];
-
-    let correct = false;
-
-
-    switch (exercise.type) {
-
-        case "audio": {
-
-            const input = document.getElementById("audio-answer");
-
-            if (!input) return;
-
-            correct =
-
-                input.value.trim().toLowerCase() ===
-
-                exercise.answer.trim().toLowerCase();
-
-            break;
+            unitLabel.textContent =
+                `UNIT ${String(unit).padStart(2, "0")}`;
 
         }
 
+        if (pageLabel) {
 
-        case "cloze": {
-
-            const input = document.getElementById("cloze-answer");
-
-            if (!input) return;
-
-            correct =
-
-                input.value.trim().toLowerCase() ===
-
-                exercise.answer.trim().toLowerCase();
-
-            break;
+            pageLabel.textContent =
+                `PAGE ${String(page).padStart(2, "0")}`;
 
         }
 
+    }
 
-        case "multiple-choice":
 
-        case "listen-choice":
+    /* =========================================
+       LOAD FREE PRACTICE DATA
+    ========================================= */
 
-            correct = selectedAnswer === exercise.answer;
+    function loadFreePractice() {
 
-            break;
+        updateLabels();
+
+        const exerciseKey =
+            `${book}-${unit}-${page}`;
+
+        freeActivities =
+            window.practiceData?.[exerciseKey] || [];
+
+        currentExerciseIndex = 0;
+
+        exerciseChecked = false;
+
+        currentResults = null;
+
+        closeResultsModal();
+
+        if (!Array.isArray(freeActivities) ||
+            freeActivities.length === 0) {
+
+            showEmptyState();
+
+            return;
+
+        }
+
+        renderCurrentExercise();
 
     }
 
 
-    showFeedback(correct, exercise);
+    /* =========================================
+       EMPTY STATE
+    ========================================= */
 
-});
+    function showEmptyState() {
+
+        exerciseContainer.innerHTML = `
+
+            <div class="practice-empty-state">
+
+                <div class="practice-empty-icon">
+                    📘
+                </div>
+
+                <h2>Practice Coming Soon</h2>
+
+                <p>
+                    Exercises for this page will be available soon.
+                </p>
+
+            </div>
+
+        `;
+
+        if (exerciseCounter) {
+
+            exerciseCounter.textContent = "0 / 0";
+
+        }
+
+        if (progressBar) {
+
+            progressBar.style.width = "0%";
+
+        }
+
+        if (exerciseProgress) {
+
+            exerciseProgress.textContent = "0%";
+
+        }
+
+        previousButton.disabled = true;
+
+        nextButton.disabled = true;
+
+        checkButton.disabled = true;
+
+    }
 
 
-// =====================================================
-// FEEDBACK
-// =====================================================
+    /* =========================================
+       RENDER CURRENT EXERCISE
+    ========================================= */
 
-function showFeedback(correct, exercise) {
+    function renderCurrentExercise() {
 
-    const feedback =
+        if (!freeActivities.length) return;
 
-        document.getElementById("exercise-feedback");
+        const activity =
+            freeActivities[currentExerciseIndex];
 
+        exerciseChecked = false;
 
-    feedback.className = correct ? "correct" : "incorrect";
+        currentResults = null;
 
+        closeResultsModal();
 
-    if (correct) {
+        /*
+           Render only the current activity.
 
-        feedback.textContent =
+           ExerciseEngine handles all question types,
+           answer collection and feedback.
+        */
 
-            "✓ Excellent! Your answer is correct.";
+        ExerciseEngine.render(
+            exerciseContainer,
+            [activity]
+        );
 
-    } else {
+        updateExerciseNavigation();
 
-        feedback.textContent =
+        updateProgress();
 
-            `✗ Not quite. Correct answer: ${exercise.correctAnswer}`;
+        checkButton.disabled = false;
+
+        checkButton.textContent = "Check Answers";
 
     }
 
 
-    answeredExercises.add(currentExerciseIndex);
+    /* =========================================
+       NAVIGATION
+    ========================================= */
 
-    checkBtn.disabled = true;
+    function updateExerciseNavigation() {
 
-}
+        const total = freeActivities.length;
 
+        const current = currentExerciseIndex + 1;
 
-// =====================================================
-// NEXT EXERCISE
-// =====================================================
+        if (exerciseCounter) {
 
-nextBtn.addEventListener("click", function() {
+            exerciseCounter.textContent =
+                `${current} / ${total}`;
 
-    if (currentExerciseIndex < exercises.length - 1) {
+        }
 
-        currentExerciseIndex++;
+        previousButton.disabled =
+            currentExerciseIndex === 0;
 
-        loadExercise();
-
-    }
-
-});
-
-
-// =====================================================
-// PREVIOUS EXERCISE
-// =====================================================
-
-previousBtn.addEventListener("click", function() {
-
-    if (currentExerciseIndex > 0) {
-
-        currentExerciseIndex--;
-
-        loadExercise();
+        nextButton.disabled =
+            currentExerciseIndex === total - 1;
 
     }
 
-});
+
+    function updateProgress() {
+
+        const total = freeActivities.length;
+
+        if (!total) return;
+
+        const percentage =
+            ((currentExerciseIndex + 1) / total) * 100;
+
+        if (progressBar) {
+
+            progressBar.style.width =
+                `${percentage}%`;
+
+        }
+
+        if (exerciseProgress) {
+
+            exerciseProgress.textContent =
+                `${Math.round(percentage)}%`;
+
+        }
+
+    }
 
 
-// =====================================================
-// INITIALIZATION
-// =====================================================
+    previousButton.addEventListener("click", () => {
 
-if (exercises.length > 0) {
+        if (currentExerciseIndex > 0) {
 
-    loadExercise();
+            currentExerciseIndex--;
 
-}
+            renderCurrentExercise();
 
+        }
+
+    });
+
+
+    nextButton.addEventListener("click", () => {
+
+        if (
+            currentExerciseIndex <
+            freeActivities.length - 1
+        ) {
+
+            currentExerciseIndex++;
+
+            renderCurrentExercise();
+
+        }
+
+    });
+
+
+    /* =========================================
+       CHECK ANSWERS
+    ========================================= */
+
+    checkButton.addEventListener("click", () => {
+
+        if (exerciseChecked) return;
+
+        const activity =
+            freeActivities[currentExerciseIndex];
+
+        const result = ExerciseEngine.checkAll(
+            exerciseContainer,
+            [activity]
+        );
+
+        currentResults = result;
+
+        exerciseChecked = true;
+
+        checkButton.textContent = "Answers Checked";
+
+        checkButton.disabled = true;
+
+        showResults(result);
+
+    });
+
+
+    /* =========================================
+       RESULTS
+    ========================================= */
+
+    function showResults(result) {
+
+        if (!resultsModal) return;
+
+        const correct = result.correct;
+
+        const total = result.total;
+
+        const incorrect = total - correct;
+
+        const percentage = total > 0
+            ? Math.round((correct / total) * 100)
+            : 0;
+
+        if (resultsIcon) {
+
+            resultsIcon.textContent =
+                percentage >= 80 ? "🏆" :
+                percentage >= 50 ? "👍" :
+                "📚";
+
+        }
+
+        if (resultsPercentage) {
+
+            resultsPercentage.textContent =
+                `${percentage}%`;
+
+        }
+
+        if (resultsProgressBar) {
+
+            resultsProgressBar.style.width =
+                `${percentage}%`;
+
+        }
+
+        if (resultsCorrect) {
+
+            resultsCorrect.textContent = correct;
+
+        }
+
+        if (resultsIncorrect) {
+
+            resultsIncorrect.textContent = incorrect;
+
+        }
+
+        if (resultsMessage) {
+
+            if (percentage === 100) {
+
+                resultsMessage.textContent =
+                    "Excellent! You got everything correct!";
+
+            } else if (percentage >= 80) {
+
+                resultsMessage.textContent =
+                    "Great work! You are doing very well.";
+
+            } else if (percentage >= 50) {
+
+                resultsMessage.textContent =
+                    "Good effort! Keep practising.";
+
+            } else {
+
+                resultsMessage.textContent =
+                    "Keep learning. Try again and improve your score!";
+
+            }
+
+        }
+
+        resultsModal.classList.add("active");
+
+        document.body.style.overflow = "hidden";
+
+    }
+
+
+    /* =========================================
+       CLOSE RESULTS
+    ========================================= */
+
+    function closeResultsModal() {
+
+        if (!resultsModal) return;
+
+        resultsModal.classList.remove("active");
+
+        document.body.style.overflow = "";
+
+    }
+
+
+    if (resultsCloseButton) {
+
+        resultsCloseButton.addEventListener(
+            "click",
+            closeResultsModal
+        );
+
+    }
+
+
+    if (resultsCloseAction) {
+
+        resultsCloseAction.addEventListener(
+            "click",
+            closeResultsModal
+        );
+
+    }
+
+
+    /* =========================================
+       RETRY EXERCISE
+    ========================================= */
+
+    function retryExercise() {
+
+        closeResultsModal();
+
+        ExerciseEngine.reset(exerciseContainer);
+
+        exerciseChecked = false;
+
+        currentResults = null;
+
+        checkButton.disabled = false;
+
+        checkButton.textContent = "Check Answers";
+
+    }
+
+
+    if (resultsRetryButton) {
+
+        resultsRetryButton.addEventListener(
+            "click",
+            retryExercise
+        );
+
+    }
+
+
+    /* =========================================
+       KEYBOARD / MODAL
+    ========================================= */
+
+    if (resultsModal) {
+
+        resultsModal.addEventListener("click", event => {
+
+            if (event.target === resultsModal) {
+
+                closeResultsModal();
+
+            }
+
+        });
+
+    }
+
+
+    document.addEventListener("keydown", event => {
+
+        if (event.key === "Escape") {
+
+            closeResultsModal();
+
+        }
+
+    });
+
+
+    /* =========================================
+       INITIALIZATION
+    ========================================= */
+
+    updateLabels();
+
+    showHome();
+
+})();
