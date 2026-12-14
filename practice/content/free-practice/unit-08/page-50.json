@@ -1,0 +1,44 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Rooms in a house",
+      "instructions": "Complete the sentences with a part of the house.",
+      "questions": [
+        {"text": "We cook and eat in the _____.", "answer": "kitchen"},
+        {"text": "We relax and watch TV in the _____.", "answer": "living room"},
+        {"text": "I have a shower in the _____.", "answer": "bathroom"},
+        {"text": "I sleep in my _____.", "answer": "bedroom"},
+        {"text": "I work in my _____.", "answer": "office"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Furniture and household objects",
+      "instructions": "Choose the correct word.",
+      "questions": [
+        {"text": "We keep milk in the _____.", "options": ["fridge", "shower"], "answer": 0},
+        {"text": "I sleep in my _____.", "options": ["desk", "bed"], "answer": 1},
+        {"text": "We cook lunch on the _____.", "options": ["cooker", "fridge"], "answer": 0},
+        {"text": "I sit on the _____.", "options": ["laptop", "sofa"], "answer": 1},
+        {"text": "I do my homework at my _____.", "options": ["lamp", "desk"], "answer": 1},
+        {"text": "We sit at the _____ when we have lunch.", "options": ["table", "desk"], "answer": 0},
+        {"text": "I play games on my _____.", "options": ["magazine", "PlayStation"], "answer": 1},
+        {"text": "My sister always sits on the big _____.", "options": ["armchair", "desk"], "answer": 0}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Label the pictures",
+      "instructions": "Match each word to its description.",
+      "pairs": [
+        {"left": "Posters", "right": "Pictures or notices on a wall"},
+        {"left": "Magazines", "right": "Publications with articles and photographs"},
+        {"left": "A coffee table", "right": "A low table in front of a sofa"},
+        {"left": "A lamp", "right": "An object that gives light"},
+        {"left": "An armchair", "right": "A comfortable chair for one person"},
+        {"left": "A balcony", "right": "An outdoor platform attached to a building"}
+      ]
+    }
+  ]
+}
