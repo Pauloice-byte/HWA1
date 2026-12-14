@@ -1,0 +1,62 @@
+{
+  "activities": [
+    {
+      "type": "table-cloze",
+      "title": "Subject, object and possessive pronouns",
+      "instructions": "Complete the chart.",
+      "columns": ["Subject", "Object", "Possessive"],
+      "rows": [
+        ["I", "me", "my"],
+        ["You", "you", "your"],
+        ["He", "him", "his"],
+        ["She", "her", "her"],
+        ["It", "it", "its"],
+        ["We", "us", "our"],
+        ["They", "them", "their"]
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Object pronouns",
+      "instructions": "Complete the sentences with me, you, him, her, it, us or them.",
+      "questions": [
+        {"text": "Maria's English isn't very good. I don't understand _____.", "answer": "her"},
+        {"text": "Daddy! Look at _____! I have a big ice cream!", "answer": "me"},
+        {"text": "My coffee is cold! Don't drink _____.", "answer": "it"},
+        {"text": "I don't like Mike. I don't like _____ because he's so miserable.", "answer": "him"},
+        {"text": "Bye Peter! Phone _____ later.", "answer": "me"},
+        {"text": "Our teacher gives _____ too much homework.", "answer": "us"},
+        {"text": "My neighbours are so loud — listen to _____.", "answer": "them"},
+        {"text": "You're so horrible sometimes! Stop _____!", "answer": "it"},
+        {"text": "Jane, please can I ask _____ to answer this question?", "answer": "you"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Possessive adjectives",
+      "instructions": "Complete the sentences with my, your, his, her, its, our or their.",
+      "questions": [
+        {"text": "Alice, this is _____ wife. Kay, this is Alice.", "answer": "my"},
+        {"text": "Paul, what's _____ email address?", "answer": "your"},
+        {"text": "James is a teacher. _____ son is a teacher, too.", "answer": "his"},
+        {"text": "Sue's a doctor. _____ daughter's a doctor, too.", "answer": "her"},
+        {"text": "The cat eats _____ food in the morning.", "answer": "its"},
+        {"text": "We like _____ new boss — he's really nice.", "answer": "our"},
+        {"text": "My parents love _____ new house.", "answer": "their"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "This and that",
+      "instructions": "Complete the conversations with this or that.",
+      "questions": [
+        {"text": "Who's _____? Her name's Lola. She's a new student.", "answer": "that"},
+        {"text": "Yuck! What's _____? It's tomato soup.", "answer": "this"},
+        {"text": "I love _____ car! It's really cool and very expensive.", "answer": "that"},
+        {"text": "_____ letter is for you. Oh! Thank you.", "answer": "this"},
+        {"text": "Hi, Larry. _____ is James. How are you?", "answer": "this"},
+        {"text": "How much is _____ coat? I really like it.", "answer": "that"}
+      ]
+    }
+  ]
+}
