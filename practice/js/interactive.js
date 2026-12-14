@@ -373,14 +373,14 @@
            BUILD JSON FILE PATH
         ===================================== */
 
-        const unitFolder =
-            `unit-${String(unit).padStart(2, "0")}`;
+        const unitFolder = book === "activity-book"
+    ? `unit_${unit}`
+    : `unit-${String(unit).padStart(2, "0")}`;
 
-        const pageFile =
-            `page-${String(page).padStart(2, "0")}.json`;
+const pageFile = `page-${String(page).padStart(2, "0")}.json`;
 
-        const contentPath =
-            `content/${book}/${unitFolder}/${pageFile}`;
+const contentPath =
+    `content/${book}/${unitFolder}/${pageFile}`;
 
         console.log(
             "Interactive content URL:",
