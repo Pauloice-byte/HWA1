@@ -1,0 +1,34 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "2. Possessive adjectives",
+      "instructions": "Complete the sentences using the words in the box: your, my, his, our, their, her.",
+      "questions": [
+        {"text": "_____ dog's name is Rufus.", "answer": "My"},
+        {"text": "_____ husband is a police officer.", "answer": "Her"},
+        {"text": "_____ classroom is very interesting.", "answer": "Our"},
+        {"text": "Is _____ car German?", "answer": "your"},
+        {"text": "_____ laptop is really good!", "answer": "Their"},
+        {"text": "_____ school is Oxton College.", "answer": "His"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. The family",
+      "instructions": "Complete the crossword with the correct family words.",
+      "questions": [
+        {"text": "Carlo, Valentina and Rosa are Lia's _____.", "answer": "children"},
+        {"text": "Francesco is Carlo's _____.", "answer": "father"},
+        {"text": "Carlo is Lia's _____.", "answer": "son"},
+        {"text": "Lia is Valentina's _____.", "answer": "mother"},
+        {"text": "Lia is Francesco's _____.", "answer": "wife"},
+        {"text": "Francesco and Lia are Rosa's _____.", "answer": "parents"},
+        {"text": "Valentina is Francesco's _____.", "answer": "daughter"},
+        {"text": "Francesco is Lia's _____.", "answer": "husband"},
+        {"text": "Carlo is Rosa's _____.", "answer": "brother"},
+        {"text": "Valentina is Carlo's _____.", "answer": "sister"}
+      ]
+    }
+  ]
+}
