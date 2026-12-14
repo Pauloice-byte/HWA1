@@ -1,0 +1,44 @@
+{
+  "activities": [
+    {
+      "type": "matching",
+      "title": "Places in Searock",
+      "instructions": "Match each place with its description.",
+      "pairs": [
+        {"left": "Campsite", "right": "A place where people stay in tents"},
+        {"left": "Car park", "right": "A place where people leave their cars"},
+        {"left": "Church", "right": "A place of worship"},
+        {"left": "Park", "right": "A public green space"},
+        {"left": "Sports centre", "right": "A place for indoor sports and exercise"},
+        {"left": "Supermarket", "right": "A large shop selling food and household goods"},
+        {"left": "Fish and chip shop", "right": "A shop selling fish and chips"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Asking for and giving directions",
+      "instructions": "Complete the expressions.",
+      "questions": [
+        {"text": "Go _____ on.", "answer": "straight"},
+        {"text": "Turn _____ onto the High Street.", "answer": "left"},
+        {"text": "Go _____ the High Street.", "answer": "down"},
+        {"text": "Go _____ the supermarket and bank.", "answer": "past"},
+        {"text": "It's _____ the right.", "answer": "on"},
+        {"text": "It's _____ the corner of the High Street and Lower Road.", "answer": "on"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Complete the conversations",
+      "instructions": "Complete the conversations about Searock.",
+      "questions": [
+        {"text": "Excuse me! Is there a bank near here? — Yes. Go _____ on.", "answer": "straight"},
+        {"text": "It's on the _____ next to the _____.", "answer": "left; newsagent's"},
+        {"text": "How do I get to the railway station? — Go down the High Street. Turn _____ onto _____ Road.", "answer": "left; Station"},
+        {"text": "How do I _____ to the supermarket? — Go _____ the High Street.", "answer": "get; down"},
+        {"text": "Go past the supermarket and bank, past Marsh Lane. It's _____ the right.", "answer": "on"},
+        {"text": "Is there a chemist's _____ here? — Yes. _____ on.", "answer": "near; Go"}
+      ]
+    }
+  ]
+}
