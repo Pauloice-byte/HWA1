@@ -1,0 +1,62 @@
+{
+  "activities": [
+    {
+      "type": "multiple-choice",
+      "title": "Exercise 1 – Good Morning!",
+      "instructions": "Listen and complete the situations with the correct phrases.",
+      "questions": [
+        {
+          "question": "1. You meet someone in the morning.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 1
+        },
+        {
+          "question": "2. You meet someone in the afternoon.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 3
+        },
+        {
+          "question": "3. Someone is going to bed.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 2
+        },
+        {
+          "question": "4. You say goodbye.",
+          "options": ["Goodbye!", "Good morning!", "Good night!", "Good afternoon!"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "title": "Exercise 2 – Everyday Conversations",
+      "instructions": "Complete the conversations using the phrases from the box.",
+      "questions": [
+        {
+          "text": "A: Morning, Kate! {{blank}}!\nB: Yes, it is, isn't it?",
+          "answer": ["What a lovely day"]
+        },
+        {
+          "text": "A: {{blank}}\nB: Of course. Medium or large?",
+          "answer": ["A cappuccino, please"]
+        },
+        {
+          "text": "A: Night, Daddy!\nB: Goodnight, honey. {{blank}}!",
+          "answer": ["Sleep well"]
+        },
+        {
+          "text": "A: Bye! {{blank}}!\nB: Bye! Have a nice evening!",
+          "answer": ["See you tomorrow"]
+        },
+        {
+          "text": "A: Bye, honey. {{blank}}!\nB: Bye, yes, see you at 6.",
+          "answer": ["See you later"]
+        },
+        {
+          "text": "A: {{blank}}!\nB: Thank you, and you.",
+          "answer": ["Have a nice day"]
+        }
+      ]
+    }
+  ]
+}
