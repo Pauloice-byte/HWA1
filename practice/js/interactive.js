@@ -55,8 +55,10 @@
     let unit = Number(interactiveParams.get("unit") || 1);
     let page = Number(interactiveParams.get("page") || 1);
 
-    let interactiveActivities = [];
-    let currentLoadRequest = 0;
+   let interactiveActivities = [];
+let currentActivityIndex = 0;
+let currentLoadRequest = 0;
+let exerciseNavigation = null;
 
     /* =========================================
        NAVIGATION ELEMENTS
@@ -133,7 +135,122 @@
             element.style.display = visible ? "" : "none";
         }
     }
+/* =========================================
+   ONE-EXERCISE-AT-A-TIME NAVIGATION
+========================================= */
 
+function createExerciseNavigation() {
+
+    if (exerciseNavigation || !interactiveContainer) return;
+
+    exerciseNavigation = document.createElement("div");
+    exerciseNavigation.className = "interactive-exercise-navigation";
+
+    exerciseNavigation.innerHTML = `
+        <button type="button" id="previous-interactive-exercise">
+            &#8592; Previous
+        </button>
+
+        <span id="interactive-exercise-position">EXERCISE 1 OF 1</span>
+
+        <button type="button" id="next-interactive-exercise">
+            Next &#8594;
+        </button>
+    `;
+
+    const actionNavigation = document.querySelector(
+        ".interactive-navigation"
+    );
+
+    if (actionNavigation) {
+        actionNavigation.before(exerciseNavigation);
+    } else {
+        interactiveContainer.after(exerciseNavigation);
+    }
+
+    document.getElementById(
+        "previous-interactive-exercise"
+    ).addEventListener("click", () => {
+        navigateInteractiveExercise(-1);
+    });
+
+    document.getElementById(
+        "next-interactive-exercise"
+    ).addEventListener("click", () => {
+        navigateInteractiveExercise(1);
+    });
+}
+
+
+function renderCurrentExercise() {
+
+    if (!interactiveActivities.length) return;
+
+    const activity = interactiveActivities[currentActivityIndex];
+
+    ExerciseEngine.render(
+        interactiveContainer,
+        [activity]
+    );
+
+    updateExerciseNavigation();
+}
+
+
+function updateExerciseNavigation() {
+
+    if (!exerciseNavigation) return;
+
+    const previousButton = document.getElementById(
+        "previous-interactive-exercise"
+    );
+
+    const nextButton = document.getElementById(
+        "next-interactive-exercise"
+    );
+
+    const position = document.getElementById(
+        "interactive-exercise-position"
+    );
+
+    if (previousButton) {
+        previousButton.disabled = currentActivityIndex === 0;
+    }
+
+    if (nextButton) {
+        nextButton.disabled =
+            currentActivityIndex === interactiveActivities.length - 1;
+    }
+
+    if (position) {
+        position.textContent =
+            `EXERCISE ${currentActivityIndex + 1} OF ${interactiveActivities.length}`;
+    }
+}
+
+
+function navigateInteractiveExercise(direction) {
+
+    const targetIndex = currentActivityIndex + direction;
+
+    if (
+        targetIndex < 0 ||
+        targetIndex >= interactiveActivities.length
+    ) {
+        return;
+    }
+
+    currentActivityIndex = targetIndex;
+
+    renderCurrentExercise();
+
+    closeResultsModal();
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
     /* =========================================
        UPDATE PAGE NAVIGATION
     ========================================= */
@@ -175,7 +292,21 @@
                 `UNIT ${String(unit).padStart(2, "0")} | PAGE ${page}`;
         }
     }
+/* =========================================
+   SYNCHRONIZE WITH MAIN PRESENTATION
+========================================= */
 
+function synchronizeMainPresentation() {
+
+    if (window.parent === window) return;
+
+    window.parent.postMessage({
+        type: "poliglota:book-page-change",
+        bookType: book === "student-book" ? "student" : "activity",
+        unit: unit,
+        pageNum: page
+    }, window.location.origin);
+}
     /* =========================================
        NAVIGATE BETWEEN PAGES
     ========================================= */
@@ -209,11 +340,13 @@
         newUrl.searchParams.set("unit", unit);
         newUrl.searchParams.set("page", page);
 
-        window.history.replaceState({}, "", newUrl);
+       window.history.replaceState({}, "", newUrl);
 
-        closeResultsModal();
+closeResultsModal();
 
-        loadInteractivePage();
+synchronizeMainPresentation();
+
+loadInteractivePage();
     }
 
     /* =========================================
@@ -338,6 +471,7 @@
         const requestNumber = ++currentLoadRequest;
 
         interactiveActivities = [];
+currentActivityIndex = 0;
 
         if (!interactiveContainer) {
             console.error(
@@ -415,23 +549,23 @@ const contentPath =
                 );
             }
 
-            interactiveActivities = data.activities;
+           interactiveActivities = data.activities;
+currentActivityIndex = 0;
 
-            if (!interactiveActivities.length) {
-                throw new Error("No activities available.");
-            }
+if (!interactiveActivities.length) {
+    throw new Error("No activities available.");
+}
 
-            if (
-                typeof ExerciseEngine === "undefined" ||
-                typeof ExerciseEngine.render !== "function"
-            ) {
-                throw new Error("ExerciseEngine is not available.");
-            }
+if (
+    typeof ExerciseEngine === "undefined" ||
+    typeof ExerciseEngine.render !== "function"
+) {
+    throw new Error("ExerciseEngine is not available.");
+}
 
-            ExerciseEngine.render(
-                interactiveContainer,
-                interactiveActivities
-            );
+createExerciseNavigation();
+
+renderCurrentExercise();
 
         } catch (error) {
 
@@ -468,10 +602,12 @@ const contentPath =
 
             if (!interactiveActivities.length) return;
 
-            const result = ExerciseEngine.checkAll(
-                interactiveContainer,
-                interactiveActivities
-            );
+           const currentActivity = interactiveActivities[currentActivityIndex];
+
+const result = ExerciseEngine.checkAll(
+    interactiveContainer,
+    [currentActivity]
+);
 
             if (!result || result.total === 0) return;
 
@@ -489,10 +625,10 @@ const contentPath =
 
             if (!interactiveActivities.length) return;
 
-            ExerciseEngine.showAllAnswers(
-                interactiveContainer,
-                interactiveActivities
-            );
+           ExerciseEngine.showAllAnswers(
+    interactiveContainer,
+    [interactiveActivities[currentActivityIndex]]
+);
         });
     }
 
@@ -506,7 +642,7 @@ const contentPath =
 
             if (!interactiveActivities.length) return;
 
-            ExerciseEngine.reset(interactiveContainer);
+            renderCurrentExercise();
         });
     }
 
@@ -560,7 +696,7 @@ const contentPath =
             closeResultsModal();
 
             if (interactiveActivities.length) {
-                ExerciseEngine.reset(interactiveContainer);
+                renderCurrentExercise();
             }
         });
     }
