@@ -1,0 +1,63 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Positive and negative forms",
+      "questions": [
+        {"text": "I'm → negative", "answer": "I'm not"},
+        {"text": "You're → negative", "answer": "You aren't"},
+        {"text": "He isn't → positive", "answer": "He's"},
+        {"text": "She's → negative", "answer": "She isn't"},
+        {"text": "It isn't → positive", "answer": "It's"},
+        {"text": "We're → negative", "answer": "We aren't"},
+        {"text": "They aren't → positive", "answer": "They're"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "2. Choose the correct answer",
+      "questions": [
+        {"text": "I'm _____ James.", "options": ["not", "no"], "answer": 0},
+        {"text": "We _____ from Italy.", "options": ["no", "aren't"], "answer": 1},
+        {"text": "It _____ in Brazil.", "options": ["isn't", "is no"], "answer": 0},
+        {"text": "Where's your mobile? _____ in my bag.", "options": ["Is", "It's"], "answer": 1},
+        {"text": "She's Irish. _____ name's Kelly.", "options": ["Her", "She's"], "answer": 0},
+        {"text": "Berk is Turkish. _____ from Ankara.", "options": ["His", "He's"], "answer": 1},
+        {"text": "Catherine and Andrew _____ from Paris.", "options": ["isn't", "aren't"], "answer": 1},
+        {"text": "I'm thirty years old. I _____ 29.", "options": ["aren't", "'m not"], "answer": 1}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Jobs",
+      "instructions": "Write the job represented by each picture.",
+      "questions": [
+        {"text": "1", "answer": "teacher"},
+        {"text": "2", "answer": "doctor"},
+        {"text": "3", "answer": "taxi driver"},
+        {"text": "4", "answer": "architect"},
+        {"text": "5", "answer": "police officer"},
+        {"text": "6", "answer": "journalist"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Complete the words",
+      "questions": [
+        {"text": "h a p p y", "answer": "happy"},
+        {"text": "i _ t _ r _ s t _ n g", "answer": "interesting"},
+        {"text": "t _ _ m", "answer": "team"},
+        {"text": "c _ t _", "answer": "city"},
+        {"text": "F _ a _ _ e", "answer": "France"},
+        {"text": "b _ _ u t _ f _ l", "answer": "beautiful"},
+        {"text": "E _ c _ u _ e", "answer": "Excuse"},
+        {"text": "s t _ _ i _ n", "answer": "station"},
+        {"text": "s _ r _ y", "answer": "sorry"},
+        {"text": "u _ d _ r s _ a n _", "answer": "understand"},
+        {"text": "d _ c t _ r", "answer": "doctor"},
+        {"text": "h _ s _ _ n d", "answer": "husband"},
+        {"text": "e _ c _ _ e _", "answer": "excited"}
+      ]
+    }
+  ]
+}
