@@ -1,134 +1,48 @@
 {
   "activities": [
     {
-      "type": "matching",
-      "title": "Exercise 1 – He, She, His and Her",
-      "instructions": "Match the words and names with the correct pronouns.",
-      "pairs": [
-        { "left": "Maria", "right": "She" },
-        { "left": "Pedro", "right": "He" },
-        { "left": "Tom", "right": "He" },
-        { "left": "Melinda", "right": "She" },
-        { "left": "A boy's name", "right": "His" },
-        { "left": "A girl's name", "right": "Her" }
-      ],
-      "answer": [
-        "She",
-        "He",
-        "He",
-        "She",
-        "His",
-        "Her"
-      ]
-    },
-    {
-      "type": "cloze",
-      "title": "Exercise 2 – His or Her",
-      "instructions": "Complete the sentences with His or Her.",
+      "type": "multiple-choice",
+      "title": "6. Nadine and Hans",
+      "instructions": "Choose the correct information.",
       "questions": [
-        {
-          "text": "{{blank}} name's Raimundo.",
-          "answer": ["His"]
-        },
-        {
-          "text": "{{blank}} name's Mia.",
-          "answer": ["Her"]
-        },
-        {
-          "text": "{{blank}} name's Noa.",
-          "answer": ["Her"]
-        },
-        {
-          "text": "{{blank}} name's Chang.",
-          "answer": ["His"]
-        }
+        {"text": "Nadine is from...", "options": ["Prague", "Paris"], "answer": 1},
+        {"text": "Nadine is a...", "options": ["teacher", "doctor"], "answer": 0},
+        {"text": "Her workplace is a...", "options": ["school", "hospital"], "answer": 0},
+        {"text": "Her students are from...", "options": ["Germany", "the United States"], "answer": 1},
+        {"text": "Hans is from...", "options": ["Bern", "Berlin"], "answer": 1},
+        {"text": "Hans is a...", "options": ["doctor", "teacher"], "answer": 1}
       ]
     },
     {
-      "type": "cloze",
-      "title": "Exercise 3 – She's or He's",
-      "instructions": "Complete the sentences with She's or He's.",
+      "type": "multiple-choice",
+      "title": "7. Choose the correct answer",
       "questions": [
-        {
-          "text": "She's Julie. (example)\n{{blank}} Ivan.",
-          "answer": ["He's"]
-        },
-        {
-          "text": "{{blank}} Chiara.",
-          "answer": ["She's"]
-        },
-        {
-          "text": "{{blank}} Omar.",
-          "answer": ["He's"]
-        }
+        {"text": "_____'s a teacher. (Hans)", "options": ["He's", "She's"], "answer": 0},
+        {"text": "_____'s a doctor. (Nadine)", "options": ["She's", "He's"], "answer": 0},
+        {"text": "_____ name's Hans.", "options": ["His", "Her"], "answer": 0},
+        {"text": "_____ name's Nadine.", "options": ["His", "Her"], "answer": 1},
+        {"text": "_____ students are from the US. (Nadine)", "options": ["Her", "His"], "answer": 0}
       ]
     },
     {
-      "type": "cloze",
-      "title": "Exercise 4 – Introducing People",
-      "instructions": "Complete the sentences with She's, He's, Her or His.",
+      "type": "multiple-choice",
+      "title": "8. Match questions and answers",
       "questions": [
-        {
-          "text": "{{blank}} name's Raimundo. {{blank}} from Brazil.",
-          "answer": ["His", "He's"]
-        },
-        {
-          "text": "{{blank}} name's Mia. {{blank}} from Australia.",
-          "answer": ["Her", "She's"]
-        },
-        {
-          "text": "{{blank}} name's Noa. {{blank}} from Spain.",
-          "answer": ["Her", "She's"]
-        },
-        {
-          "text": "{{blank}} name's Chang. {{blank}} from China.",
-          "answer": ["His", "He's"]
-        },
-        {
-          "text": "{{blank}} name's Julie. {{blank}} from France.",
-          "answer": ["Her", "She's"]
-        },
-        {
-          "text": "{{blank}} name's Ivan. {{blank}} from Russia.",
-          "answer": ["His", "He's"]
-        },
-        {
-          "text": "{{blank}} name's Chiara. {{blank}} from Italy.",
-          "answer": ["Her", "She's"]
-        },
-        {
-          "text": "{{blank}} name's Omar. {{blank}} from Egypt.",
-          "answer": ["His", "He's"]
-        }
+        {"text": "What's his name?", "options": ["His name's Omar.", "She's from Brazil."], "answer": 0},
+        {"text": "Where's she from?", "options": ["His name's Omar.", "She's from Brazil."], "answer": 1},
+        {"text": "How are you?", "options": ["I'm fine, thank you.", "It's in London."], "answer": 0},
+        {"text": "What's this in English?", "options": ["It's a book.", "I'm fine."], "answer": 0}
       ]
     },
     {
-      "type": "matching",
-      "title": "Exercise 5 – Questions and Answers",
-      "instructions": "Match each question in A with an answer in B.",
-      "pairs": [
-        {
-          "left": "What's her name?",
-          "right": "Her name's Noa."
-        },
-        {
-          "left": "Where's she from?",
-          "right": "She's from Spain."
-        },
-        {
-          "left": "What's his name?",
-          "right": "His name's Ivan."
-        },
-        {
-          "left": "Where's he from?",
-          "right": "He's from Russia."
-        }
-      ],
-      "answer": [
-        "Her name's Noa.",
-        "She's from Spain.",
-        "His name's Ivan.",
-        "He's from Russia."
+      "type": "short-answer",
+      "title": "9. Complete the conversation",
+      "questions": [
+        {"text": "My _____ name's Felipe.", "answer": "name"},
+        {"text": "_____ are you?", "answer": "How"},
+        {"text": "I'm _____, thanks.", "answer": "fine"},
+        {"text": "Where _____ you from?", "answer": "are"},
+        {"text": "_____ from Buenos Aires.", "answer": "I'm"}
       ]
     }
   ]
