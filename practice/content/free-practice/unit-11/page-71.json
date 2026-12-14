@@ -1,0 +1,44 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Questions and short answers",
+      "instructions": "Ask Mike questions using can and write the answers.",
+      "questions": [
+        {"text": "Can you play the piano, Mike? — Yes, _____.", "answer": "I can"},
+        {"text": "Can you speak French? — Yes, _____.", "answer": "I can"},
+        {"text": "Can you ride a horse? — No, _____.", "answer": "I can't"},
+        {"text": "Can you run fast? — Yes, _____.", "answer": "I can"},
+        {"text": "Can you cook? — No, _____.", "answer": "I can't"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Negative sentences",
+      "instructions": "Write negative sentences with can't.",
+      "questions": [
+        {"text": "Mike / Japanese", "answer": "Mike can't speak Japanese."},
+        {"text": "Zara / run / fast", "answer": "Zara can't run fast."},
+        {"text": "You / cook", "answer": "You can't cook."},
+        {"text": "I / speak German", "answer": "I can't speak German."},
+        {"text": "We / sing", "answer": "We can't sing."},
+        {"text": "They / dance", "answer": "They can't dance."}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Can or can't",
+      "instructions": "Choose the correct word.",
+      "questions": [
+        {"text": "I can / can't play the piano a little bit.", "options": ["can", "can't"], "answer": 0},
+        {"text": "My sister can / can't cook at all.", "options": ["can", "can't"], "answer": 1},
+        {"text": "We can / can't speak English quite well.", "options": ["can", "can't"], "answer": 0},
+        {"text": "I can / can't understand a word he says.", "options": ["can", "can't"], "answer": 1},
+        {"text": "I can / can't see you on Thursday. Sorry, I'm busy.", "options": ["can", "can't"], "answer": 1},
+        {"text": "Peter can / can't swim very well.", "options": ["can", "can't"], "answer": 0},
+        {"text": "We can / can't go shopping. We don't have any money.", "options": ["can", "can't"], "answer": 1},
+        {"text": "You can / can't all come to my party!", "options": ["can", "can't"], "answer": 0}
+      ]
+    }
+  ]
+}
