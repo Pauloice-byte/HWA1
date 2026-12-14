@@ -1,0 +1,38 @@
+{
+  "activities": [
+    {
+      "type": "multiple-select",
+      "title": "The Smart House",
+      "instructions": "Tick the things you think a Smart House can do.",
+      "questions": [
+        {
+          "text": "What can a Smart House do?",
+          "options": [
+            "Turn lights on",
+            "Do your homework",
+            "Go shopping",
+            "Feed the cat",
+            "Open your front door",
+            "Watch your house",
+            "Cook your dinner",
+            "Do the crossword"
+          ],
+          "answer": [0, 4, 5, 6]
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Smart House features",
+      "instructions": "Match each question with the correct answer.",
+      "pairs": [
+        {"left": "How can you control your home?", "right": "With your phone, tablet or laptop."},
+        {"left": "How can your dinner be ready when you get home?", "right": "You can turn on your cooker from your smartphone."},
+        {"left": "What can you do so your house isn't dark when you arrive home?", "right": "You can turn on lights from your smartphone and choose the colour, too."},
+        {"left": "How can you check your home is safe?", "right": "You can watch your house on your phone, laptop or tablet anywhere in the world."},
+        {"left": "Can you open the front door of your house from your car?", "right": "Yes, you can."},
+        {"left": "How can you warm your house before you arrive?", "right": "You can turn on the heating from your phone."}
+      ]
+    }
+  ]
+}
