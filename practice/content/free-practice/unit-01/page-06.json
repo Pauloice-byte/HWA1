@@ -1,0 +1,43 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Complete the Conversations",
+      "instructions": "Complete the conversations with the words and phrases from the box.",
+      "wordBank": ["my", "I'm", "name's"],
+      "questions": [
+        {
+          "text": "1. Hello, _____ Mohamed.",
+          "answer": "I'm"
+        },
+        {
+          "text": "2. Hello, _____ name's Jia.",
+          "answer": "my"
+        },
+        {
+          "text": "3. Hello, my _____ Jim.",
+          "answer": "name's"
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Reorder the Words",
+      "instructions": "Put the words in the correct order to complete the conversations.",
+      "questions": [
+        {
+          "text": "1. I'm Alex. (name / your / What's)",
+          "answer": "What's your name?"
+        },
+        {
+          "text": "2. (Kate / name's / My)",
+          "answer": "My name's Kate."
+        },
+        {
+          "text": "3. (Harry / I'm)",
+          "answer": "I'm Harry."
+        }
+      ]
+    }
+  ]
+}
