@@ -1,0 +1,36 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Making conversation",
+      "instructions": "Complete the conversations with the correct questions.",
+      "questions": [
+        {"text": "I went to see England play Germany last night. — Oh, did you? _____? — No, it wasn't. The England players were awful!", "answer": "Was it a good game"},
+        {"text": "England lost 6–1. — Oh dear! _____?", "answer": "What was the score"},
+        {"text": "I visited my sister on Sunday. She cooked lunch for me. — Oh, really? _____? — Thai curry. It was really hot!", "answer": "What did she cook"},
+        {"text": "Mmm! _____? — It was delicious!", "answer": "Was it good"},
+        {"text": "I went shopping on Saturday. — Did you? _____? — To that new shopping centre in Manchester.", "answer": "Where did you go"},
+        {"text": "I bought a new dress for my sister's wedding next month. — _____?", "answer": "Did you buy anything"},
+        {"text": "I stayed at home all weekend. — Oh, dear! _____? — I cleaned the house. It was so dirty!", "answer": "What did you do"},
+        {"text": "Was it? _____? — Yes, it looks great. But it was a miserable weekend!", "answer": "Is it clean now"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Time expressions",
+      "instructions": "Complete the sentences with in, at, on or no preposition.",
+      "questions": [
+        {"text": "I went to a wedding _____ Saturday.", "answer": "on"},
+        {"text": "I got up late _____ yesterday.", "answer": ""},
+        {"text": "We went to Turkey _____ 2015.", "answer": "in"},
+        {"text": "I start work _____ 9.00.", "answer": "at"},
+        {"text": "I phoned you _____ an hour ago.", "answer": ""},
+        {"text": "What did you do _____ last night?", "answer": ""},
+        {"text": "I relax _____ the weekend.", "answer": "at"},
+        {"text": "I met Alice _____ 7.00 at the new Italian restaurant.", "answer": "at"},
+        {"text": "We saw Sam _____ Wednesday.", "answer": "on"},
+        {"text": "We got married _____ 2006.", "answer": "in"}
+      ]
+    }
+  ]
+}
