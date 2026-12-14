@@ -1,0 +1,57 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "3. Present Simple",
+      "instructions": "Complete the text about Claressa Shields using the verbs in the box.",
+      "questions": [
+        {"text": "I _____ from Flint, Michigan, USA.", "answer": "come"},
+        {"text": "When I train I don't live at home, but I _____ to my family every day.", "answer": "phone"},
+        {"text": "My boyfriend is a boxer, too. I _____ to the gym with him.", "answer": "go"},
+        {"text": "I _____ two Olympic gold medals.", "answer": "have"},
+        {"text": "I _____ the first American boxer to win two Olympic golds.", "answer": "am"},
+        {"text": "I _____ to win more gold medals.", "answer": "want"},
+        {"text": "I _____ boxing, it's fantastic!", "answer": "love"},
+        {"text": "I _____ good food.", "answer": "like"},
+        {"text": "I always _____ spaghetti and meatballs after a boxing match.", "answer": "eat"},
+        {"text": "I _____ at an online college.", "answer": "study"},
+        {"text": "I _____ to pass my exams and do well at school, too.", "answer": "want"},
+        {"text": "I also _____ tennis every week.", "answer": "play"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "4. Put the words in order",
+      "instructions": "Make questions about Claressa Shields.",
+      "questions": [
+        {"text": "come / Where / you / from / do", "answer": "Where do you come from?"},
+        {"text": "boyfriend's / job / your / What's", "answer": "What's your boyfriend's job?"},
+        {"text": "many / How / medals / gold / you / have / do", "answer": "How many gold medals do you have?"},
+        {"text": "is / Who / your / tennis player / favourite", "answer": "Who is your favourite tennis player?"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "5. Questions about Claressa",
+      "instructions": "Complete the questions.",
+      "questions": [
+        {"text": "What is your _____ food?", "answer": "favourite"},
+        {"text": "How often _____ your family?", "answer": "do you phone"},
+        {"text": "Where _____?", "answer": "do you study"},
+        {"text": "What other sports _____?", "answer": "do you play"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "6. Negatives",
+      "instructions": "Complete the sentences using don't.",
+      "questions": [
+        {"text": "I _____ at home, but I phone my family every day.", "answer": "don't live"},
+        {"text": "I _____ beer or wine. I don't drink any alcohol.", "answer": "don't drink"},
+        {"text": "I _____ to the gym every day.", "answer": "don't go"},
+        {"text": "I _____ chocolate, but I eat a lot of pasta and meatballs.", "answer": "don't like"},
+        {"text": "I _____ TV every night, but I like watching TV at the weekend.", "answer": "don't watch"}
+      ]
+    }
+  ]
+}
