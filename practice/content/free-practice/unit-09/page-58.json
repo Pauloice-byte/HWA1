@@ -1,0 +1,43 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Irregular verbs",
+      "instructions": "Complete the irregular verb forms.",
+      "questions": [
+        {"text": "go — w_____t", "answer": "went"},
+        {"text": "read — r_____", "answer": "read"},
+        {"text": "get — g_____t", "answer": "got"},
+        {"text": "buy — b_____ght", "answer": "bought"},
+        {"text": "send — s_____t", "answer": "sent"},
+        {"text": "is — w_____", "answer": "was"},
+        {"text": "sell — s_____", "answer": "sold"},
+        {"text": "meet — m_____t", "answer": "met"},
+        {"text": "are — w_____r", "answer": "were"},
+        {"text": "say — s_____", "answer": "said"},
+        {"text": "tell — t_____", "answer": "told"},
+        {"text": "leave — l_____", "answer": "left"},
+        {"text": "have — h_____d", "answer": "had"},
+        {"text": "drive — dr_____v_____", "answer": "drove"},
+        {"text": "see — s_____w", "answer": "saw"},
+        {"text": "write — w_____e", "answer": "wrote"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Ed's unlucky day",
+      "instructions": "Complete the story with the Past Simple forms of the irregular verbs.",
+      "questions": [
+        {"text": "My laptop was very old, so last week I _____ to the shopping centre.", "answer": "went"},
+        {"text": "I _____ a lot of excellent laptops, but they _____ all very expensive.", "answer": "saw; were"},
+        {"text": "I _____ the shopping centre and _____ in my car to the High Street.", "answer": "left; drove"},
+        {"text": "I _____ a friend in the High Street, and he _____ me about a good shop.", "answer": "met; told"},
+        {"text": "I went to the shop and I _____ a lovely laptop for £399.", "answer": "bought"},
+        {"text": "The shop assistant _____ me a laptop.", "answer": "sent"},
+        {"text": "I _____ the laptop. I was very happy.", "answer": "had"},
+        {"text": "But last night I was on the internet and I _____ my new laptop in a sale for only £299!", "answer": "saw"},
+        {"text": "I _____ very sad.", "answer": "was"}
+      ]
+    }
+  ]
+}
