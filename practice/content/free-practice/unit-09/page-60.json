@@ -1,0 +1,70 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "Common verbs: have, do, go",
+      "instructions": "Complete the sentences with a word that goes with have, do or go.",
+      "questions": [
+        {"text": "We went on _____ to Egypt.", "answer": "holiday"},
+        {"text": "It's very late and I'm tired. I want to go _____ now.", "answer": "to bed"},
+        {"text": "It was a lovely day so I went for a _____ with my friend.", "answer": "walk"},
+        {"text": "I went _____ yesterday and I bought a new coat.", "answer": "shopping"},
+        {"text": "I have a _____ every morning, not a bath.", "answer": "shower"},
+        {"text": "I go to the gym every day. I like to do some _____.", "answer": "exercise"},
+        {"text": "The party was great! Everyone had a good _____.", "answer": "time"},
+        {"text": "I did some _____ because my house was so messy.", "answer": "housework"},
+        {"text": "I have _____ at my desk at 1.00. I have a sandwich.", "answer": "lunch"},
+        {"text": "This morning I had _____ at 7.00. I had toast and cereal.", "answer": "breakfast"},
+        {"text": "I went to the _____ early yesterday. The office was quiet.", "answer": "office"},
+        {"text": "I do my _____ with my dictionary and this Workbook.", "answer": "homework"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Months of the year",
+      "instructions": "Complete the calendar with the months from the box.",
+      "questions": [
+        {"text": "Month 2", "answer": "February"},
+        {"text": "Month 4", "answer": "April"},
+        {"text": "Month 5", "answer": "May"},
+        {"text": "Month 6", "answer": "June"},
+        {"text": "Month 7", "answer": "July"},
+        {"text": "Month 8", "answer": "August"},
+        {"text": "Month 9", "answer": "September"},
+        {"text": "Month 10", "answer": "October"},
+        {"text": "Month 11", "answer": "November"},
+        {"text": "Month 12", "answer": "December"}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Ordinal numbers",
+      "instructions": "Match the words with the correct ordinal numbers.",
+      "pairs": [
+        {"left": "First", "right": "1st"},
+        {"left": "Second", "right": "2nd"},
+        {"left": "Third", "right": "3rd"},
+        {"left": "Fourth", "right": "4th"},
+        {"left": "Fifth", "right": "5th"},
+        {"left": "Seventh", "right": "7th"},
+        {"left": "Tenth", "right": "10th"},
+        {"left": "Twelfth", "right": "12th"},
+        {"left": "Twentieth", "right": "20th"},
+        {"left": "Twenty-first", "right": "21st"}
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "title": "Dates",
+      "instructions": "Choose the correct date.",
+      "questions": [
+        {"text": "1", "options": ["8 March", "18 April"], "answer": 0},
+        {"text": "2", "options": ["2 June", "22 July"], "answer": 0},
+        {"text": "3", "options": ["3 November", "3 September"], "answer": 0},
+        {"text": "4", "options": ["15 January", "15 February"], "answer": 0},
+        {"text": "5", "options": ["10 May", "10 June"], "answer": 0},
+        {"text": "6", "options": ["16 August", "25 December"], "answer": 0}
+      ]
+    }
+  ]
+}
