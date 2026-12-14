@@ -1,0 +1,153 @@
+{
+  "activities": [
+    {
+      "type": "short-answer",
+      "title": "1. Vocabulary — Words that go together",
+      "instructions": "Complete the crossword from the clues.",
+      "questions": [
+        {
+          "text": "Across 4: Have toast for ______ (9).",
+          "answer": "breakfast"
+        },
+        {
+          "text": "Across 6: ______ beer (5).",
+          "answer": "drink"
+        },
+        {
+          "text": "Across 7: ______ TV (5).",
+          "answer": "watch"
+        },
+        {
+          "text": "Across 8: ______ football (4).",
+          "answer": "play"
+        },
+        {
+          "text": "Across 9: ______ a car (5).",
+          "answer": "drive"
+        },
+        {
+          "text": "Across 10: Have ______ at 1.00 (5).",
+          "answer": "lunch"
+        },
+        {
+          "text": "Across 12: Speak two ______ (9).",
+          "answer": "languages"
+        },
+        {
+          "text": "Across 13: Get up ______ / get up late (5).",
+          "answer": "early"
+        },
+        {
+          "text": "Down 1: ______ for an American company (4).",
+          "answer": "work"
+        },
+        {
+          "text": "Down 2: Work in an ______ (6).",
+          "answer": "office"
+        },
+        {
+          "text": "Down 3: ______ to music (6).",
+          "answer": "listen"
+        },
+        {
+          "text": "Down 5: Go ______ to buy things (8).",
+          "answer": "shopping"
+        },
+        {
+          "text": "Down 9: Cook ______ in the evening (6).",
+          "answer": "dinner"
+        },
+        {
+          "text": "Down 10: ______ in an apartment (4).",
+          "answer": "live"
+        },
+        {
+          "text": "Down 11: ______ two sisters (4).",
+          "answer": "have"
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "2. Everyday English — Days of the week",
+      "instructions": "Write the days of the week in the correct order.",
+      "questions": [
+        {
+          "text": "1",
+          "answer": "Monday"
+        },
+        {
+          "text": "2",
+          "answer": "Tuesday"
+        },
+        {
+          "text": "3",
+          "answer": "Wednesday"
+        },
+        {
+          "text": "4",
+          "answer": "Thursday"
+        },
+        {
+          "text": "5",
+          "answer": "Friday"
+        },
+        {
+          "text": "6",
+          "answer": "Saturday"
+        },
+        {
+          "text": "7",
+          "answer": "Sunday"
+        }
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "3. Prepositions of time",
+      "instructions": "Complete the sentences with in, at, on or no preposition.",
+      "questions": [
+        {
+          "text": "I get up ______ 7.00.",
+          "answer": "at"
+        },
+        {
+          "text": "I don't work ______ Tuesday.",
+          "answer": "on"
+        },
+        {
+          "text": "I have a shower ______ every morning.",
+          "answer": ""
+        },
+        {
+          "text": "I get up late ______ the weekend.",
+          "answer": "at"
+        },
+        {
+          "text": "Come and see me ______ next weekend.",
+          "answer": ""
+        },
+        {
+          "text": "______ the evening I watch TV.",
+          "answer": "In"
+        },
+        {
+          "text": "I don't like getting up ______ Monday morning.",
+          "answer": "on"
+        },
+        {
+          "text": "I start work ______ 8.30.",
+          "answer": "at"
+        },
+        {
+          "text": "I usually go to the cinema ______ Friday evening.",
+          "answer": "on"
+        },
+        {
+          "text": "Are you at home ______ this evening?",
+          "answer": ""
+        }
+      ]
+    }
+  ]
+}
