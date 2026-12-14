@@ -1,4 +1,3 @@
-```javascript
 /* =====================================================
    POLIGLOTA UNIVERSAL EXERCISE ENGINE
 
