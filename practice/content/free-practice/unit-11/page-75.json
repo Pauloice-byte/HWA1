@@ -1,0 +1,75 @@
+{
+  "activities": [
+    {
+      "type": "table-cloze",
+      "title": "Can and can't review",
+      "instructions": "Complete the chart.",
+      "columns": ["Positive", "Question", "Negative"],
+      "rows": [
+        ["I can swim.", "Can I swim?", "I can't swim."],
+        ["You can swim.", "Can you swim?", "You can't swim."],
+        ["She can swim.", "Can she swim?", "She can't swim."],
+        ["We can swim.", "Can we swim?", "We can't swim."],
+        ["They can swim.", "Can they swim?", "They can't swim."]
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Adverbs of frequency",
+      "instructions": "Complete the sentences with always, never, sometimes, often or usually.",
+      "questions": [
+        {"text": "I _____ go shopping with my friends on Saturday afternoon. (often)", "answer": "often"},
+        {"text": "I _____ get up early at the weekend. (never)", "answer": "never"},
+        {"text": "I _____ check my emails in the evening. (always)", "answer": "always"},
+        {"text": "We _____ go jogging in the park. (sometimes)", "answer": "sometimes"},
+        {"text": "They _____ play football at the weekend. (usually)", "answer": "usually"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Adverbs of manner",
+      "instructions": "Complete the sentences with fluently, slowly, usually, carefully, beautifully or happily.",
+      "questions": [
+        {"text": "Our teacher speaks English _____.", "answer": "fluently"},
+        {"text": "I _____ get up at 7.00.", "answer": "usually"},
+        {"text": "I can't understand you. Please speak _____.", "answer": "slowly"},
+        {"text": "Look at the awful weather! Drive _____ and text when you get home.", "answer": "carefully"},
+        {"text": "The children went _____ to school today — they love their teachers!", "answer": "happily"},
+        {"text": "She sings _____. I love listening to her.", "answer": "beautifully"}
+      ]
+    },
+    {
+      "type": "matching",
+      "title": "Opposite adjectives",
+      "instructions": "Match each adjective with its opposite.",
+      "pairs": [
+        {"left": "Old", "right": "Young"},
+        {"left": "Good", "right": "Bad"},
+        {"left": "Cheap", "right": "Expensive"},
+        {"left": "Hot", "right": "Cold"},
+        {"left": "Big", "right": "Small"},
+        {"left": "Fast", "right": "Slow"},
+        {"left": "Dangerous", "right": "Safe"},
+        {"left": "Interesting", "right": "Boring"},
+        {"left": "Busy", "right": "Quiet"}
+      ]
+    },
+    {
+      "type": "short-answer",
+      "title": "Prepositions",
+      "instructions": "Complete the sentences with the correct prepositions.",
+      "questions": [
+        {"text": "I like listening _____ music.", "answer": "to"},
+        {"text": "It's very kind _____ you to help me.", "answer": "of"},
+        {"text": "I use a laptop _____ work and _____ home.", "answer": "for; at"},
+        {"text": "I buy clothes _____ the Internet.", "answer": "on"},
+        {"text": "I play tennis _____ a friend _____ the park.", "answer": "with; in"},
+        {"text": "I chat _____ my friends _____ the Internet.", "answer": "with; on"},
+        {"text": "I need some information _____ English classes.", "answer": "about"},
+        {"text": "This is a birthday present _____ you.", "answer": "for"},
+        {"text": "There's something wrong _____ the Wi-Fi.", "answer": "with"},
+        {"text": "Do you want to go _____ a walk?", "answer": "for"}
+      ]
+    }
+  ]
+}
