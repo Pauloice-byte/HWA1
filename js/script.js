@@ -2116,40 +2116,38 @@ function openInteractivePractice(expectedBook) {
     }
 
     if (page.book !== expectedBook) {
+
         alert(
             expectedBook === "student"
                 ? "Please select a Student Book page first."
                 : "Please select an Activity Book page first."
         );
+
         return;
     }
 
+    const mode = expectedBook === "student"
+        ? "interactive"
+        : "free";
+
     const practiceUrl =
-        `practice/index.html?book=${page.book}&unit=${page.unit}&page=${page.page}`;
+        `practice/index.html?book=${page.book}` +
+        `&unit=${page.unit}` +
+        `&page=${page.page}` +
+        `&mode=${mode}`;
 
     practiceFrame.src = practiceUrl;
 
     saveEnvironmentState("practice", practiceUrl);
 
     practicePageLabel.textContent =
-        `${expectedBook === "student" ? "STUDENT BOOK" : "ACTIVITY BOOK"} | UNIT ${String(page.unit).padStart(2, "0")} | PAGE ${page.page}`;
+        `${expectedBook === "student" ? "STUDENT BOOK — INTERACTIVE" : "WORKBOOK — FREE PRACTICE"} | UNIT ${String(page.unit).padStart(2, "0")} | PAGE ${page.page}`;
 
     practiceEnvironment.classList.add("active");
 
     interactivePracticeMenu.classList.remove("open");
+
 }
-
-
-/* Expand and collapse the Interactive Practice menu */
-
-interactivePracticeBtn.addEventListener("click", function(event) {
-
-    event.preventDefault();
-    event.stopPropagation();
-
-    interactivePracticeMenu.classList.toggle("open");
-
-});
 
 
 /* SB — Student Book */
