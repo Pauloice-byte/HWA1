@@ -6,7 +6,7 @@
       "instructions": "Listen and complete the conversation. Practise it with a partner.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page19_Track_2.7.mp3"
+        "src": "../audios/student-book-audios/unit_2/page19_Track_2.7.mp3"
       },
       "text": "Blanca: Hello, I'm Blanca. What's 1 __________ name?\nRafael: 2 __________ name's Rafael.\nBlanca: Hello, Rafael. Where are you 3 __________?\nRafael: 4 __________ from Spain. Where are you from?\nBlanca: Oh, I'm from Spain, too. 5 __________ Barcelona.\nRafael: Really? I'm from Barcelona, too!\nBlanca: Oh, nice to meet you, Rafael.",
       "questions": [
@@ -43,7 +43,7 @@
       "instructions": "Listen and write the countries.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page19_Track_2.8.mp3"
+        "src": "../audios/student-book-audios/unit_2/page19_Track_2.8.mp3"
       },
       "questions": [
         {
@@ -196,7 +196,7 @@
       "instructions": "Listen and check your answers. Then work with a partner and take turns asking and answering the questions.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page19_Track_2.9.mp3"
+        "src": "../audios/student-book-audios/unit_2/page19_Track_2.9.mp3"
       },
       "questions": []
     },
