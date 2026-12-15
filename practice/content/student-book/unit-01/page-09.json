@@ -6,7 +6,7 @@
       "instructions": "Read and listen to the conversation. Pay attention to how people introduce other people.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page9_Track_1.3.mp3"
+        "src": "../audios/student-book-audios/unit_1/page9_Track_1.3.mp3"
       },
       "text": "Serena: Tom, this is Carlos. Carlos, this is Tom.\nTom: Hello, Carlos.\nCarlos: Hello, Tom.",
       "questions": []
@@ -17,7 +17,7 @@
       "instructions": "Listen to the conversation again and repeat each sentence.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page9_Track_1.3.mp3"
+        "src": "../audios/student-book-audios/unit_1/page9_Track_1.3.mp3"
       },
       "questions": []
     },
@@ -34,7 +34,7 @@
       "instructions": "Read and listen to the conversation.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page9_Track_1.4.mp3"
+        "src": "../audios/student-book-audios/unit_1/page9_Track_1.4.mp3"
       },
       "text": "Paul: Hello. My name's Paul Bartoz.\nSarah: Hello. I'm Sarah Taylor. Nice to meet you.\nPaul: Nice to meet you, too.",
       "questions": []
@@ -45,7 +45,7 @@
       "instructions": "Listen to the conversation again and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page9_Track_1.4.mp3"
+        "src": "../audios/student-book-audios/unit_1/page9_Track_1.4.mp3"
       },
       "questions": []
     },
