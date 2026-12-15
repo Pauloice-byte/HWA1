@@ -6,7 +6,7 @@
       "instructions": "Find your country on the map on page 17. Find these countries on the map. Listen and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page16_Track_2.1.mp3"
+        "src": "../audios/student-book-audios/unit_2/page16_Track_2.1.mp3"
       },
       "text": "Argentina, Australia, Brazil, Canada, China, England, Egypt, France, Italy, Japan, Spain, Russia, Turkey, the US.",
       "questions": []
@@ -17,7 +17,7 @@
       "instructions": "Read and listen to the conversation.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page16_Track_2.2.mp3"
+        "src": "../audios/student-book-audios/unit_2/page16_Track_2.2.mp3"
       },
       "text": "Antonio: Hello, I'm Antonio. What's your name?\nNuwa: My name's Nuwa.\nAntonio: Where are you from, Nuwa?\nNuwa: I'm from China. Where are you from?\nAntonio: I'm from Italy. From Milan.",
       "questions": []
@@ -28,7 +28,7 @@
       "instructions": "Listen again and repeat the conversation.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page16_Track_2.2.mp3"
+        "src": "../audios/student-book-audios/unit_2/page16_Track_2.2.mp3"
       },
       "questions": []
     },
@@ -45,7 +45,7 @@
       "instructions": "Listen to the descriptions and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page16_Track_2.3.mp3"
+        "src": "../audios/student-book-audios/unit_2/page16_Track_2.3.mp3"
       },
       "text": "His name's Antonio. He's from Italy.\nHer name's Nuwa. She's from China.",
       "questions": []
