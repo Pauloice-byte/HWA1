@@ -74,7 +74,7 @@
       "instructions": "Listen and repeat the vocabulary words.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page12_Track_1.8.mp3"
+        "src": "../audios/student-book-audios/unit_1/page12_Track_1.8.mp3"
       },
       "questions": []
     },
@@ -84,7 +84,7 @@
       "instructions": "Listen again and repeat the words.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page12_Track_1.9.mp3"
+        "src": "../audios/student-book-audios/unit_1/page12_Track_1.9.mp3"
       },
       "questions": []
     },
