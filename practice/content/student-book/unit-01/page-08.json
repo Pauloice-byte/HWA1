@@ -6,7 +6,7 @@
       "instructions": "Listen to the audio. Look at the three people and repeat their introductions.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page8_Track_1.1.mp3"
+        "src": "../audios/student-book-audios/unit_1/page8_Track_1.1.mp3"
       },
       "text": "Mara: Hello, I'm Mara.\nLeo: Hello, I'm Leo.\nNari: Hello, I'm Nari.",
       "questions": []
@@ -17,7 +17,7 @@
       "instructions": "Listen to the dialogue. Complete the missing words.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
+        "src": "../audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
       },
       "questions": [
         {
@@ -38,7 +38,7 @@
       "instructions": "Listen to the dialogue again. Repeat each sentence. Pay attention to the pronunciation of the contracted forms.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
+        "src": "../audios/student-book-audios/unit_1/page8_Track_1.2.mp3"
       },
       "text": "I'm = I am\nWhat's = What is\nname's = name is",
       "questions": []
