@@ -158,6 +158,17 @@ function createExerciseNavigation() {
         </button>
     `;
 
+
+const pageNavigation = document.querySelector(
+    ".interactive-page-navigation"
+);
+
+if (pageNavigation) {
+
+    pageNavigation.before(exerciseNavigation);
+
+} else {
+
     const actionNavigation = document.querySelector(
         ".interactive-navigation"
     );
@@ -167,6 +178,8 @@ function createExerciseNavigation() {
     } else {
         interactiveContainer.after(exerciseNavigation);
     }
+
+}
 
     document.getElementById(
         "previous-interactive-exercise"
