@@ -60,7 +60,7 @@
       "instructions": "Listen to the conversations and check your answers. Practise the conversations with a partner.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page11_Track_1.6.mp3"
+        "src": "../audios/student-book-audios/unit_1/page11_Track_1.6.mp3"
       },
       "questions": []
     },
@@ -70,7 +70,7 @@
       "instructions": "Listen to the conversations again. Practise saying them aloud.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page11_Track_1.7.mp3"
+        "src": "../audios/student-book-audios/unit_1/page11_Track_1.7.mp3"
       },
       "questions": []
     }
