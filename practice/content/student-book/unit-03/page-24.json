@@ -61,7 +61,7 @@
       "instructions": "Listen to the job descriptions and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page24_Track_3.2.mp3"
+        "src": "../audios/student-book-audios/unit_3/page24_Track_3.2.mp3"
       },
       "questions": []
     },
@@ -71,7 +71,7 @@
       "instructions": "Listen to the questions and answers. Repeat them.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page24_Track_3.3.mp3"
+        "src": "../audios/student-book-audios/unit_3/page24_Track_3.3.mp3"
       },
       "text": "What's his job? He's a businessman.\nWhat's her job? She's an architect.",
       "questions": []
