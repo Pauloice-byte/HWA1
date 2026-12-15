@@ -6,7 +6,7 @@
       "instructions": "Read and listen to the conversations.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page10_Track_1.5.mp3"
+        "src": "../audios/student-book-audios/unit_1/page10_Track_1.5.mp3"
       },
       "text": "Artur: Hi, Dinos. How are you?\nDinos: Fine, thanks, Artur. And you?\nArtur: I'm OK, thanks.\n\nLinda: Hello, May. How are you?\nMay: Very well, thank you. How are you?\nLinda: Fine.",
       "questions": []
@@ -17,7 +17,7 @@
       "instructions": "Listen to the conversations again and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_1/page10_Track_1.5.mp3"
+        "src": "../audios/student-book-audios/unit_1/page10_Track_1.5.mp3"
       },
       "questions": []
     },
