@@ -63,7 +63,7 @@
       "instructions": "Listen and repeat the questions.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page17_Track_2.5.mp3"
+        "src": "../audios/student-book-audios/unit_2/page17_Track_2.5.mp3"
       },
       "text": "What's his name?\nWhat's her name?\nWhere's he from?\nWhere's she from?",
       "questions": []
