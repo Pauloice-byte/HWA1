@@ -1,13 +1,3 @@
-/* =====================================================
-   POLIGLOTA PRACTICE ZONE
-   FREE PRACTICE + INTERACTIVE PAGE NAVIGATION
-
-   Free Practice loads JSON files from:
-   content/free-practice/unit-XX/page-XX.json
-
-   Interactive Page continues using interactive.js.
-===================================================== */
-
 (() => {
 
     /* =========================================
@@ -24,10 +14,46 @@ const book = (
     bookParam === "activity-book"
 ) ? "activity" : "student";
 
-const unit = Number(params.get("unit")) || 1;
-const page = Number(params.get("page")) || 1;
+let unit = Number(params.get("unit")) || 1;
+let page = Number(params.get("page")) || 1;
 
+/* =========================================
+   BOOK PAGE MAPPINGS
+========================================= */
 
+const studentBookPages = {
+    1: [7, 8, 9, 10, 11, 12, 13, 14],
+    2: [15, 16, 17, 18, 19, 20, 21, 22],
+    3: [23, 24, 25, 26, 27, 28, 29, 30],
+    4: [31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
+    5: [41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+    6: [51, 52, 53, 54, 55, 56, 57, 58, 59, 60],
+    7: [61, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+    8: [71, 72, 73, 74, 75, 76, 77, 78, 79, 80],
+    9: [81, 82, 83, 84, 85, 86, 87, 88, 89, 90],
+    10: [91, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+    11: [101, 102, 103, 104, 105, 106, 107, 108, 109, 110],
+    12: [111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+};
+
+const activityBookPages = {
+    1: [6, 7, 8, 9, 10, 11],
+    2: [12, 13, 14, 15, 16, 17],
+    3: [18, 19, 20, 21, 22, 23],
+    4: [24, 25, 26, 27, 28, 29],
+    5: [30, 31, 32, 33, 34, 35],
+    6: [38, 39, 40, 41, 42, 43],
+    7: [44, 45, 46, 47, 48, 49],
+    8: [50, 51, 52, 53, 54, 55],
+    9: [56, 57, 58, 59, 60, 61],
+    10: [62, 63, 64, 65, 66, 67],
+    11: [70, 71, 72, 73, 74, 75],
+    12: [76, 77, 78, 79, 80, 81]
+};
+
+const pageMap = book === "activity"
+    ? activityBookPages
+    : studentBookPages;
     /* =========================================
        ELEMENTS
     ========================================= */
@@ -57,6 +83,9 @@ const page = Number(params.get("page")) || 1;
 
     const exerciseCounter =
     document.getElementById("free-exercise-counter");
+
+   const progressCounter =
+    document.getElementById("free-progress-counter");
 
     const progressBar =
         document.getElementById("progress-bar");
@@ -258,10 +287,128 @@ if (retryButton) {
                 `PAGE ${String(page).padStart(2, "0")}`;
 
         }
+updateFreePageNavigation();
+    }
+
+/* =========================================
+   FREE PRACTICE PAGE NAVIGATION
+========================================= */
+
+function updateFreePageNavigation() {
+
+    const pages = pageMap[unit] || [];
+
+    const currentIndex = pages.indexOf(page);
+
+    if (pagePosition) {
+
+        pagePosition.textContent =
+            `UNIT ${String(unit).padStart(2, "0")} | PAGE ${String(page).padStart(2, "0")}`;
 
     }
 
+    if (previousPageButton) {
 
+        previousPageButton.disabled =
+            currentIndex <= 0;
+
+    }
+
+    if (nextPageButton) {
+
+        nextPageButton.disabled =
+            currentIndex === -1 ||
+            currentIndex >= pages.length - 1;
+
+    }
+
+}
+
+
+function synchronizeMainPresentation() {
+
+    window.parent.postMessage({
+
+        type: "poliglota:book-page-change",
+
+        bookType: book === "student"
+            ? "student"
+            : "activity",
+
+        unit: unit,
+
+        pageNum: page
+
+    }, window.location.origin);
+
+}
+
+
+function navigateFreePage(direction) {
+
+    const pages = pageMap[unit] || [];
+
+    const currentIndex = pages.indexOf(page);
+
+    if (currentIndex === -1) return;
+
+    const newIndex = currentIndex + direction;
+
+    if (newIndex < 0 || newIndex >= pages.length) {
+        return;
+    }
+
+    page = pages[newIndex];
+
+    const newUrl = new URL(window.location.href);
+
+    newUrl.searchParams.set("unit", unit);
+
+    newUrl.searchParams.set("page", page);
+
+    newUrl.searchParams.set("book", book);
+
+    newUrl.searchParams.set("mode", "free");
+
+    history.replaceState({}, "", newUrl);
+
+    closeResultsModal();
+
+    updateLabels();
+
+    updateFreePageNavigation();
+
+    synchronizeMainPresentation();
+
+    loadFreePractice();
+
+}
+
+
+/* PREVIOUS PAGE */
+
+if (previousPageButton) {
+
+    previousPageButton.addEventListener("click", () => {
+
+        navigateFreePage(-1);
+
+    });
+
+}
+
+
+/* NEXT PAGE */
+
+if (nextPageButton) {
+
+    nextPageButton.addEventListener("click", () => {
+
+        navigateFreePage(1);
+
+    });
+
+}
     /* =========================================
        LOAD FREE PRACTICE JSON
     ========================================= */
@@ -639,6 +786,11 @@ if (retryButton) {
 
         }
 
+       if (progressCounter) {
+
+    progressCounter.textContent = "Exercise 0";
+
+}
         if (progressBar) {
 
             progressBar.style.width = "0%";
@@ -676,11 +828,19 @@ if (retryButton) {
 
         const current = currentExerciseIndex + 1;
 
-        if (exerciseCounter) {
+       if (exerciseCounter) {
 
-            exerciseCounter.textContent =
-                `${current} / ${total}`;
+    exerciseCounter.textContent =
+        `EXERCISE ${current} OF ${total}`;
 
+}
+
+if (progressCounter) {
+
+    progressCounter.textContent =
+        `Exercise ${current}`;
+
+}
         }
 
         if (previousButton) {
@@ -798,7 +958,27 @@ if (retryButton) {
 
     }
 
+/* =========================================
+   SHOW ALL ANSWERS
+========================================= */
 
+if (showAnswersButton) {
+
+    showAnswersButton.addEventListener("click", () => {
+
+        if (!freeActivities.length) return;
+
+        const activity =
+            freeActivities[currentExerciseIndex];
+
+        ExerciseEngine.showAllAnswers(
+            exerciseContainer,
+            [activity]
+        );
+
+    });
+
+}
     /* =========================================
        RESULTS
     ========================================= */
