@@ -133,9 +133,10 @@ let exerciseNavigation = null;
     }
 
     function setControlVisibility(element, visible) {
-        if (element) {
-            element.style.display = visible ? "" : "none";
-        }
+    if (element) {
+        element.style.display = visible ? "" : "none";
+    }
+}
 /* =========================================
    ONE-EXERCISE-AT-A-TIME NAVIGATION
 ========================================= */
