@@ -819,109 +819,107 @@ if (nextPageButton) {
 
 
     /* =========================================
-       NAVIGATION
-    ========================================= */
+   NAVIGATION
+========================================= */
 
-    function updateExerciseNavigation() {
+function updateExerciseNavigation() {
 
-        const total = freeActivities.length;
+    const total = freeActivities.length;
 
-        const current = currentExerciseIndex + 1;
+    const current = currentExerciseIndex + 1;
 
-       if (exerciseCounter) {
+    if (exerciseCounter) {
 
-    exerciseCounter.textContent =
-        `EXERCISE ${current} OF ${total}`;
-
-}
-
-if (progressCounter) {
-
-    progressCounter.textContent =
-        `Exercise ${current}`;
-
-}
-        }
-
-        if (previousButton) {
-
-            previousButton.disabled =
-                currentExerciseIndex === 0;
-
-        }
-
-        if (nextButton) {
-
-            nextButton.disabled =
-                currentExerciseIndex === total - 1;
-
-        }
+        exerciseCounter.textContent =
+            `EXERCISE ${current} OF ${total}`;
 
     }
 
+    if (progressCounter) {
 
-    function updateProgress() {
-
-        const total = freeActivities.length;
-
-        if (!total) return;
-
-        const percentage =
-            ((currentExerciseIndex + 1) / total) * 100;
-
-        if (progressBar) {
-
-            progressBar.style.width =
-                `${percentage}%`;
-
-        }
-
-        if (exerciseProgress) {
-
-            exerciseProgress.textContent =
-                `${Math.round(percentage)}%`;
-
-        }
+        progressCounter.textContent =
+            `Exercise ${current}`;
 
     }
-
 
     if (previousButton) {
 
-        previousButton.addEventListener("click", () => {
-
-            if (currentExerciseIndex > 0) {
-
-                currentExerciseIndex--;
-
-                renderCurrentExercise();
-
-            }
-
-        });
+        previousButton.disabled =
+            currentExerciseIndex === 0;
 
     }
-
 
     if (nextButton) {
 
-        nextButton.addEventListener("click", () => {
-
-            if (
-                currentExerciseIndex <
-                freeActivities.length - 1
-            ) {
-
-                currentExerciseIndex++;
-
-                renderCurrentExercise();
-
-            }
-
-        });
+        nextButton.disabled =
+            currentExerciseIndex === total - 1;
 
     }
 
+}
+
+
+function updateProgress() {
+
+    const total = freeActivities.length;
+
+    if (!total) return;
+
+    const percentage =
+        ((currentExerciseIndex + 1) / total) * 100;
+
+    if (progressBar) {
+
+        progressBar.style.width =
+            `${percentage}%`;
+
+    }
+
+    if (exerciseProgress) {
+
+        exerciseProgress.textContent =
+            `${Math.round(percentage)}%`;
+
+    }
+
+}
+
+
+if (previousButton) {
+
+    previousButton.addEventListener("click", () => {
+
+        if (currentExerciseIndex > 0) {
+
+            currentExerciseIndex--;
+
+            renderCurrentExercise();
+
+        }
+
+    });
+
+}
+
+
+if (nextButton) {
+
+    nextButton.addEventListener("click", () => {
+
+        if (
+            currentExerciseIndex <
+            freeActivities.length - 1
+        ) {
+
+            currentExerciseIndex++;
+
+            renderCurrentExercise();
+
+        }
+
+    });
+
+}
 
     /* =========================================
        CHECK ANSWERS
