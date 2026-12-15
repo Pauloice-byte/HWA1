@@ -56,7 +56,7 @@ const page = Number(params.get("page")) || 1;
         document.getElementById("exercise-container");
 
     const exerciseCounter =
-        document.getElementById("exercise-counter");
+    document.getElementById("free-exercise-counter");
 
     const progressBar =
         document.getElementById("progress-bar");
@@ -72,7 +72,28 @@ const page = Number(params.get("page")) || 1;
 
     const checkButton =
         document.getElementById("check-answer");
+   const showAnswersButton =
+    document.getElementById("free-show-answers-btn");
 
+const retryButton =
+    document.getElementById("free-try-again-btn");
+
+const previousPageButton =
+    document.getElementById("free-previous-page");
+
+const nextPageButton =
+    document.getElementById("free-next-page");
+
+const pagePosition =
+    document.getElementById("free-page-position");
+if (retryButton) {
+
+    retryButton.addEventListener(
+        "click",
+        retryExercise
+    );
+
+}
 
     /* =========================================
        RESULTS MODAL
@@ -217,6 +238,13 @@ const page = Number(params.get("page")) || 1;
         const pageLabel =
             document.getElementById("free-page-label");
 
+       if (pagePosition) {
+
+    pagePosition.textContent =
+        `PAGE ${String(page).padStart(2, "0")}`;
+
+}
+       
         if (unitLabel) {
 
             unitLabel.textContent =
