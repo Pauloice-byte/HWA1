@@ -6,7 +6,7 @@
       "instructions": "Look at Sunil and Dana. Listen and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page25_Track_3.4.mp3"
+        "src": "../audios/unit_3/page25_Track_3.4.mp3"
       },
       "text": "Sunil: He isn't a teacher. He's a student.\nDana: She isn't a nurse. She's a doctor.",
       "questions": []
@@ -72,7 +72,7 @@
       "instructions": "Listen and check your answers. Practise the questions and answers with a partner.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page25_Track_3.5.mp3"
+        "src": "../audios/unit_3/page25_Track_3.5.mp3"
       },
       "questions": []
     },
@@ -82,7 +82,7 @@
       "instructions": "Read and listen. Then listen again and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page25_Track_3.6.mp3"
+        "src": "../audios/unit_3/page25_Track_3.6.mp3"
       },
       "text": "Is Adam from Australia? No, he isn't.\nIs he from Canada? No, he isn't.\nIs he from England? Yes, he is.",
       "questions": []

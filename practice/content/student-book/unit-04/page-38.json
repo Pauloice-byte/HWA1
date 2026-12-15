@@ -6,7 +6,7 @@
       "instructions": "Listen to the letters of the alphabet. Practise them.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page38_Track_4.14.mp3"
+        "src": "../audios/unit_4/page38_Track_4.14.mp3"
       },
       "text": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
       "questions": []
@@ -17,7 +17,7 @@
       "instructions": "Listen and practise the groups of letters.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page38_Track_4.15.mp3"
+        "src": "../audios/unit_4/page38_Track_4.15.mp3"
       },
       "text": "/eɪ/ – a h j k\n/iː/ – b c d e g p t v\n/e/ – f l m n s x z\n/aɪ/ – i y\n/əʊ/ – o\n/uː/ – q u w\n/ɑː/ – r",
       "questions": []
@@ -28,7 +28,7 @@
       "instructions": "Listen to people spell their first names and surnames. Write the names.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page38_Track_4.16.mp3"
+        "src": "../audios/unit_4/page38_Track_4.16.mp3"
       },
       "questions": []
     },
@@ -101,7 +101,7 @@
       "instructions": "Listen and check your answers.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page38_Track_4.17.mp3"
+        "src": "../audios/unit_4/page38_Track_4.17.mp3"
       },
       "questions": []
     }

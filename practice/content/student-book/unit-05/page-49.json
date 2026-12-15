@@ -12,7 +12,7 @@
       "instructions": "Listen and repeat the numbers.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page49_Track_5.14.mp3"
+        "src": "../audios/unit_5/page49_Track_5.14.mp3"
       },
       "text": "10 – ten\n20 – twenty\n30 – thirty\n40 – forty\n50 – fifty\n60 – sixty\n70 – seventy\n80 – eighty\n90 – ninety\n100 – one hundred",
       "questions": []
@@ -30,7 +30,7 @@
       "instructions": "Read and listen to the prices. Practise saying them.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page49_Track_5.15.mp3"
+        "src": "../audios/unit_5/page49_Track_5.15.mp3"
       },
       "text": "30p – thirty p\n50p – fifty p\n75p – seventy-five p\n£1 – one pound\n£20 – twenty pounds\n£75 – seventy-five pounds\n£1.60 – one pound sixty\n£3.45 – three pounds forty-five\n£22.80 – twenty-two pounds eighty",
       "questions": []
@@ -48,7 +48,7 @@
       "instructions": "Listen and select the correct price for each picture.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page49_Track_5.17.mp3"
+        "src": "../audios/unit_5/page49_Track_5.17.mp3"
       },
       "questions": []
     },

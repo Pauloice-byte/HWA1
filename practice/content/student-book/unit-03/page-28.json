@@ -72,7 +72,7 @@
       "instructions": "Listen and check your answers. Practise the lines.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page28_Track_3.10.mp3"
+        "src": "../audios/unit_3/page28_Track_3.10.mp3"
       },
       "questions": []
     },
@@ -82,7 +82,7 @@
       "instructions": "Listen to the interview with the girls and answer the questions.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page28_Track_3.11.mp3"
+        "src": "../audios/unit_3/page28_Track_3.11.mp3"
       },
       "questions": []
     },

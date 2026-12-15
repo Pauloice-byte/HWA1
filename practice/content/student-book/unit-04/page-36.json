@@ -97,7 +97,7 @@
       "instructions": "Listen and check your answers.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page36_Track_4.11.mp3"
+        "src": "../audios/unit_4/page36_Track_4.11.mp3"
       },
       "questions": []
     },
@@ -156,7 +156,7 @@
       "instructions": "Listen and read about Melisa. Then answer the questions.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page36_Track_4.12.mp3"
+        "src": "../audios/unit_4/page36_Track_4.12.mp3"
       },
       "text": "Melisa is from Turkey. She's very funny and likes her emails. Lisa is 22 and she's a receptionist at the Hotel Amira in Istanbul. She loves her job. She likes meeting interesting people from around the world.",
       "questions": []

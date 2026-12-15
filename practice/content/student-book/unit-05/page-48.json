@@ -6,7 +6,7 @@
       "instructions": "Daniel and Tam meet at a party in London. Look at the photo and listen to their conversation. Do they know each other well or not very well?",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page48_Track_5.13.mp3"
+        "src": "../audios/unit_5/page48_Track_5.13.mp3"
       },
       "questions": []
     },
@@ -16,7 +16,7 @@
       "instructions": "Listen again. Choose the correct line in each pair.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page48_Track_5.13.mp3"
+        "src": "../audios/unit_5/page48_Track_5.13.mp3"
       },
       "questions": [
         {

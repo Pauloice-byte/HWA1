@@ -109,7 +109,7 @@
       "instructions": "Listen and repeat the vocabulary.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page42_Track_5.1.mp3"
+        "src": "../audios/unit_5/page42_Track_5.1.mp3"
       },
       "questions": []
     },

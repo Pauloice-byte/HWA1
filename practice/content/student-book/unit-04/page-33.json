@@ -43,7 +43,7 @@
       "instructions": "Listen, check your answers and practise the questions.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page33_Track_4.3.mp3"
+        "src": "../audios/unit_4/page33_Track_4.3.mp3"
       },
       "questions": []
     },
@@ -53,7 +53,7 @@
       "instructions": "Listen and repeat the family words.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page33_Track_4.4.mp3"
+        "src": "../audios/unit_4/page33_Track_4.4.mp3"
       },
       "text": "mother, daughter, sister, wife, father, son, brother, husband, parents, children",
       "questions": []
@@ -121,7 +121,7 @@
       "instructions": "Listen to the McCaul family. Who is speaking?",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page33_Track_4.6.mp3"
+        "src": "../audios/unit_4/page33_Track_4.6.mp3"
       },
       "questions": []
     },

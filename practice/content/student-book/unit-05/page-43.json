@@ -6,7 +6,7 @@
       "instructions": "Listen and repeat the negative sentences.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page43_Track_5.3.mp3"
+        "src": "../audios/unit_5/page43_Track_5.3.mp3"
       },
       "text": "I don't like tomatoes.\nI don't like football.",
       "questions": []
@@ -24,7 +24,7 @@
       "instructions": "Listen to Dexter and complete the text.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page43_Track_5.4.mp3"
+        "src": "../audios/unit_5/page43_Track_5.4.mp3"
       },
       "questions": [
         {
@@ -45,7 +45,7 @@
       "instructions": "Listen and repeat the questions and answers.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page43_Track_5.5.mp3"
+        "src": "../audios/unit_5/page43_Track_5.5.mp3"
       },
       "text": "Do you like golf? Yes, I do.\nDo you like tennis? No, I don't.",
       "questions": []
@@ -56,7 +56,7 @@
       "instructions": "Listen to Dexter and Daisy. What do they like? What don't they like? Write the adjectives.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_5/page43_Track_5.6.mp3"
+        "src": "../audios/unit_5/page43_Track_5.6.mp3"
       },
       "text": "Adjectives: disgusting, boring, delicious, great, fantastic, horrible, cool, exciting.",
       "questions": []

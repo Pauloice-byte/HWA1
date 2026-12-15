@@ -6,7 +6,7 @@
       "instructions": "Read the questions and answers. Listen and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page23_Track_3.1.mp3"
+        "src": "../audios/unit_3/page23_Track_3.1.mp3"
       },
       "text": "1. What's your name?\nMy name's Jordan.\n\n2. Where are you from?\nI'm from the US.\n\n3. What's your job?\nI'm a teacher.",
       "questions": []

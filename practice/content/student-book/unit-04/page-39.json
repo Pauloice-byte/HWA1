@@ -13,7 +13,7 @@
       "instructions": "Listen and complete the conversation.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page39_Track_4.18.mp3"
+        "src": "../audios/unit_4/page39_Track_4.18.mp3"
       },
       "questions": [
         {
@@ -54,7 +54,7 @@
       "instructions": "Listen and complete the conversation.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page39_Track_4.19.mp3"
+        "src": "../audios/unit_4/page39_Track_4.19.mp3"
       },
       "questions": [
         {
@@ -117,7 +117,7 @@
       "instructions": "Listen and complete the email addresses.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page39_Track_4.20.mp3"
+        "src": "../audios/unit_4/page39_Track_4.20.mp3"
       },
       "text": "Notice how we say email addresses:\n@ = at\n. = dot\ncom = /kɒm/\nco = /kəʊ/\nuk = /juːˈkeɪ/\nca = /siːˈeɪ/",
       "questions": []

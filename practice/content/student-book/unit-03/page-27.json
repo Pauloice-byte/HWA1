@@ -6,7 +6,7 @@
       "instructions": "Look at the pictures of Diego and Isabella. Listen to the conversations and complete the chart.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page27_Track_3.9.mp3"
+        "src": "../audios/unit_3/page27_Track_3.9.mp3"
       },
       "text": "Diego: First name – Diego. Surname – Hernandez. Country – Mexico. Age – 42.\nIsabella: First name – Isabella. Surname – Blanco. Phone number – 08842 666455. Job – waitress.",
       "questions": []

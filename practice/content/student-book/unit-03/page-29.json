@@ -6,7 +6,7 @@
       "instructions": "Listen and look at the photographs.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page29_Track_3.12.mp3"
+        "src": "../audios/unit_3/page29_Track_3.12.mp3"
       },
       "questions": []
     },
@@ -53,7 +53,7 @@
       "instructions": "Listen again and check your answers.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_3/page29_Track_3.12.mp3"
+        "src": "../audios/unit_3/page29_Track_3.12.mp3"
       },
       "questions": []
     },

@@ -50,7 +50,7 @@
       "instructions": "Read and listen to the description of Ian and his family.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_4/page32_Track_4.2.mp3"
+        "src": "../audios/unit_4/page32_Track_4.2.mp3"
       },
       "text": "This is Ian McCaul. He's married and this is his family. Their house is in Belfast, in Northern Ireland. He's a head teacher. Ian's school is in the centre of town.\n\nJenny is Ian's wife. She's a nurse. Her hospital is in the centre of town, too.\n\nOur children are Michael and Becky. Michael is 18, he's at university in Belfast. Becky is 14 – she's at St Dominic's High School. We're all very happy in Belfast.",
       "questions": []
