@@ -1,4 +1,5 @@
-[
+{
+  "activities": [
   {
     "title": "International Greetings",
     "type": "matching",
@@ -125,4 +126,6 @@
       }
     ]
   }
-]
+
+  ]
+}
