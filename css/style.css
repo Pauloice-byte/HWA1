@@ -5483,3 +5483,102 @@ body.sidebar-hidden #prev-btn {
         font-size: 24px;
     }
 }
+/* =========================================
+   INTERACTIVE PAGE — EMPTY STATE
+========================================= */
+
+#interactive-exercise-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 65vh;
+}
+
+.interactive-empty-state {
+    width: min(480px, 90%);
+    padding: 55px 40px;
+    text-align: center;
+
+    background: #ffffff;
+    border: 1px solid #e5eded;
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 45px rgba(24, 54, 56, 0.07);
+
+    animation: premiumAppear 0.5s ease;
+}
+
+.empty-state-icon {
+    width: 82px;
+    height: 82px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e8f4f2;
+    border-radius: 24px;
+
+    font-size: 36px;
+}
+
+.empty-state-label {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #23877e;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.interactive-empty-state h2 {
+    margin: 0 0 14px;
+
+    color: #183638;
+
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.6px;
+}
+
+.interactive-empty-state p {
+    max-width: 350px;
+
+    margin: 0 auto;
+
+    color: #819394;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.empty-state-decoration {
+    width: 45px;
+    height: 4px;
+
+    margin: 28px auto 0;
+
+    background: #48e082;
+    border-radius: 10px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .interactive-empty-state {
+        padding: 40px 22px;
+    }
+
+    .interactive-empty-state h2 {
+        font-size: 21px;
+    }
+
+}
