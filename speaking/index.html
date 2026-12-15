@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poliglota | Speaking</title>
+  <link rel="stylesheet" href="css/speaking.css">
+</head>
+<body>
+  <div class="speaking-shell">
+    <header class="topbar">
+      <div class="brand-mark">P<span>·</span></div>
+      <div class="topbar-copy">
+        <span class="eyebrow">ACADEMIA POLIGLOTA</span>
+        <strong>Speaking Area</strong>
+      </div>
+      <div class="page-context" id="page-context">STUDENT BOOK · UNIT 01 · PAGE 07</div>
+    </header>
+
+    <main>
+      <section id="home-view" class="view active">
+        <div class="hero">
+          <span class="eyebrow">YOUR ENGLISH. YOUR VOICE.</span>
+          <h1>Speak with <em>confidence.</em></h1>
+          <p>Practise what you are learning and build confidence in real-life conversations.</p>
+        </div>
+
+        <div class="mode-grid">
+          <button class="mode-card page-card" id="interactive-mode-btn">
+            <span class="card-index">01 / STUDENT BOOK</span>
+            <span class="mode-icon">▤</span>
+            <h2>Interactive Speaking</h2>
+            <p>Speak about the vocabulary, grammar and topics on the Student Book page you are studying.</p>
+            <span class="card-action">Practise this page <b>→</b></span>
+          </button>
+          <button class="mode-card challenge-card" id="challenges-mode-btn">
+            <span class="card-index">02 / REAL-LIFE ENGLISH</span>
+            <span class="mode-icon">◎</span>
+            <h2>Speaking Challenges</h2>
+            <p>Take part in simulated conversations in everyday situations with an AI conversation partner.</p>
+            <span class="card-action">Explore scenarios <b>→</b></span>
+          </button>
+        </div>
+        <p class="privacy-note">Your microphone is only used after you press the speaking button.</p>
+      </section>
+
+      <section id="interactive-view" class="view">
+        <div class="section-heading">
+          <button class="text-button back-home">← Speaking Home</button>
+          <span class="eyebrow">PART 1 · STUDENT BOOK</span>
+          <h1>Interactive <em>Speaking</em></h1>
+          <p id="interactive-intro">Practise the language from your current Student Book page.</p>
+        </div>
+        <div class="session-layout">
+          <aside class="lesson-panel">
+            <span class="eyebrow">TODAY'S SPEAKING</span>
+            <h3 id="lesson-title">Page speaking practice</h3>
+            <div class="lesson-meta" id="lesson-meta">Unit 01 · Page 07</div>
+            <div class="focus-list" id="focus-list"></div>
+            <div class="phrase-box">
+              <span class="eyebrow">USEFUL LANGUAGE</span>
+              <div id="phrase-list">Loading phrases…</div>
+            </div>
+          </aside>
+          <section class="conversation-panel">
+            <div class="conversation-head">
+              <div class="ai-avatar">AI</div>
+              <div><strong>Poliglota Speaking Partner</strong><small id="conversation-status">Ready when you are</small></div>
+              <span class="level-pill">A1</span>
+            </div>
+            <div class="chat-log" id="chat-log" aria-live="polite">
+              <div class="chat-bubble ai-bubble">Hello! I'm your speaking partner. Let's practise the English from this page together. Press Start when you're ready.</div>
+            </div>
+            <div class="transcript-preview" id="transcript-preview">Your spoken words will appear here.</div>
+            <div class="mic-controls">
+              <button id="start-session-btn" class="primary-button">Start speaking practice</button>
+              <button id="speak-btn" class="mic-button" disabled aria-label="Speak">🎙</button>
+              <button id="stop-session-btn" class="secondary-button" disabled>Finish</button>
+            </div>
+            <p class="support-note" id="speech-support-note">Microphone access is required. Use Chrome or Edge for the best speech-recognition support.</p>
+          </section>
+        </div>
+      </section>
+
+      <section id="challenges-view" class="view">
+        <div class="section-heading">
+          <button class="text-button back-home">← Speaking Home</button>
+          <span class="eyebrow">PART 2 · REAL-LIFE ENGLISH</span>
+          <h1>Speaking <em>Challenges</em></h1>
+          <p>Choose a situation, meet your conversation partner and speak your way through it.</p>
+        </div>
+        <div class="scenario-grid" id="scenario-grid"></div>
+      </section>
+
+      <section id="challenge-session-view" class="view">
+        <div class="section-heading compact-heading">
+          <button class="text-button" id="back-to-scenarios">← All scenarios</button>
+          <span class="eyebrow">SPEAKING CHALLENGE</span>
+          <h1 id="scenario-title">At a Restaurant</h1>
+          <p id="scenario-mission">Complete the conversation using your own words.</p>
+        </div>
+        <div class="challenge-session">
+          <div class="scenario-brief">
+            <div class="scenario-illustration" id="scenario-emoji">☕</div>
+            <h3 id="scenario-partner">Your conversation partner</h3>
+            <p id="scenario-role">You are speaking with a waiter.</p>
+            <div class="phrase-box"><span class="eyebrow">HELPFUL PHRASES</span><div id="scenario-phrases"></div></div>
+          </div>
+          <div class="conversation-panel">
+            <div class="conversation-head"><div class="ai-avatar">AI</div><div><strong id="partner-name">James · Waiter</strong><small id="challenge-status">Ready to begin</small></div><span class="level-pill">A1</span></div>
+            <div class="chat-log" id="challenge-chat-log"></div>
+            <div class="transcript-preview" id="challenge-transcript">Your spoken words will appear here.</div>
+            <div class="mic-controls">
+              <button id="begin-challenge-btn" class="primary-button">Begin conversation</button>
+              <button id="challenge-speak-btn" class="mic-button" disabled aria-label="Speak">🎙</button>
+              <button id="end-challenge-btn" class="secondary-button" disabled>Finish</button>
+            </div>
+            <p class="support-note" id="challenge-support-note">Speak naturally. You can ask for a hint at any time.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><span>POLIGLOTA SPEAKING</span><span>Listen · Speak · Improve</span></footer>
+  </div>
+  <script src="js/speaking.js"></script>
+</body>
+</html>
