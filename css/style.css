@@ -5732,3 +5732,12 @@ body.sidebar-hidden #prev-btn {
     }
 
 }
+/* INTERACTIVE PRACTICE LABEL */
+
+#interactive-practice-sidebar .control-label {
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    color: rgba(255, 255, 255, 0.86);
+}
