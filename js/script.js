@@ -796,7 +796,26 @@ window.addEventListener("load", () => {
         }
 
     }
+// ==========================
+// RESTORE SPEAKING
+// ==========================
 
+if (environmentState.environment === "speaking") {
+
+    speakingFrame.src = environmentState.iframeSrc;
+
+    speakingEnvironment.classList.add("active");
+
+    const page = getCurrentPracticePage();
+
+    if (page && page.book === "student") {
+
+        speakingPageLabel.textContent =
+            `STUDENT BOOK | UNIT ${String(page.unit).padStart(2, "0")} | PAGE ${page.page}`;
+
+    }
+
+}
 });
 
 // ==========================
