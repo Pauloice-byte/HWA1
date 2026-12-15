@@ -706,7 +706,7 @@ window.addEventListener("load", function() {
 
             <div>
                 <span>ACADEMIA POLIGLOTA</span>
-                <strong>SPEAKING PRACTICE</strong>
+                <strong id="speaking-page-label">SPEAKING PRACTICE</strong>
             </div>
 
             <button type="button" id="hide-speaking-btn">
@@ -715,17 +715,11 @@ window.addEventListener("load", function() {
 
         </div>
 
-        <div class="speaking-placeholder">
-
-            <div class="speaking-placeholder-icon">🎙</div>
-
-            <h1>Speaking Practice</h1>
-
-            <p>Your personal AI speaking assistant is coming soon.</p>
-
-            <span>COMING SOON</span>
-
-        </div>
+        <iframe
+            id="speaking-frame"
+            title="Poliglota AI Speaking Practice"
+            allow="microphone"
+        ></iframe>
 
     </div>
 
