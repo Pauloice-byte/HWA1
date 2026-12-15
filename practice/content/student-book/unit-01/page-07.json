@@ -5,31 +5,35 @@
     "instructions": "Match each greeting with its English meaning.",
     "questions": [
       {
-        "left": "Salut",
-        "right": "Hello"
-      },
-      {
-        "left": "Konnichiwa",
-        "right": "Hello"
-      },
-      {
-        "left": "Ciao",
-        "right": "Hello"
-      },
-      {
-        "left": "Hej",
-        "right": "Hello"
-      },
-      {
-        "left": "Ahoj",
-        "right": "Hello"
+        "pairs": [
+          {
+            "left": "Salut",
+            "right": "Hello"
+          },
+          {
+            "left": "Konnichiwa",
+            "right": "Hello"
+          },
+          {
+            "left": "Ciao",
+            "right": "Hello"
+          },
+          {
+            "left": "Hej",
+            "right": "Hello"
+          },
+          {
+            "left": "Ahoj",
+            "right": "Hello"
+          }
+        ]
       }
     ]
   },
   {
     "title": "Unit 1 Overview",
     "type": "multiple-choice",
-    "instructions": "Choose the correct answer about the topics introduced in Unit 1.",
+    "instructions": "Choose the correct answer.",
     "questions": [
       {
         "question": "Which grammar topic is introduced in this unit?",
@@ -68,11 +72,11 @@
         "answer": 0
       },
       {
-        "question": "Which everyday English expression is introduced?",
+        "question": "Which everyday expression is introduced?",
         "options": [
           "Good morning!",
-          "See you tomorrow!",
-          "Congratulations!"
+          "Congratulations!",
+          "See you tomorrow!"
         ],
         "answer": 0
       }
