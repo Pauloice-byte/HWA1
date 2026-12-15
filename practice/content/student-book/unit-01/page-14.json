@@ -1,4 +1,5 @@
-[
+{
+  "activities": [
   {
     "title": "Am, Are and Is",
     "type": "multiple-choice",
@@ -197,4 +198,5 @@
       }
     ]
   }
-]
+  ]
+}
