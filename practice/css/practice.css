@@ -2493,3 +2493,37 @@ body {
         font-size: 9px;
     }
 }
+/* =========================================
+   INTERACTIVE PAGE — CLEAN HEADER
+========================================= */
+
+#interactive-page-view .practice-header {
+    padding-top: 10px;
+}
+
+#interactive-page-view .practice-header h1 {
+    margin-top: 0;
+}
+
+
+/* =========================================
+   NAVIGATION ORDER
+========================================= */
+
+/* Exercise navigation comes first */
+
+.interactive-exercise-navigation {
+    order: 1;
+}
+
+/* Page navigation comes second */
+
+.interactive-page-navigation {
+    order: 2;
+}
+
+/* Action buttons remain last */
+
+#interactive-page-view .interactive-navigation {
+    order: 3;
+}
