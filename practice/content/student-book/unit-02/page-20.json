@@ -6,7 +6,7 @@
       "instructions": "Read and listen to the text.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page20_Track_2.10.mp3"
+        "src": "../audios/student-book-audios/unit_2/page20_Track_2.10.mp3"
       },
       "text": "This is a photo of Claude and Holly Duval from Montreal in Canada. They are on holiday in New York City. Holly is from Canada and Claude is from France. They are married. Holly is an architect. Her office is in the centre of Montreal. Claude is a doctor. His hospital is in the centre of Montreal, too.",
       "questions": []
@@ -98,7 +98,7 @@
       "instructions": "Listen to Claude and Holly. Complete the conversations using the words provided.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page20_Track_2.11.mp3"
+        "src": "../audios/student-book-audios/unit_2/page20_Track_2.11.mp3"
       },
       "questions": [
         {
@@ -129,7 +129,7 @@
       "instructions": "Listen again and check your answers. Practise the conversations.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page20_Track_2.11.mp3"
+        "src": "../audios/student-book-audios/unit_2/page20_Track_2.11.mp3"
       },
       "questions": []
     }
