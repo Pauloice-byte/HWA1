@@ -190,172 +190,167 @@
     </section>
 
 
-    <!-- =================================
-         INTERACTIVE PAGE
-    ================================== -->
-
-    <section id="interactive-page-view" style="display:none;">
-
-        <button class="practice-back-btn"
-                id="interactive-page-back">
-            ← Back to Practice Zone
-        </button>
-
-
-        <header class="practice-header">
-
-            <div>
-
-                <span class="brand">ACADEMIA POLIGLOTA</span>
-
-                <h1>Interactive Page</h1>
-
-                <p>
-                    Complete the exercises and check your answers.
-                </p>
-
-            </div>
-
-            <div class="page-information">
-
-                <span id="interactive-unit-label">UNIT 01</span>
-
-                <strong id="interactive-page-label">PAGE 06</strong>
-
-            </div>
-
-        </header>
-
-
-        <!-- INTERACTIVE EXERCISES -->
-
-        <main id="interactive-exercise-container">
-
-            <div class="loading-message">
-                Loading interactive page...
-            </div>
-
-        </main>
-        <!-- INTERACTIVE PAGE NAVIGATION -->
-
-        <footer class="interactive-page-navigation">
-
-            <button id="previous-interactive-page">
-                ← Previous Page
-            </button>
-
-            <span id="interactive-page-position">
-                PAGE 06
-            </span>
-
-            <button id="next-interactive-page">
-                Next Page →
-            </button>
-
-        </footer>
-
-        <!-- INTERACTIVE CONTROLS -->
-
-        <footer class="interactive-navigation">
-
-            <button id="interactive-check-btn">
-                Check Answers
-            </button>
-
-            <button id="show-all-answers-btn">
-                Show All Answers
-            </button>
-
-            <button id="interactive-try-again-btn">
-                Try Again
-            </button>
-
-        </footer>
-
-        <!-- =================================
-     INTERACTIVE RESULTS MODAL
+   <!-- =================================
+     INTERACTIVE PAGE
 ================================== -->
 
-<div class="results-modal-overlay"
-     id="results-modal"
-     aria-hidden="true">
+<section id="interactive-page-view" style="display:none;">
 
-    <div class="results-modal"
-         role="dialog"
-         aria-modal="true"
-         aria-labelledby="results-title">
+    <header class="practice-header">
 
-        <button class="results-close-btn"
-                id="results-close-btn"
-                aria-label="Close results">
-            &times;
+        <div>
+
+            <h1>Interactive Page</h1>
+
+            <p>
+                Complete the exercises and check your answers.
+            </p>
+
+        </div>
+
+        <div class="page-information">
+
+            <span id="interactive-unit-label">UNIT 01</span>
+
+            <strong id="interactive-page-label">PAGE 06</strong>
+
+        </div>
+
+    </header>
+
+
+    <!-- INTERACTIVE EXERCISES -->
+
+    <main id="interactive-exercise-container">
+
+        <div class="loading-message">
+            Loading interactive page...
+        </div>
+
+    </main>
+
+
+    <!-- INTERACTIVE PAGE NAVIGATION -->
+
+    <footer class="interactive-page-navigation">
+
+        <button id="previous-interactive-page">
+            ← Previous Page
         </button>
 
-        <div class="results-icon" id="results-icon">
-            ✓
-        </div>
-
-        <span class="results-eyebrow">
-            INTERACTIVE PAGE COMPLETED
+        <span id="interactive-page-position">
+            PAGE 06
         </span>
 
-        <h2 id="results-title">
-            Your Results
-        </h2>
+        <button id="next-interactive-page">
+            Next Page →
+        </button>
 
-        <div class="results-score">
-            <strong id="results-percentage">0%</strong>
-            <span>Overall Score</span>
-        </div>
+    </footer>
 
-        <div class="results-progress-track">
-            <div id="results-progress-bar"></div>
-        </div>
 
-        <div class="results-summary">
+    <!-- INTERACTIVE CONTROLS -->
 
-            <div class="results-stat correct-stat">
+    <footer class="interactive-navigation">
 
-                <span class="results-stat-icon">✓</span>
+        <button id="interactive-check-btn">
+            Check Answers
+        </button>
 
-                <strong id="results-correct">0</strong>
+        <button id="show-all-answers-btn">
+            Show All Answers
+        </button>
 
-                <span>Correct</span>
+        <button id="interactive-try-again-btn">
+            Try Again
+        </button>
+
+    </footer>
+
+
+    <!-- RESULTS MODAL -->
+
+    <div class="results-modal-overlay"
+         id="results-modal"
+         aria-hidden="true">
+
+        <div class="results-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="results-title">
+
+            <button class="results-close-btn"
+                    id="results-close-btn"
+                    aria-label="Close results">
+                &times;
+            </button>
+
+            <div class="results-icon" id="results-icon">
+                ✓
+            </div>
+
+            <span class="results-eyebrow">
+                INTERACTIVE PAGE COMPLETED
+            </span>
+
+            <h2 id="results-title">
+                Your Results
+            </h2>
+
+            <div class="results-score">
+                <strong id="results-percentage">0%</strong>
+                <span>Overall Score</span>
+            </div>
+
+            <div class="results-progress-track">
+                <div id="results-progress-bar"></div>
+            </div>
+
+            <div class="results-summary">
+
+                <div class="results-stat correct-stat">
+
+                    <span class="results-stat-icon">✓</span>
+
+                    <strong id="results-correct">0</strong>
+
+                    <span>Correct</span>
+
+                </div>
+
+                <div class="results-stat incorrect-stat">
+
+                    <span class="results-stat-icon">×</span>
+
+                    <strong id="results-incorrect">0</strong>
+
+                    <span>Incorrect</span>
+
+                </div>
 
             </div>
 
-            <div class="results-stat incorrect-stat">
+            <p class="results-message" id="results-message">
+                Keep practising. Every attempt helps you improve.
+            </p>
 
-                <span class="results-stat-icon">×</span>
+            <div class="results-actions">
 
-                <strong id="results-incorrect">0</strong>
+                <button id="results-retry-btn">
+                    Try Again
+                </button>
 
-                <span>Incorrect</span>
+                <button id="results-close-action">
+                    Continue
+                </button>
 
             </div>
-
-        </div>
-
-        <p class="results-message" id="results-message">
-            Keep practising. Every attempt helps you improve.
-        </p>
-
-        <div class="results-actions">
-
-            <button id="results-retry-btn">
-                Try Again
-            </button>
-
-            <button id="results-close-action">
-                Continue
-            </button>
 
         </div>
 
     </div>
 
-</div>
-    </section>
+</section>
 
 </div>
 
