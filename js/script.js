@@ -2258,29 +2258,83 @@ hidePracticeBtn.addEventListener("click", function() {
 ===================================================== */
 
 const speakingBtn = document.getElementById("speaking-btn");
+
 const speakingEnvironment = document.getElementById("speaking-environment");
+
+const speakingFrame = document.getElementById("speaking-frame");
+
+const speakingPageLabel = document.getElementById("speaking-page-label");
+
 const hideSpeakingBtn = document.getElementById("hide-speaking-btn");
 
 
-/* OPEN SPEAKING */
+/* =====================================================
+   OPEN SPEAKING
+===================================================== */
+
+function openSpeaking() {
+
+    const page = getCurrentPracticePage();
+
+    // A book page must be open first.
+    if (!page) {
+
+        alert("Please open a Student Book page first.");
+
+        return;
+    }
+
+    // Speaking is available only for the Student Book.
+    if (page.book !== "student") {
+
+        alert("Speaking Practice is only available for Student Book pages.");
+
+        return;
+    }
+
+    // Build the Speaking application URL.
+    const speakingUrl =
+        `speaking/index.html?unit=${page.unit}&page=${page.page}`;
+
+    // Load the application.
+    speakingFrame.src = speakingUrl;
+
+    // Update the header.
+    speakingPageLabel.textContent =
+        `STUDENT BOOK | UNIT ${String(page.unit).padStart(2, "0")} | PAGE ${page.page}`;
+
+    // Save the environment for session restoration.
+    saveEnvironmentState("speaking", speakingUrl);
+
+    // Show Speaking.
+    speakingEnvironment.classList.add("active");
+
+    closeDropdowns();
+
+}
+
+
+/* =====================================================
+   SPEAKING BUTTON
+===================================================== */
 
 speakingBtn.addEventListener("click", function(event) {
 
     event.preventDefault();
     event.stopPropagation();
 
-    closeDropdowns();
-
-    saveEnvironmentState("speaking", "");
-
-    speakingEnvironment.classList.add("active");
+    openSpeaking();
 
 });
 
 
-/* CLOSE SPEAKING */
+/* =====================================================
+   CLOSE SPEAKING
+===================================================== */
 
 hideSpeakingBtn.addEventListener("click", function() {
+
+    speakingFrame.src = "about:blank";
 
     speakingEnvironment.classList.remove("active");
 
