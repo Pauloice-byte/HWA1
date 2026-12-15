@@ -1,4 +1,5 @@
-[
+{
+  "activities": [
   {
     "title": "Numbers 1–10",
     "type": "multiple-choice",
@@ -202,4 +203,5 @@
       }
     ]
   }
-]
+  ]
+}
