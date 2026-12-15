@@ -136,7 +136,6 @@ let exerciseNavigation = null;
         if (element) {
             element.style.display = visible ? "" : "none";
         }
-    }
 /* =========================================
    ONE-EXERCISE-AT-A-TIME NAVIGATION
 ========================================= */
@@ -150,38 +149,35 @@ function createExerciseNavigation() {
 
     exerciseNavigation.innerHTML = `
         <button type="button" id="previous-interactive-exercise">
-            &#8592; Previous
+            ← Previous Activity
         </button>
 
-        <span id="interactive-exercise-position">EXERCISE 1 OF 1</span>
+        <span id="interactive-exercise-position">
+            EXERCISE 1 OF 1
+        </span>
 
         <button type="button" id="next-interactive-exercise">
-            Next &#8594;
+            Next Activity →
         </button>
     `;
 
+    // IMPORTANT:
+    // Select the page navigation specifically inside
+    // the Interactive Page section, not Free Practice.
 
-const pageNavigation = document.querySelector(
-    ".interactive-page-navigation"
-);
-
-if (pageNavigation) {
-
-    pageNavigation.before(exerciseNavigation);
-
-} else {
-
-    const actionNavigation = document.querySelector(
-        ".interactive-navigation"
+    const pageNavigation = document.querySelector(
+        "#interactive-page-view .interactive-page-navigation"
     );
 
-    if (actionNavigation) {
-        actionNavigation.before(exerciseNavigation);
-    } else {
-        interactiveContainer.after(exerciseNavigation);
-    }
+    if (pageNavigation) {
 
-}
+        pageNavigation.before(exerciseNavigation);
+
+    } else {
+
+        interactiveContainer.after(exerciseNavigation);
+
+    }
 
     document.getElementById(
         "previous-interactive-exercise"
@@ -194,6 +190,7 @@ if (pageNavigation) {
     ).addEventListener("click", () => {
         navigateInteractiveExercise(1);
     });
+
 }
 
 
