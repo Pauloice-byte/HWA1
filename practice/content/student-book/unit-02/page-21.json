@@ -12,7 +12,7 @@
       "instructions": "Listen, read and repeat.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page21_Track_2.12.mp3"
+        "src": "../audios/student-book-audios/unit_2/page21_Track_2.12.mp3"
       },
       "text": "11 – eleven\n12 – twelve\n13 – thirteen\n14 – fourteen\n15 – fifteen\n16 – sixteen\n17 – seventeen\n18 – eighteen\n19 – nineteen\n20 – twenty",
       "questions": []
@@ -212,7 +212,7 @@
       "instructions": "Listen and repeat. Say the numbers 1–30 round the class.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page21_Track_2.13.mp3"
+        "src": "../audios/student-book-audios/unit_2/page21_Track_2.13.mp3"
       },
       "questions": []
     },
@@ -222,7 +222,7 @@
       "instructions": "Listen and select the numbers you hear.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page21_Track_2.14.mp3"
+        "src": "../audios/student-book-audios/unit_2/page21_Track_2.14.mp3"
       },
       "questions": []
     },
@@ -239,7 +239,7 @@
       "instructions": "Listen and find out the ages of the people in the photographs.",
       "media": {
         "type": "audio",
-        "src": "audios/student-book-audios/unit_2/page21_Track_2.15.mp3"
+        "src": "../audios/student-book-audios/unit_2/page21_Track_2.15.mp3"
       },
       "questions": []
     }
