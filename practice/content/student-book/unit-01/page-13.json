@@ -1,0 +1,205 @@
+[
+  {
+    "title": "Numbers 1–10",
+    "type": "multiple-choice",
+    "instructions": "Choose the correct word for each number.",
+    "questions": [
+      {
+        "type": "multiple-choice",
+        "question": "1",
+        "options": ["one", "two", "three"],
+        "answer": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "3",
+        "options": ["four", "three", "five"],
+        "answer": 1
+      },
+      {
+        "type": "multiple-choice",
+        "question": "5",
+        "options": ["six", "seven", "five"],
+        "answer": 2
+      },
+      {
+        "type": "multiple-choice",
+        "question": "8",
+        "options": ["eight", "nine", "ten"],
+        "answer": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "10",
+        "options": ["two", "ten", "twelve"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "title": "Write the Numbers",
+    "type": "short-answer",
+    "instructions": "Look at the objects and write how many there are. Write the number in words.",
+    "questions": [
+      {
+        "type": "short-answer",
+        "question": "There are 3 bikes. How many bikes?",
+        "answer": ["three"]
+      },
+      {
+        "type": "short-answer",
+        "question": "There are 8 houses. How many houses?",
+        "answer": ["eight"]
+      },
+      {
+        "type": "short-answer",
+        "question": "There are 6 umbrellas. How many umbrellas?",
+        "answer": ["six"]
+      },
+      {
+        "type": "short-answer",
+        "question": "There are 9 photos. How many photos?",
+        "answer": ["nine"]
+      },
+      {
+        "type": "short-answer",
+        "question": "There are 4 laptops. How many laptops?",
+        "answer": ["four"]
+      },
+      {
+        "type": "short-answer",
+        "question": "There are 7 watches. How many watches?",
+        "answer": ["seven"]
+      },
+      {
+        "type": "short-answer",
+        "question": "There are 9 apples. How many apples?",
+        "answer": ["nine"]
+      },
+      {
+        "type": "short-answer",
+        "question": "There are 2 sandwiches. How many sandwiches?",
+        "answer": ["two"]
+      }
+    ]
+  },
+  {
+    "title": "Singular and Plural Nouns",
+    "type": "multiple-choice",
+    "instructions": "Choose the correct plural form of each noun.",
+    "questions": [
+      {
+        "type": "multiple-choice",
+        "question": "One book → two ____.",
+        "options": ["book", "books", "bookes"],
+        "answer": 1
+      },
+      {
+        "type": "multiple-choice",
+        "question": "One bus → two ____.",
+        "options": ["buss", "buses", "bus"],
+        "answer": 1
+      },
+      {
+        "type": "multiple-choice",
+        "question": "One apple → two ____.",
+        "options": ["apples", "applees", "apple"],
+        "answer": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "One house → two ____.",
+        "options": ["houses", "house", "housies"],
+        "answer": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "One watch → two ____.",
+        "options": ["watchs", "watch", "watches"],
+        "answer": 2
+      },
+      {
+        "type": "multiple-choice",
+        "question": "One photo → two ____.",
+        "options": ["photos", "photoes", "photo"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "title": "Plural Pronunciation",
+    "type": "multiple-choice",
+    "instructions": "Choose the correct pronunciation group for each plural noun.",
+    "questions": [
+      {
+        "type": "multiple-choice",
+        "question": "Books",
+        "options": ["/s/", "/z/", "/ɪz/"],
+        "answer": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "Apples",
+        "options": ["/s/", "/z/", "/ɪz/"],
+        "answer": 1
+      },
+      {
+        "type": "multiple-choice",
+        "question": "Buses",
+        "options": ["/s/", "/z/", "/ɪz/"],
+        "answer": 2
+      },
+      {
+        "type": "multiple-choice",
+        "question": "Bikes",
+        "options": ["/s/", "/z/", "/ɪz/"],
+        "answer": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "Houses",
+        "options": ["/s/", "/z/", "/ɪz/"],
+        "answer": 1
+      },
+      {
+        "type": "multiple-choice",
+        "question": "Watches",
+        "options": ["/s/", "/z/", "/ɪz/"],
+        "answer": 2
+      },
+      {
+        "type": "multiple-choice",
+        "question": "Sandwiches",
+        "options": ["/s/", "/z/", "/ɪz/"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "title": "What's in 3?",
+    "type": "short-answer",
+    "instructions": "Complete the answers using the correct plural noun.",
+    "questions": [
+      {
+        "type": "short-answer",
+        "question": "What's in 3? Eight ____.",
+        "answer": ["houses"]
+      },
+      {
+        "type": "short-answer",
+        "question": "What's in 1? Five ____.",
+        "answer": ["books"]
+      },
+      {
+        "type": "short-answer",
+        "question": "What's in 8? Nine ____.",
+        "answer": ["apples"]
+      },
+      {
+        "type": "short-answer",
+        "question": "What's in 9? Two ____.",
+        "answer": ["sandwiches"]
+      }
+    ]
+  }
+]
